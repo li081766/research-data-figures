@@ -1,0 +1,36 @@
+{
+  "output_prefix": "43_singlecell_umap",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 75.95,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 2.990157480314961
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY",
+    "reference": "BioFigure visual catalog"
+  },
+  "pdf_audit": {
+    "pdf": "43_singlecell_umap.pdf",
+    "pages": 1,
+    "text_characters": 101,
+    "minimum_glyph_pt": 8.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

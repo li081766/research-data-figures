@@ -1,0 +1,35 @@
+{
+  "output_prefix": "09_multivariate_heatmap",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 87.88,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 3.4598425196850395
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
+  },
+  "pdf_audit": {
+    "pdf": "09_multivariate_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 246,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

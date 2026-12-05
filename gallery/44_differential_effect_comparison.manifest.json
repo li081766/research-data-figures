@@ -1,0 +1,36 @@
+{
+  "output_prefix": "44_differential_effect_comparison",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 71.88,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 2.8299212598425196
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY",
+    "reference": "BioFigure visual catalog"
+  },
+  "pdf_audit": {
+    "pdf": "44_differential_effect_comparison.pdf",
+    "pages": 1,
+    "text_characters": 139,
+    "minimum_glyph_pt": 8.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

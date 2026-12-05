@@ -1,0 +1,36 @@
+{
+  "output_prefix": "39_comparison_dumbbell",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 81.79,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 3.2200787401574806
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY",
+    "reference": "BioFigure visual catalog"
+  },
+  "pdf_audit": {
+    "pdf": "39_comparison_dumbbell.pdf",
+    "pages": 1,
+    "text_characters": 142,
+    "minimum_glyph_pt": 8.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

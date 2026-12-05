@@ -1,0 +1,35 @@
+{
+  "output_prefix": "12_composition_waffle",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 65.79,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 2.590157480314961
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
+  },
+  "pdf_audit": {
+    "pdf": "12_composition_waffle.pdf",
+    "pages": 1,
+    "text_characters": 73,
+    "minimum_glyph_pt": 5.3,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

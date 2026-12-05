@@ -1,0 +1,10 @@
+sample_id	patient_id	group	timepoint	response_percent	pvalue
+S001	P1	Control	baseline	4.2	0.81
+S002	P1	control	week1	18.6	0.04
+S003	P2	treated	baseline	1.1	0.92
+S004	P2	treated 	week1	27.4	0.01
+S005	P3	treated	baseline	-2.0	0.77
+S006	P3	treated	week1	14.8	0.06
+S006	P3	treated	week1	14.8	0.06
+S007	P4	control	baseline	3.0	0.65
+S008	P4	control	week1	NA	0.44

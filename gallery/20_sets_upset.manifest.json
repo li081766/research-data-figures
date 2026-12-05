@@ -1,0 +1,45 @@
+{
+  "output_prefix": "20_sets_upset",
+  "size": {
+    "width_mm": 183,
+    "height_mm": 105,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "synthetic": "DEMO only",
+    "set_sizes": {
+      "Immune": 412,
+      "Metabolic": 326,
+      "Neuronal": 248,
+      "Stromal": 213,
+      "Epithelial": 197
+    },
+    "intersections_plotted": 12,
+    "min_count": 1,
+    "sort_sets": "size"
+  },
+  "pdf_audit": {
+    "pdf": "20_sets_upset.pdf",
+    "pages": 1,
+    "text_characters": 205,
+    "minimum_glyph_pt": 8.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

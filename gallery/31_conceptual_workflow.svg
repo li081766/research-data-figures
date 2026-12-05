@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="186.48pt" viewBox="0 0 518.4 186.48" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T00:43:57.035652</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 186.48 
+L 518.4 186.48 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.058218 123.019121 
+L 133.662118 123.019121 
+Q 143.910108 123.019121 143.910108 119.40953 
+L 143.910108 70.68006 
+Q 143.910108 67.07047 133.662118 67.07047 
+L 26.058218 67.07047 
+Q 15.810228 67.07047 15.810228 70.68006 
+L 15.810228 119.40953 
+Q 15.810228 123.019121 26.058218 123.019121 
+z
+" clip-path="url(#p6c14ef97bb)" style="fill: #f3f6f9; stroke: #4477bb; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 205.39805 123.019121 
+L 313.00195 123.019121 
+Q 323.24994 123.019121 323.24994 119.40953 
+L 323.24994 70.68006 
+Q 323.24994 67.07047 313.00195 67.07047 
+L 205.39805 67.07047 
+Q 195.15006 67.07047 195.15006 70.68006 
+L 195.15006 119.40953 
+Q 195.15006 123.019121 205.39805 123.019121 
+z
+" clip-path="url(#p6c14ef97bb)" style="fill: #f3f6f9; stroke: #4477bb; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 384.737882 123.019121 
+L 492.341782 123.019121 
+Q 502.589772 123.019121 502.589772 119.40953 
+L 502.589772 70.68006 
+Q 502.589772 67.07047 492.341782 67.07047 
+L 384.737882 67.07047 
+Q 374.489892 67.07047 374.489892 70.68006 
+L 374.489892 119.40953 
+Q 374.489892 123.019121 384.737882 123.019121 
+z
+" clip-path="url(#p6c14ef97bb)" style="fill: #f3f6f9; stroke: #4477bb; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 138.220359 95.044795 
+Q 169.528445 95.044795 199.718498 95.044795 
+" clip-path="url(#p6c14ef97bb)" style="fill: none; stroke: #556677; stroke-linecap: round"/>
+    <path d="M 195.718498 93.044795 
+L 199.718498 95.044795 
+L 195.718498 97.044795 
+z
+" clip-path="url(#p6c14ef97bb)" style="fill: #556677; stroke: #556677; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 317.560191 95.044795 
+Q 348.868277 95.044795 379.05833 95.044795 
+" clip-path="url(#p6c14ef97bb)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #556677; stroke-linecap: round"/>
+    <path d="M 375.05833 93.044795 
+L 379.05833 95.044795 
+L 375.05833 97.044795 
+z
+" clip-path="url(#p6c14ef97bb)" style="fill: #556677; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #556677; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #20242a" x="79.860168" y="97.11292" transform="rotate(-0 79.860168 97.11292)">Input data</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #20242a" x="259.2" y="97.066045" transform="rotate(-0 259.2 97.066045)">Analysis</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #20242a" x="438.539832" y="97.11292" transform="rotate(-0 438.539832 97.11292)">Validation</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #556677" x="259.2" y="150.993446" transform="rotate(-0 259.2 150.993446)">Dashed arrow = optional or hypothetical validation step</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 5.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #556677" x="8.124235" y="13.829011" transform="rotate(-0 8.124235 13.829011)">DEMO · conceptual workflow</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6c14ef97bb">
+   <rect x="3.00024" y="3.00024" width="512.39952" height="180.47952"/>
+  </clipPath>
+ </defs>
+</svg>

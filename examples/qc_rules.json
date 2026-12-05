@@ -1,0 +1,13 @@
+{
+  "required_columns": ["sample_id", "patient_id", "group", "timepoint", "response_percent"],
+  "non_null": ["sample_id", "group", "response_percent"],
+  "unique": [["sample_id"], ["patient_id", "timepoint"]],
+  "ranges": {
+    "response_percent": {"min": -100, "max": 100, "severity": "ERROR"},
+    "pvalue": {"min": 0, "max": 1, "severity": "ERROR"}
+  },
+  "categories": {
+    "group": {"values": ["control", "treated"], "case_sensitive": false, "severity": "WARN"},
+    "timepoint": {"values": ["baseline", "week1"], "case_sensitive": false, "severity": "WARN"}
+  }
+}

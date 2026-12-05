@@ -1,0 +1,362 @@
+[
+  {
+    "name": "01_distribution_histogram",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "02_distribution_ecdf",
+    "size_mm": [
+      88.9,
+      61.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "03_comparison_jitter_box",
+    "size_mm": [
+      88.9,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "04_comparison_paired_slope",
+    "size_mm": [
+      88.9,
+      61.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "05_trend_dose_response",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "06_correlation_scatter_regression",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "07_multivariate_correlation_heatmap",
+    "size_mm": [
+      88.9,
+      75.95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "08_multivariate_pca",
+    "size_mm": [
+      88.9,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "09_multivariate_heatmap",
+    "size_mm": [
+      88.9,
+      87.88
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "10_multivariate_pairplot",
+    "size_mm": [
+      88.9,
+      88.9
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "11_composition_stacked_proportion",
+    "size_mm": [
+      88.9,
+      61.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "12_composition_waffle",
+    "size_mm": [
+      88.9,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "13_ranking_lollipop",
+    "size_mm": [
+      88.9,
+      81.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "14_uncertainty_forest_plot",
+    "size_mm": [
+      88.9,
+      75.95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "15_prediction_calibration",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "16_prediction_roc",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "17_prediction_pr",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "18_survival_kaplan_meier",
+    "size_mm": [
+      88.9,
+      63.75
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "19_sets_venn",
+    "size_mm": [
+      88.9,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "20_sets_upset",
+    "size_mm": [
+      183,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "21_flow_sankey",
+    "size_mm": [
+      88.9,
+      69.85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "22_time_series_ci",
+    "size_mm": [
+      88.9,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "23_signal_spectra",
+    "size_mm": [
+      88.9,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "24_signal_genomic_tracks",
+    "size_mm": [
+      88.9,
+      71.88
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "25_spatial_choropleth_schematic",
+    "size_mm": [
+      88.9,
+      71.88
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "26_network_node_link",
+    "size_mm": [
+      88.9,
+      77.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "27_network_tree",
+    "size_mm": [
+      88.9,
+      69.85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "28_image_scale_bar",
+    "size_mm": [
+      88.9,
+      69.85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "29_spatial_expression",
+    "size_mm": [
+      88.9,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "30_response_surface_contour",
+    "size_mm": [
+      88.9,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "31_conceptual_workflow",
+    "size_mm": [
+      182.88,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "32_multipanel_example",
+    "size_mm": [
+      182.88,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "33_differential_volcano",
+    "size_mm": [
+      88.9,
+      81.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "34_differential_manhattan",
+    "size_mm": [
+      182.88,
+      67.82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "35_singlecell_marker_dotplot",
+    "size_mm": [
+      88.9,
+      91.95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "36_genomics_oncoprint",
+    "size_mm": [
+      182.88,
+      91.95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "37_composition_ternary",
+    "size_mm": [
+      88.9,
+      77.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "38_multivariate_radar",
+    "size_mm": [
+      88.9,
+      95.76
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "39_comparison_dumbbell",
+    "size_mm": [
+      88.9,
+      81.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "40_clinical_swimmer",
+    "size_mm": [
+      88.9,
+      95.76
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "41_clinical_decision_curve",
+    "size_mm": [
+      88.9,
+      77.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "42_clinical_waterfall",
+    "size_mm": [
+      182.88,
+      65.79
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "43_singlecell_umap",
+    "size_mm": [
+      88.9,
+      75.95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "44_differential_effect_comparison",
+    "size_mm": [
+      88.9,
+      71.88
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "45_enrichment_grouped_bubble",
+    "size_mm": [
+      88.9,
+      85.85
+    ],
+    "pdf_pass": true
+  }
+]

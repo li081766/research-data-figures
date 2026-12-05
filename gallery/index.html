@@ -1,0 +1,149 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientific chart gallery · DEMO</title><style>
+body{margin:0;background:#f4f6f8;color:#20242a;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif}
+header{padding:34px 5vw 20px;background:#333e50;color:white}header h1{margin:0 0 8px;font-size:26px}header p{margin:4px 0;color:#d5dde7;max-width:980px}
+main{padding:24px 4vw 50px}.note{background:#fff3df;border-left:4px solid #d97925;padding:12px 16px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}figure{margin:0;background:white;border:1px solid #dde3e9;border-radius:6px;overflow:hidden}
+figure>a{display:block;background:white;padding:10px;text-align:center}figure img{max-width:100%;height:250px;object-fit:contain}
+figcaption{padding:0 14px 14px}figcaption b{display:block;font-size:14px}figcaption span{display:block;color:#566170;margin-top:4px}figcaption small{display:block;color:#7a8491;margin-top:8px;word-break:break-all}
+.links{display:flex;gap:12px;margin-top:8px}.links a{color:#3b6fb6;text-decoration:none;font-weight:600}
+</style></head><body><header><h1>Scientific chart gallery</h1><p>45 chart examples · Nature single/double-column sizes · editable PDF/SVG · 600 dpi PNG · source data</p>
+<p>All examples use deterministic synthetic data solely to demonstrate chart grammar and layout.</p></header><main>
+<div class="note"><b>DEMO only.</b> 数值、分组、地图区域、图像与流程均为示意，不是真实实验结果。点击图片查看原图；PDF 文本保留为可编辑对象。</div>
+<p><a href="gallery_contact_sheet.jpg"><img src="gallery_contact_sheet.jpg" alt="All chart contact sheet" style="width:100%;height:auto;border:1px solid #dde3e9;background:white"></a></p>
+<div class="grid"><figure><a href="01_distribution_histogram.png"><img src="01_distribution_histogram.png" alt="Histogram + KDE + rug" loading="lazy"></a>
+<figcaption><b>01 · Histogram + KDE + rug</b><span>查看单变量分布、偏态和离群值。</span>
+<small>01_distribution_histogram · QA PASS</small>
+<span class="links"><a href="01_distribution_histogram.pdf">PDF</a><a href="01_distribution_histogram.png">PNG</a><a href="01_distribution_histogram.svg">SVG</a><a href="01_distribution_histogram.source.tsv">data</a></span></figcaption></figure><figure><a href="02_distribution_ecdf.png"><img src="02_distribution_ecdf.png" alt="ECDF 累积分布" loading="lazy"></a>
+<figcaption><b>02 · ECDF 累积分布</b><span>比较两组完整分布，不依赖直方图分箱。</span>
+<small>02_distribution_ecdf · QA PASS</small>
+<span class="links"><a href="02_distribution_ecdf.pdf">PDF</a><a href="02_distribution_ecdf.png">PNG</a><a href="02_distribution_ecdf.svg">SVG</a><a href="02_distribution_ecdf.source.tsv">data</a></span></figcaption></figure><figure><a href="03_comparison_jitter_box.png"><img src="03_comparison_jitter_box.png" alt="Jitter + boxplot" loading="lazy"></a>
+<figcaption><b>03 · Jitter + boxplot</b><span>同时展示原始点、中位数、IQR 与离群趋势。</span>
+<small>03_comparison_jitter_box · QA PASS</small>
+<span class="links"><a href="03_comparison_jitter_box.pdf">PDF</a><a href="03_comparison_jitter_box.png">PNG</a><a href="03_comparison_jitter_box.svg">SVG</a><a href="03_comparison_jitter_box.source.tsv">data</a></span></figcaption></figure><figure><a href="04_comparison_paired_slope.png"><img src="04_comparison_paired_slope.png" alt="Paired slope" loading="lazy"></a>
+<figcaption><b>04 · Paired slope</b><span>展示同一对象干预前后的配对变化。</span>
+<small>04_comparison_paired_slope · QA PASS</small>
+<span class="links"><a href="04_comparison_paired_slope.pdf">PDF</a><a href="04_comparison_paired_slope.png">PNG</a><a href="04_comparison_paired_slope.svg">SVG</a><a href="04_comparison_paired_slope.source.tsv">data</a></span></figcaption></figure><figure><a href="05_trend_dose_response.png"><img src="05_trend_dose_response.png" alt="Dose response" loading="lazy"></a>
+<figcaption><b>05 · Dose response</b><span>剂量或有序梯度上的均值与 SD。</span>
+<small>05_trend_dose_response · QA PASS</small>
+<span class="links"><a href="05_trend_dose_response.pdf">PDF</a><a href="05_trend_dose_response.png">PNG</a><a href="05_trend_dose_response.svg">SVG</a><a href="05_trend_dose_response.source.tsv">data</a></span></figcaption></figure><figure><a href="06_correlation_scatter_regression.png"><img src="06_correlation_scatter_regression.png" alt="Scatter + regression CI" loading="lazy"></a>
+<figcaption><b>06 · Scatter + regression CI</b><span>连续变量关系、线性拟合与均值置信区间。</span>
+<small>06_correlation_scatter_regression · QA PASS</small>
+<span class="links"><a href="06_correlation_scatter_regression.pdf">PDF</a><a href="06_correlation_scatter_regression.png">PNG</a><a href="06_correlation_scatter_regression.svg">SVG</a><a href="06_correlation_scatter_regression.source.tsv">data</a></span></figcaption></figure><figure><a href="07_multivariate_correlation_heatmap.png"><img src="07_multivariate_correlation_heatmap.png" alt="Correlation heatmap" loading="lazy"></a>
+<figcaption><b>07 · Correlation heatmap</b><span>多变量 Spearman 相关矩阵与数值。</span>
+<small>07_multivariate_correlation_heatmap · QA PASS</small>
+<span class="links"><a href="07_multivariate_correlation_heatmap.pdf">PDF</a><a href="07_multivariate_correlation_heatmap.png">PNG</a><a href="07_multivariate_correlation_heatmap.svg">SVG</a><a href="07_multivariate_correlation_heatmap.source.tsv">data</a></span></figcaption></figure><figure><a href="08_multivariate_pca.png"><img src="08_multivariate_pca.png" alt="PCA scatter" loading="lazy"></a>
+<figcaption><b>08 · PCA scatter</b><span>样本降维、分组与方差解释。</span>
+<small>08_multivariate_pca · QA PASS</small>
+<span class="links"><a href="08_multivariate_pca.pdf">PDF</a><a href="08_multivariate_pca.png">PNG</a><a href="08_multivariate_pca.svg">SVG</a><a href="08_multivariate_pca.source.tsv">data</a></span></figcaption></figure><figure><a href="09_multivariate_heatmap.png"><img src="09_multivariate_heatmap.png" alt="Feature heatmap" loading="lazy"></a>
+<figcaption><b>09 · Feature heatmap</b><span>特征 × 样本矩阵、Z-score 与色条。</span>
+<small>09_multivariate_heatmap · QA PASS</small>
+<span class="links"><a href="09_multivariate_heatmap.pdf">PDF</a><a href="09_multivariate_heatmap.png">PNG</a><a href="09_multivariate_heatmap.svg">SVG</a><a href="09_multivariate_heatmap.source.tsv">data</a></span></figcaption></figure><figure><a href="10_multivariate_pairplot.png"><img src="10_multivariate_pairplot.png" alt="Pair plot" loading="lazy"></a>
+<figcaption><b>10 · Pair plot</b><span>多变量两两关系及单变量分布。</span>
+<small>10_multivariate_pairplot · QA PASS</small>
+<span class="links"><a href="10_multivariate_pairplot.pdf">PDF</a><a href="10_multivariate_pairplot.png">PNG</a><a href="10_multivariate_pairplot.svg">SVG</a><a href="10_multivariate_pairplot.source.tsv">data</a></span></figcaption></figure><figure><a href="11_composition_stacked_proportion.png"><img src="11_composition_stacked_proportion.png" alt="Stacked proportion" loading="lazy"></a>
+<figcaption><b>11 · Stacked proportion</b><span>各组的构成比例，总和固定为 1。</span>
+<small>11_composition_stacked_proportion · QA PASS</small>
+<span class="links"><a href="11_composition_stacked_proportion.pdf">PDF</a><a href="11_composition_stacked_proportion.png">PNG</a><a href="11_composition_stacked_proportion.svg">SVG</a><a href="11_composition_stacked_proportion.source.tsv">data</a></span></figcaption></figure><figure><a href="12_composition_waffle.png"><img src="12_composition_waffle.png" alt="Waffle chart" loading="lazy"></a>
+<figcaption><b>12 · Waffle chart</b><span>100 格比例图，适合少量类别。</span>
+<small>12_composition_waffle · QA PASS</small>
+<span class="links"><a href="12_composition_waffle.pdf">PDF</a><a href="12_composition_waffle.png">PNG</a><a href="12_composition_waffle.svg">SVG</a><a href="12_composition_waffle.source.tsv">data</a></span></figcaption></figure><figure><a href="13_ranking_lollipop.png"><img src="13_ranking_lollipop.png" alt="Ranking lollipop" loading="lazy"></a>
+<figcaption><b>13 · Ranking lollipop</b><span>有序条目的得分排名，避免厚重柱体。</span>
+<small>13_ranking_lollipop · QA PASS</small>
+<span class="links"><a href="13_ranking_lollipop.pdf">PDF</a><a href="13_ranking_lollipop.png">PNG</a><a href="13_ranking_lollipop.svg">SVG</a><a href="13_ranking_lollipop.source.tsv">data</a></span></figcaption></figure><figure><a href="14_uncertainty_forest_plot.png"><img src="14_uncertainty_forest_plot.png" alt="Forest + CI" loading="lazy"></a>
+<figcaption><b>14 · Forest + CI</b><span>多个效应值及 95% 置信区间。</span>
+<small>14_uncertainty_forest_plot · QA PASS</small>
+<span class="links"><a href="14_uncertainty_forest_plot.pdf">PDF</a><a href="14_uncertainty_forest_plot.png">PNG</a><a href="14_uncertainty_forest_plot.svg">SVG</a><a href="14_uncertainty_forest_plot.source.tsv">data</a></span></figcaption></figure><figure><a href="15_prediction_calibration.png"><img src="15_prediction_calibration.png" alt="Calibration curve" loading="lazy"></a>
+<figcaption><b>15 · Calibration curve</b><span>预测概率与实际发生比例的一致性。</span>
+<small>15_prediction_calibration · QA PASS</small>
+<span class="links"><a href="15_prediction_calibration.pdf">PDF</a><a href="15_prediction_calibration.png">PNG</a><a href="15_prediction_calibration.svg">SVG</a><a href="15_prediction_calibration.source.tsv">data</a></span></figcaption></figure><figure><a href="16_prediction_roc.png"><img src="16_prediction_roc.png" alt="ROC curve" loading="lazy"></a>
+<figcaption><b>16 · ROC curve</b><span>分类器排序能力；需同时报告样本与验证方案。</span>
+<small>16_prediction_roc · QA PASS</small>
+<span class="links"><a href="16_prediction_roc.pdf">PDF</a><a href="16_prediction_roc.png">PNG</a><a href="16_prediction_roc.svg">SVG</a><a href="16_prediction_roc.source.tsv">data</a></span></figcaption></figure><figure><a href="17_prediction_pr.png"><img src="17_prediction_pr.png" alt="Precision–recall curve" loading="lazy"></a>
+<figcaption><b>17 · Precision–recall curve</b><span>不平衡数据的精确率—召回率与患病率基线。</span>
+<small>17_prediction_pr · QA PASS</small>
+<span class="links"><a href="17_prediction_pr.pdf">PDF</a><a href="17_prediction_pr.png">PNG</a><a href="17_prediction_pr.svg">SVG</a><a href="17_prediction_pr.source.tsv">data</a></span></figcaption></figure><figure><a href="18_survival_kaplan_meier.png"><img src="18_survival_kaplan_meier.png" alt="Kaplan–Meier" loading="lazy"></a>
+<figcaption><b>18 · Kaplan–Meier</b><span>生存概率、时间轴与删失标记。</span>
+<small>18_survival_kaplan_meier · QA PASS</small>
+<span class="links"><a href="18_survival_kaplan_meier.pdf">PDF</a><a href="18_survival_kaplan_meier.png">PNG</a><a href="18_survival_kaplan_meier.svg">SVG</a><a href="18_survival_kaplan_meier.source.tsv">data</a></span></figcaption></figure><figure><a href="19_sets_venn.png"><img src="19_sets_venn.png" alt="Three-set Venn" loading="lazy"></a>
+<figcaption><b>19 · Three-set Venn</b><span>2–3 个集合的交集计数。</span>
+<small>19_sets_venn · QA PASS</small>
+<span class="links"><a href="19_sets_venn.pdf">PDF</a><a href="19_sets_venn.png">PNG</a><a href="19_sets_venn.svg">SVG</a><a href="19_sets_venn.source.tsv">data</a></span></figcaption></figure><figure><a href="20_sets_upset.png"><img src="20_sets_upset.png" alt="UpSet" loading="lazy"></a>
+<figcaption><b>20 · UpSet</b><span>多集合交集矩阵与交集大小。</span>
+<small>20_sets_upset · QA PASS</small>
+<span class="links"><a href="20_sets_upset.pdf">PDF</a><a href="20_sets_upset.png">PNG</a><a href="20_sets_upset.svg">SVG</a><a href="20_sets_upset.source.tsv">data</a></span></figcaption></figure><figure><a href="21_flow_sankey.png"><img src="21_flow_sankey.png" alt="Sankey / alluvial" loading="lazy"></a>
+<figcaption><b>21 · Sankey / alluvial</b><span>数量守恒的流向；本示例为结构示意。</span>
+<small>21_flow_sankey · QA PASS</small>
+<span class="links"><a href="21_flow_sankey.pdf">PDF</a><a href="21_flow_sankey.png">PNG</a><a href="21_flow_sankey.svg">SVG</a><a href="21_flow_sankey.source.tsv">data</a></span></figcaption></figure><figure><a href="22_time_series_ci.png"><img src="22_time_series_ci.png" alt="Time series + CI" loading="lazy"></a>
+<figcaption><b>22 · Time series + CI</b><span>连续时间点的均值和置信带。</span>
+<small>22_time_series_ci · QA PASS</small>
+<span class="links"><a href="22_time_series_ci.pdf">PDF</a><a href="22_time_series_ci.png">PNG</a><a href="22_time_series_ci.svg">SVG</a><a href="22_time_series_ci.source.tsv">data</a></span></figcaption></figure><figure><a href="23_signal_spectra.png"><img src="23_signal_spectra.png" alt="Offset spectra" loading="lazy"></a>
+<figcaption><b>23 · Offset spectra</b><span>多条光谱或信号轨迹及偏移。</span>
+<small>23_signal_spectra · QA PASS</small>
+<span class="links"><a href="23_signal_spectra.pdf">PDF</a><a href="23_signal_spectra.png">PNG</a><a href="23_signal_spectra.svg">SVG</a><a href="23_signal_spectra.source.tsv">data</a></span></figcaption></figure><figure><a href="24_signal_genomic_tracks.png"><img src="24_signal_genomic_tracks.png" alt="Genomic tracks" loading="lazy"></a>
+<figcaption><b>24 · Genomic tracks</b><span>共享坐标的覆盖度与区域注释。</span>
+<small>24_signal_genomic_tracks · QA PASS</small>
+<span class="links"><a href="24_signal_genomic_tracks.pdf">PDF</a><a href="24_signal_genomic_tracks.png">PNG</a><a href="24_signal_genomic_tracks.svg">SVG</a><a href="24_signal_genomic_tracks.source.tsv">data</a></span></figcaption></figure><figure><a href="25_spatial_choropleth_schematic.png"><img src="25_spatial_choropleth_schematic.png" alt="Choropleth schematic" loading="lazy"></a>
+<figcaption><b>25 · Choropleth schematic</b><span>按区域归一化的率；示例区域不是真实地图。</span>
+<small>25_spatial_choropleth_schematic · QA PASS</small>
+<span class="links"><a href="25_spatial_choropleth_schematic.pdf">PDF</a><a href="25_spatial_choropleth_schematic.png">PNG</a><a href="25_spatial_choropleth_schematic.svg">SVG</a><a href="25_spatial_choropleth_schematic.source.tsv">data</a></span></figcaption></figure><figure><a href="26_network_node_link.png"><img src="26_network_node_link.png" alt="Network node-link" loading="lazy"></a>
+<figcaption><b>26 · Network node-link</b><span>节点大小、颜色与连接关系。</span>
+<small>26_network_node_link · QA PASS</small>
+<span class="links"><a href="26_network_node_link.pdf">PDF</a><a href="26_network_node_link.png">PNG</a><a href="26_network_node_link.svg">SVG</a><a href="26_network_node_link.source.tsv">data</a></span></figcaption></figure><figure><a href="27_network_tree.png"><img src="27_network_tree.png" alt="Tree / phylogeny" loading="lazy"></a>
+<figcaption><b>27 · Tree / phylogeny</b><span>拓扑、标签与比例尺。</span>
+<small>27_network_tree · QA PASS</small>
+<span class="links"><a href="27_network_tree.pdf">PDF</a><a href="27_network_tree.png">PNG</a><a href="27_network_tree.svg">SVG</a><a href="27_network_tree.source.tsv">data</a></span></figcaption></figure><figure><a href="28_image_scale_bar.png"><img src="28_image_scale_bar.png" alt="Image + scale bar" loading="lazy"></a>
+<figcaption><b>28 · Image + scale bar</b><span>图像与真实尺度；示例为合成图像。</span>
+<small>28_image_scale_bar · QA PASS</small>
+<span class="links"><a href="28_image_scale_bar.pdf">PDF</a><a href="28_image_scale_bar.png">PNG</a><a href="28_image_scale_bar.svg">SVG</a><a href="28_image_scale_bar.source.tsv">data</a></span></figcaption></figure><figure><a href="29_spatial_expression.png"><img src="29_spatial_expression.png" alt="Spatial expression" loading="lazy"></a>
+<figcaption><b>29 · Spatial expression</b><span>保留空间坐标的连续值散点。</span>
+<small>29_spatial_expression · QA PASS</small>
+<span class="links"><a href="29_spatial_expression.pdf">PDF</a><a href="29_spatial_expression.png">PNG</a><a href="29_spatial_expression.svg">SVG</a><a href="29_spatial_expression.source.tsv">data</a></span></figcaption></figure><figure><a href="30_response_surface_contour.png"><img src="30_response_surface_contour.png" alt="Response surface contour" loading="lazy"></a>
+<figcaption><b>30 · Response surface contour</b><span>用二维等高线表达三维响应，印刷可读性优于 3D。</span>
+<small>30_response_surface_contour · QA PASS</small>
+<span class="links"><a href="30_response_surface_contour.pdf">PDF</a><a href="30_response_surface_contour.png">PNG</a><a href="30_response_surface_contour.svg">SVG</a><a href="30_response_surface_contour.source.tsv">data</a></span></figcaption></figure><figure><a href="31_conceptual_workflow.png"><img src="31_conceptual_workflow.png" alt="Conceptual workflow" loading="lazy"></a>
+<figcaption><b>31 · Conceptual workflow</b><span>输入—分析—验证流程及可选步骤。</span>
+<small>31_conceptual_workflow · QA PASS</small>
+<span class="links"><a href="31_conceptual_workflow.pdf">PDF</a><a href="31_conceptual_workflow.png">PNG</a><a href="31_conceptual_workflow.svg">SVG</a><a href="31_conceptual_workflow.source.tsv">data</a></span></figcaption></figure><figure><a href="32_multipanel_example.png"><img src="32_multipanel_example.png" alt="Multipanel figure" loading="lazy"></a>
+<figcaption><b>32 · Multipanel figure</b><span>a/b 面板、统一视觉系统与不同证据角色。</span>
+<small>32_multipanel_example · QA PASS</small>
+<span class="links"><a href="32_multipanel_example.pdf">PDF</a><a href="32_multipanel_example.png">PNG</a><a href="32_multipanel_example.svg">SVG</a><a href="32_multipanel_example.source.tsv">data</a></span></figcaption></figure><figure><a href="33_differential_volcano.png"><img src="33_differential_volcano.png" alt="Volcano" loading="lazy"></a>
+<figcaption><b>33 · Volcano</b><span>同时展示效应量与显著性；阈值和多重检验需在图注说明。</span>
+<small>33_differential_volcano · QA PASS</small>
+<span class="links"><a href="33_differential_volcano.pdf">PDF</a><a href="33_differential_volcano.png">PNG</a><a href="33_differential_volcano.svg">SVG</a><a href="33_differential_volcano.source.tsv">data</a></span></figcaption></figure><figure><a href="34_differential_manhattan.png"><img src="34_differential_manhattan.png" alt="Manhattan plot" loading="lazy"></a>
+<figcaption><b>34 · Manhattan plot</b><span>按基因组坐标展示位点关联信号；示例不代表真实染色体。</span>
+<small>34_differential_manhattan · QA PASS</small>
+<span class="links"><a href="34_differential_manhattan.pdf">PDF</a><a href="34_differential_manhattan.png">PNG</a><a href="34_differential_manhattan.svg">SVG</a><a href="34_differential_manhattan.source.tsv">data</a></span></figcaption></figure><figure><a href="35_singlecell_marker_dotplot.png"><img src="35_singlecell_marker_dotplot.png" alt="Marker dot plot" loading="lazy"></a>
+<figcaption><b>35 · Marker dot plot</b><span>颜色表示平均表达，点大小表示表达细胞比例。</span>
+<small>35_singlecell_marker_dotplot · QA PASS</small>
+<span class="links"><a href="35_singlecell_marker_dotplot.pdf">PDF</a><a href="35_singlecell_marker_dotplot.png">PNG</a><a href="35_singlecell_marker_dotplot.svg">SVG</a><a href="35_singlecell_marker_dotplot.source.tsv">data</a></span></figcaption></figure><figure><a href="36_genomics_oncoprint.png"><img src="36_genomics_oncoprint.png" alt="OncoPrint" loading="lazy"></a>
+<figcaption><b>36 · OncoPrint</b><span>样本 × 基因的变异类型矩阵及变异频率。</span>
+<small>36_genomics_oncoprint · QA PASS</small>
+<span class="links"><a href="36_genomics_oncoprint.pdf">PDF</a><a href="36_genomics_oncoprint.png">PNG</a><a href="36_genomics_oncoprint.svg">SVG</a><a href="36_genomics_oncoprint.source.tsv">data</a></span></figcaption></figure><figure><a href="37_composition_ternary.png"><img src="37_composition_ternary.png" alt="Ternary plot" loading="lazy"></a>
+<figcaption><b>37 · Ternary plot</b><span>三个组分的比例总和固定；适用于三元组成数据。</span>
+<small>37_composition_ternary · QA PASS</small>
+<span class="links"><a href="37_composition_ternary.pdf">PDF</a><a href="37_composition_ternary.png">PNG</a><a href="37_composition_ternary.svg">SVG</a><a href="37_composition_ternary.source.tsv">data</a></span></figcaption></figure><figure><a href="38_multivariate_radar.png"><img src="38_multivariate_radar.png" alt="Radar chart" loading="lazy"></a>
+<figcaption><b>38 · Radar chart</b><span>少量指标的多模型轮廓；指标量纲必须一致或已明确归一化。</span>
+<small>38_multivariate_radar · QA PASS</small>
+<span class="links"><a href="38_multivariate_radar.pdf">PDF</a><a href="38_multivariate_radar.png">PNG</a><a href="38_multivariate_radar.svg">SVG</a><a href="38_multivariate_radar.source.tsv">data</a></span></figcaption></figure><figure><a href="39_comparison_dumbbell.png"><img src="39_comparison_dumbbell.png" alt="Dumbbell chart" loading="lazy"></a>
+<figcaption><b>39 · Dumbbell chart</b><span>同一对象两个时间点或条件之间的变化。</span>
+<small>39_comparison_dumbbell · QA PASS</small>
+<span class="links"><a href="39_comparison_dumbbell.pdf">PDF</a><a href="39_comparison_dumbbell.png">PNG</a><a href="39_comparison_dumbbell.svg">SVG</a><a href="39_comparison_dumbbell.source.tsv">data</a></span></figcaption></figure><figure><a href="40_clinical_swimmer.png"><img src="40_clinical_swimmer.png" alt="Swimmer plot" loading="lazy"></a>
+<figcaption><b>40 · Swimmer plot</b><span>逐位患者的治疗/随访时间线与事件。</span>
+<small>40_clinical_swimmer · QA PASS</small>
+<span class="links"><a href="40_clinical_swimmer.pdf">PDF</a><a href="40_clinical_swimmer.png">PNG</a><a href="40_clinical_swimmer.svg">SVG</a><a href="40_clinical_swimmer.source.tsv">data</a></span></figcaption></figure><figure><a href="41_clinical_decision_curve.png"><img src="41_clinical_decision_curve.png" alt="Decision curve" loading="lazy"></a>
+<figcaption><b>41 · Decision curve</b><span>不同阈值概率下的临床净获益；需真实验证数据支持。</span>
+<small>41_clinical_decision_curve · QA PASS</small>
+<span class="links"><a href="41_clinical_decision_curve.pdf">PDF</a><a href="41_clinical_decision_curve.png">PNG</a><a href="41_clinical_decision_curve.svg">SVG</a><a href="41_clinical_decision_curve.source.tsv">data</a></span></figcaption></figure><figure><a href="42_clinical_waterfall.png"><img src="42_clinical_waterfall.png" alt="Waterfall plot" loading="lazy"></a>
+<figcaption><b>42 · Waterfall plot</b><span>逐对象变化百分比及缓解阈值；按变化排序。</span>
+<small>42_clinical_waterfall · QA PASS</small>
+<span class="links"><a href="42_clinical_waterfall.pdf">PDF</a><a href="42_clinical_waterfall.png">PNG</a><a href="42_clinical_waterfall.svg">SVG</a><a href="42_clinical_waterfall.source.tsv">data</a></span></figcaption></figure><figure><a href="43_singlecell_umap.png"><img src="43_singlecell_umap.png" alt="UMAP embedding" loading="lazy"></a>
+<figcaption><b>43 · UMAP embedding</b><span>低维邻域结构与细胞状态；需记录邻居数、距离和随机种子。</span>
+<small>43_singlecell_umap · QA PASS</small>
+<span class="links"><a href="43_singlecell_umap.pdf">PDF</a><a href="43_singlecell_umap.png">PNG</a><a href="43_singlecell_umap.svg">SVG</a><a href="43_singlecell_umap.source.tsv">data</a></span></figcaption></figure><figure><a href="44_differential_effect_comparison.png"><img src="44_differential_effect_comparison.png" alt="Dual-condition log2FC" loading="lazy"></a>
+<figcaption><b>44 · Dual-condition log2FC</b><span>比较两个条件的效应一致性，区分共享与条件特异变化。</span>
+<small>44_differential_effect_comparison · QA PASS</small>
+<span class="links"><a href="44_differential_effect_comparison.pdf">PDF</a><a href="44_differential_effect_comparison.png">PNG</a><a href="44_differential_effect_comparison.svg">SVG</a><a href="44_differential_effect_comparison.source.tsv">data</a></span></figcaption></figure><figure><a href="45_enrichment_grouped_bubble.png"><img src="45_enrichment_grouped_bubble.png" alt="Grouped enrichment bubble" loading="lazy"></a>
+<figcaption><b>45 · Grouped enrichment bubble</b><span>多组通路富集的显著性、效应或基因数比较。</span>
+<small>45_enrichment_grouped_bubble · QA PASS</small>
+<span class="links"><a href="45_enrichment_grouped_bubble.pdf">PDF</a><a href="45_enrichment_grouped_bubble.png">PNG</a><a href="45_enrichment_grouped_bubble.svg">SVG</a><a href="45_enrichment_grouped_bubble.source.tsv">data</a></span></figcaption></figure></div></main></body></html>

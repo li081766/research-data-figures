@@ -1,0 +1,35 @@
+{
+  "output_prefix": "08_multivariate_pca",
+  "size": {
+    "width_mm": 88.9,
+    "height_mm": 65.79,
+    "mode": "gallery",
+    "width_in": 3.5000000000000004,
+    "height_in": 2.590157480314961
+  },
+  "png_dpi": 600,
+  "inputs": [],
+  "filters": {
+    "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
+  },
+  "pdf_audit": {
+    "pdf": "08_multivariate_pca.pdf",
+    "pages": 1,
+    "text_characters": 103,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  }
+}

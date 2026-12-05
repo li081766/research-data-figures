@@ -1,0 +1,463 @@
+[
+  {
+    "num": "01",
+    "name": "01_distribution_histogram",
+    "group": "分布与比较",
+    "title": "Histogram + KDE + rug",
+    "desc": "查看单变量分布、偏态和离群值。",
+    "png": "01_distribution_histogram.png",
+    "pdf": "01_distribution_histogram.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "02",
+    "name": "02_distribution_ecdf",
+    "group": "分布与比较",
+    "title": "ECDF 累积分布",
+    "desc": "比较两组完整分布，不依赖直方图分箱。",
+    "png": "02_distribution_ecdf.png",
+    "pdf": "02_distribution_ecdf.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "03",
+    "name": "03_comparison_jitter_box",
+    "group": "分布与比较",
+    "title": "Jitter + boxplot",
+    "desc": "同时展示原始点、中位数、IQR 与离群趋势。",
+    "png": "03_comparison_jitter_box.png",
+    "pdf": "03_comparison_jitter_box.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "04",
+    "name": "04_comparison_paired_slope",
+    "group": "分布与比较",
+    "title": "Paired slope",
+    "desc": "展示同一对象干预前后的配对变化。",
+    "png": "04_comparison_paired_slope.png",
+    "pdf": "04_comparison_paired_slope.pdf",
+    "verdict": "PASS",
+    "group_image": "group_distributions_comparisons.jpg"
+  },
+  {
+    "num": "05",
+    "name": "05_trend_dose_response",
+    "group": "趋势与关系",
+    "title": "Dose response",
+    "desc": "剂量或有序梯度上的均值与 SD。",
+    "png": "05_trend_dose_response.png",
+    "pdf": "05_trend_dose_response.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "06",
+    "name": "06_correlation_scatter_regression",
+    "group": "趋势与关系",
+    "title": "Scatter + regression CI",
+    "desc": "连续变量关系、线性拟合与均值置信区间。",
+    "png": "06_correlation_scatter_regression.png",
+    "pdf": "06_correlation_scatter_regression.pdf",
+    "verdict": "PASS",
+    "group_image": "group_trends_relationships.jpg"
+  },
+  {
+    "num": "07",
+    "name": "07_multivariate_correlation_heatmap",
+    "group": "多元与矩阵",
+    "title": "Correlation heatmap",
+    "desc": "多变量 Spearman 相关矩阵与数值。",
+    "png": "07_multivariate_correlation_heatmap.png",
+    "pdf": "07_multivariate_correlation_heatmap.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "08",
+    "name": "08_multivariate_pca",
+    "group": "多元与矩阵",
+    "title": "PCA scatter",
+    "desc": "样本降维、分组与方差解释。",
+    "png": "08_multivariate_pca.png",
+    "pdf": "08_multivariate_pca.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "09",
+    "name": "09_multivariate_heatmap",
+    "group": "多元与矩阵",
+    "title": "Feature heatmap",
+    "desc": "特征 × 样本矩阵、Z-score 与色条。",
+    "png": "09_multivariate_heatmap.png",
+    "pdf": "09_multivariate_heatmap.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "10",
+    "name": "10_multivariate_pairplot",
+    "group": "多元与矩阵",
+    "title": "Pair plot",
+    "desc": "多变量两两关系及单变量分布。",
+    "png": "10_multivariate_pairplot.png",
+    "pdf": "10_multivariate_pairplot.pdf",
+    "verdict": "PASS",
+    "group_image": "group_multivariate_matrices.jpg"
+  },
+  {
+    "num": "11",
+    "name": "11_composition_stacked_proportion",
+    "group": "组成与排名",
+    "title": "Stacked proportion",
+    "desc": "各组的构成比例，总和固定为 1。",
+    "png": "11_composition_stacked_proportion.png",
+    "pdf": "11_composition_stacked_proportion.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "12",
+    "name": "12_composition_waffle",
+    "group": "组成与排名",
+    "title": "Waffle chart",
+    "desc": "100 格比例图，适合少量类别。",
+    "png": "12_composition_waffle.png",
+    "pdf": "12_composition_waffle.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "13",
+    "name": "13_ranking_lollipop",
+    "group": "组成与排名",
+    "title": "Ranking lollipop",
+    "desc": "有序条目的得分排名，避免厚重柱体。",
+    "png": "13_ranking_lollipop.png",
+    "pdf": "13_ranking_lollipop.pdf",
+    "verdict": "PASS",
+    "group_image": "group_composition_ranking.jpg"
+  },
+  {
+    "num": "14",
+    "name": "14_uncertainty_forest_plot",
+    "group": "不确定性与预测",
+    "title": "Forest + CI",
+    "desc": "多个效应值及 95% 置信区间。",
+    "png": "14_uncertainty_forest_plot.png",
+    "pdf": "14_uncertainty_forest_plot.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "15",
+    "name": "15_prediction_calibration",
+    "group": "不确定性与预测",
+    "title": "Calibration curve",
+    "desc": "预测概率与实际发生比例的一致性。",
+    "png": "15_prediction_calibration.png",
+    "pdf": "15_prediction_calibration.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "16",
+    "name": "16_prediction_roc",
+    "group": "不确定性与预测",
+    "title": "ROC curve",
+    "desc": "分类器排序能力；需同时报告样本与验证方案。",
+    "png": "16_prediction_roc.png",
+    "pdf": "16_prediction_roc.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "17",
+    "name": "17_prediction_pr",
+    "group": "不确定性与预测",
+    "title": "Precision–recall curve",
+    "desc": "不平衡数据的精确率—召回率与患病率基线。",
+    "png": "17_prediction_pr.png",
+    "pdf": "17_prediction_pr.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "18",
+    "name": "18_survival_kaplan_meier",
+    "group": "不确定性与预测",
+    "title": "Kaplan–Meier",
+    "desc": "生存概率、时间轴与删失标记。",
+    "png": "18_survival_kaplan_meier.png",
+    "pdf": "18_survival_kaplan_meier.pdf",
+    "verdict": "PASS",
+    "group_image": "group_uncertainty_prediction.jpg"
+  },
+  {
+    "num": "19",
+    "name": "19_sets_venn",
+    "group": "集合与流向",
+    "title": "Three-set Venn",
+    "desc": "2–3 个集合的交集计数。",
+    "png": "19_sets_venn.png",
+    "pdf": "19_sets_venn.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "20",
+    "name": "20_sets_upset",
+    "group": "集合与流向",
+    "title": "UpSet",
+    "desc": "多集合交集矩阵与交集大小。",
+    "png": "20_sets_upset.png",
+    "pdf": "20_sets_upset.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "21",
+    "name": "21_flow_sankey",
+    "group": "集合与流向",
+    "title": "Sankey / alluvial",
+    "desc": "数量守恒的流向；本示例为结构示意。",
+    "png": "21_flow_sankey.png",
+    "pdf": "21_flow_sankey.pdf",
+    "verdict": "PASS",
+    "group_image": "group_sets_flow.jpg"
+  },
+  {
+    "num": "22",
+    "name": "22_time_series_ci",
+    "group": "时间、信号与空间",
+    "title": "Time series + CI",
+    "desc": "连续时间点的均值和置信带。",
+    "png": "22_time_series_ci.png",
+    "pdf": "22_time_series_ci.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "23",
+    "name": "23_signal_spectra",
+    "group": "时间、信号与空间",
+    "title": "Offset spectra",
+    "desc": "多条光谱或信号轨迹及偏移。",
+    "png": "23_signal_spectra.png",
+    "pdf": "23_signal_spectra.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "24",
+    "name": "24_signal_genomic_tracks",
+    "group": "时间、信号与空间",
+    "title": "Genomic tracks",
+    "desc": "共享坐标的覆盖度与区域注释。",
+    "png": "24_signal_genomic_tracks.png",
+    "pdf": "24_signal_genomic_tracks.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "25",
+    "name": "25_spatial_choropleth_schematic",
+    "group": "时间、信号与空间",
+    "title": "Choropleth schematic",
+    "desc": "按区域归一化的率；示例区域不是真实地图。",
+    "png": "25_spatial_choropleth_schematic.png",
+    "pdf": "25_spatial_choropleth_schematic.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "26",
+    "name": "26_network_node_link",
+    "group": "时间、信号与空间",
+    "title": "Network node-link",
+    "desc": "节点大小、颜色与连接关系。",
+    "png": "26_network_node_link.png",
+    "pdf": "26_network_node_link.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "27",
+    "name": "27_network_tree",
+    "group": "时间、信号与空间",
+    "title": "Tree / phylogeny",
+    "desc": "拓扑、标签与比例尺。",
+    "png": "27_network_tree.png",
+    "pdf": "27_network_tree.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "28",
+    "name": "28_image_scale_bar",
+    "group": "时间、信号与空间",
+    "title": "Image + scale bar",
+    "desc": "图像与真实尺度；示例为合成图像。",
+    "png": "28_image_scale_bar.png",
+    "pdf": "28_image_scale_bar.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "29",
+    "name": "29_spatial_expression",
+    "group": "时间、信号与空间",
+    "title": "Spatial expression",
+    "desc": "保留空间坐标的连续值散点。",
+    "png": "29_spatial_expression.png",
+    "pdf": "29_spatial_expression.pdf",
+    "verdict": "PASS",
+    "group_image": "group_time_signal_spatial.jpg"
+  },
+  {
+    "num": "30",
+    "name": "30_response_surface_contour",
+    "group": "三维与概念",
+    "title": "Response surface contour",
+    "desc": "用二维等高线表达三维响应，印刷可读性优于 3D。",
+    "png": "30_response_surface_contour.png",
+    "pdf": "30_response_surface_contour.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "31",
+    "name": "31_conceptual_workflow",
+    "group": "三维与概念",
+    "title": "Conceptual workflow",
+    "desc": "输入—分析—验证流程及可选步骤。",
+    "png": "31_conceptual_workflow.png",
+    "pdf": "31_conceptual_workflow.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "32",
+    "name": "32_multipanel_example",
+    "group": "三维与概念",
+    "title": "Multipanel figure",
+    "desc": "a/b 面板、统一视觉系统与不同证据角色。",
+    "png": "32_multipanel_example.png",
+    "pdf": "32_multipanel_example.pdf",
+    "verdict": "PASS",
+    "group_image": "group_3d_conceptual.jpg"
+  },
+  {
+    "num": "33",
+    "name": "33_differential_volcano",
+    "group": "差异、单细胞与基因组",
+    "title": "Volcano",
+    "desc": "同时展示效应量与显著性；阈值和多重检验需在图注说明。",
+    "png": "33_differential_volcano.png",
+    "pdf": "33_differential_volcano.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "34",
+    "name": "34_differential_manhattan",
+    "group": "差异、单细胞与基因组",
+    "title": "Manhattan plot",
+    "desc": "按基因组坐标展示位点关联信号；示例不代表真实染色体。",
+    "png": "34_differential_manhattan.png",
+    "pdf": "34_differential_manhattan.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "35",
+    "name": "35_singlecell_marker_dotplot",
+    "group": "差异、单细胞与基因组",
+    "title": "Marker dot plot",
+    "desc": "颜色表示平均表达，点大小表示表达细胞比例。",
+    "png": "35_singlecell_marker_dotplot.png",
+    "pdf": "35_singlecell_marker_dotplot.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "36",
+    "name": "36_genomics_oncoprint",
+    "group": "差异、单细胞与基因组",
+    "title": "OncoPrint",
+    "desc": "样本 × 基因的变异类型矩阵及变异频率。",
+    "png": "36_genomics_oncoprint.png",
+    "pdf": "36_genomics_oncoprint.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "37",
+    "name": "37_composition_ternary",
+    "group": "组成、临床与比较",
+    "title": "Ternary plot",
+    "desc": "三个组分的比例总和固定；适用于三元组成数据。",
+    "png": "37_composition_ternary.png",
+    "pdf": "37_composition_ternary.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "38",
+    "name": "38_multivariate_radar",
+    "group": "组成、临床与比较",
+    "title": "Radar chart",
+    "desc": "少量指标的多模型轮廓；指标量纲必须一致或已明确归一化。",
+    "png": "38_multivariate_radar.png",
+    "pdf": "38_multivariate_radar.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "39",
+    "name": "39_comparison_dumbbell",
+    "group": "组成、临床与比较",
+    "title": "Dumbbell chart",
+    "desc": "同一对象两个时间点或条件之间的变化。",
+    "png": "39_comparison_dumbbell.png",
+    "pdf": "39_comparison_dumbbell.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "40",
+    "name": "40_clinical_swimmer",
+    "group": "组成、临床与比较",
+    "title": "Swimmer plot",
+    "desc": "逐位患者的治疗/随访时间线与事件。",
+    "png": "40_clinical_swimmer.png",
+    "pdf": "40_clinical_swimmer.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "41",
+    "name": "41_clinical_decision_curve",
+    "group": "组成、临床与比较",
+    "title": "Decision curve",
+    "desc": "不同阈值概率下的临床净获益；需真实验证数据支持。",
+    "png": "41_clinical_decision_curve.png",
+    "pdf": "41_clinical_decision_curve.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "42",
+    "name": "42_clinical_waterfall",
+    "group": "组成、临床与比较",
+    "title": "Waterfall plot",
+    "desc": "逐对象变化百分比及缓解阈值；按变化排序。",
+    "png": "42_clinical_waterfall.png",
+    "pdf": "42_clinical_waterfall.pdf",
+    "verdict": "PASS",
+    "group_image": "group_composition_clinical_comparison.jpg"
+  },
+  {
+    "num": "43",
+    "name": "43_singlecell_umap",
+    "group": "差异、单细胞与基因组",
+    "title": "UMAP embedding",
+    "desc": "低维邻域结构与细胞状态；需记录邻居数、距离和随机种子。",
+    "png": "43_singlecell_umap.png",
+    "pdf": "43_singlecell_umap.pdf",
+    "verdict": "PASS"
+  },
+  {
+    "num": "44",
+    "name": "44_differential_effect_comparison",
+    "group": "差异、单细胞与基因组",
+    "title": "Dual-condition log2FC",
+    "desc": "比较两个条件的效应一致性，区分共享与条件特异变化。",
+    "png": "44_differential_effect_comparison.png",
+    "pdf": "44_differential_effect_comparison.pdf",
+    "verdict": "PASS",
+    "group_image": "group_differential_singlecell_genomics.jpg"
+  },
+  {
+    "num": "45",
+    "name": "45_enrichment_grouped_bubble",
+    "group": "富集、模型与补充",
+    "title": "Grouped enrichment bubble",
+    "desc": "多组通路富集的显著性、效应或基因数比较。",
+    "png": "45_enrichment_grouped_bubble.png",
+    "pdf": "45_enrichment_grouped_bubble.pdf",
+    "verdict": "PASS",
+    "group_image": "group_enrichment_supplementary.jpg"
+  }
+]
