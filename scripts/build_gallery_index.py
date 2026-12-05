@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Build registry-driven gallery index, contact sheets and reference table."""
+"""Build registry-driven gallery index, contact sheets, README and Plotly explorer."""
 from __future__ import annotations
 
+import html
 import json
 import os
 from pathlib import Path
@@ -9,6 +10,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 from chart_catalog import GROUP_LABELS, TOTAL_CHARTS, by_group, charts
+from build_readme_gallery import attach_collections, build_browse_outputs
 
 SKILL = Path(__file__).resolve().parent.parent
 BASE = Path(os.environ.get("GALLERY_OUT", SKILL / "gallery"))
@@ -40,6 +42,83 @@ GROUP_SLUG = {
     "spatial_network": "spatial_networks",
     "concept": "concept_multipanel",
 }
+
+# Browse-oriented taxonomy. It deliberately differs from the original 11-group
+# generator taxonomy: SHAP belongs with models, Sankey with flows, qPCR with
+# genomics, etc. IDs remain stable and every chart occurs exactly once.
+COLLECTIONS = {
+    "distributions": {
+        "en": "Distributions & densities", "zh": "分布与密度",
+        "help": "Histogram, ECDF, ridgeline, Q–Q/P–P and log-scale distributions.",
+        "ids": [1, 2, 51, 58, 59, 81, 83, 84, 85, 107]},
+    "group_comparisons": {
+        "en": "Group comparisons & paired changes", "zh": "组间比较与配对变化",
+        "help": "Box/violin/raincloud, raw points, means, deltas, dumbbells and repeated measures.",
+        "ids": [3, 4, 39, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56, 80, 82, 121]},
+    "correlation_regression": {
+        "en": "Correlation, regression & agreement", "zh": "相关、回归与一致性",
+        "help": "Scatter fits, smooths, residual diagnostics, density, bubble and Bland–Altman.",
+        "ids": [6, 30, 57, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 86, 87, 88, 89]},
+    "dose_response": {
+        "en": "Dose–response & synergy", "zh": "剂量反应与协同",
+        "help": "Dose summaries, four-parameter curves and dose-matrix response surfaces.",
+        "ids": [5, 90, 191]},
+    "multivariate_ordination": {
+        "en": "Multivariate, matrices & ordination", "zh": "多元分析、矩阵与排序",
+        "help": "Heatmaps, clustering, PCA/PCoA/NMDS/LDA, loadings, radar and parallel coordinates.",
+        "ids": [7, 8, 9, 10, 38, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 103, 104, 105]},
+    "composition_ranking": {
+        "en": "Composition, ranking & polar", "zh": "组成、排名与极坐标",
+        "help": "Stacked proportions, treemap/sunburst, Likert, lollipop, slope, waterfall and Pareto.",
+        "ids": [11, 12, 13, 37, 73, 74, 76, 106, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 119, 120, 172]},
+    "uncertainty_estimates": {
+        "en": "Effect estimates & uncertainty", "zh": "效应量与不确定性",
+        "help": "Forest plots, confidence/prediction bands, error bars, bullets and forest–heatmap composites.",
+        "ids": [14, 78, 79, 118, 122, 123, 216]},
+    "prediction_models": {
+        "en": "Prediction, diagnostics & explainability", "zh": "预测、模型诊断与可解释性",
+        "help": "ROC/PR, calibration, confusion, gains/lift, learning curves, thresholds and SHAP.",
+        "ids": [15, 16, 17, 41, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135]},
+    "survival_clinical": {
+        "en": "Survival, oncology & clinical trajectories", "zh": "生存、肿瘤与临床轨迹",
+        "help": "Kaplan–Meier, cumulative incidence, risk tables, Cox forest, swimmer, spider and waterfall.",
+        "ids": [18, 40, 42, 136, 137, 138, 139, 140, 141, 142]},
+    "sets_flows": {
+        "en": "Sets, intersections & flows", "zh": "集合、交集与流向",
+        "help": "Venn/Euler/UpSet, membership matrices, Sankey/alluvial, parallel sets and chord diagrams.",
+        "ids": [19, 20, 21, 143, 144, 145, 146, 148, 149, 150, 151]},
+    "omics_genomics": {
+        "en": "Omics, single-cell & genomics", "zh": "组学、单细胞与基因组",
+        "help": "Embeddings, oncoprint, CNV/coverage/ideogram/synteny, WGCNA, deconvolution and qPCR.",
+        "ids": [24, 35, 36, 43, 101, 102, 147, 164, 165, 166, 167, 168, 169, 170, 171, 173, 174, 177, 179, 180, 189, 190]},
+    "differential_enrichment": {
+        "en": "Differential signals & enrichment", "zh": "差异信号与富集分析",
+        "help": "Volcano/MA/Manhattan/GWAS Q–Q, CRISPR screen, GSEA, enrichment dots/bars/networks/maps.",
+        "ids": [33, 34, 44, 45, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 175, 176, 178]},
+    "time_signals": {
+        "en": "Time series, events & signals", "zh": "时间序列、事件与信号",
+        "help": "Trajectories, autocorrelation, calendar/Gantt/event sequences, spectra, chromatograms and spectrograms.",
+        "ids": [22, 23, 60, 61, 62, 75, 77, 181, 182, 183, 184, 185, 187, 188]},
+    "spatial_images": {
+        "en": "Spatial data, maps & images", "zh": "空间数据、地图与图像",
+        "help": "Coordinates, grids, vector fields, schematic maps, multichannel images, ROI and colocalization.",
+        "ids": [25, 28, 29, 192, 193, 194, 195, 204, 205, 206]},
+    "networks_trees": {
+        "en": "Networks, dendrograms & trees", "zh": "网络、树状图与系统发育",
+        "help": "Modules, bipartite/directed networks, degree/centrality, dendrograms, phylogenies and circular trees.",
+        "ids": [26, 27, 196, 197, 198, 199, 200, 201, 202, 203]},
+    "workflows_concepts": {
+        "en": "Workflows, study design & concepts", "zh": "流程、研究设计与概念图",
+        "help": "Decision trees, timelines, study design, mechanism schematics and data provenance.",
+        "ids": [31, 186, 207, 208, 209, 215]},
+    "multipanel_quality": {
+        "en": "Multipanel figures & data quality", "zh": "多面板图与数据质量",
+        "help": "Main/supplementary layouts, hero/inset and QC composites plus missingness patterns.",
+        "ids": [32, 210, 211, 212, 213, 214]},
+}
+
+assert sorted(i for c in COLLECTIONS.values() for i in c["ids"]) == list(range(1, 217)), \
+    "Browse taxonomy must cover every chart exactly once"
 
 
 def sheet_font(size):
@@ -115,50 +194,8 @@ for i, item in enumerate(items):
                         yy + 42 + (270 - image.height) // 2))
 sheet.save(BASE / "gallery_contact_sheet.jpg", quality=90)
 
-cards = []
-for item in items:
-    cards.append(f'''<figure data-group="{item['group']}" data-search="{item['num']} {item['title']} {item['desc']}">
-<a href="{item['png']}"><img src="{item['png']}" alt="{item['title']}" loading="lazy"></a>
-<figcaption><b>{item['num']} · {item['title']}</b><span>{item['desc']}</span>
-<small>{item['group_label']} · {item['contract']} · QA {item['verdict']}</small>
-<span class="links"><a href="{item['pdf']}">PDF</a><a href="{item['png']}">PNG</a>
-<a href="{item['svg']}">SVG</a><a href="{item['xlsx']}">Excel</a>
-<a href="{item['code']}">Python</a><a href="{item['name']}.source.tsv">TSV</a></span>
-</figcaption></figure>''')
-
-group_options = "".join(f'<option value="{key}">{GROUP_LABELS[key]}</option>' for key in GROUP_EN)
-html = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scientific chart gallery · {TOTAL_CHARTS} DEMO</title><style>
-body{{margin:0;background:#f4f6f8;color:#20242a;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif}}
-header{{padding:34px 5vw 20px;background:#333e50;color:white}}header h1{{margin:0 0 8px;font-size:26px}}
-header p{{margin:4px 0;color:#d5dde7;max-width:1000px}}main{{padding:24px 4vw 50px}}
-.note{{background:#fff3df;border-left:4px solid #d97925;padding:12px 16px;margin-bottom:18px}}
-.controls{{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}}input,select{{font:inherit;padding:8px 10px;border:1px solid #ccd4dc;border-radius:4px;background:white}}
-input{{min-width:280px}}.count{{align-self:center;color:#556170}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}}
-figure{{margin:0;background:white;border:1px solid #dde3e9;border-radius:6px;overflow:hidden}}
-figure>a{{display:block;background:white;padding:10px;text-align:center}}figure img{{max-width:100%;height:250px;object-fit:contain}}
-figcaption{{padding:0 14px 14px}}figcaption b{{display:block;font-size:14px}}figcaption span{{display:block;color:#566170;margin-top:4px}}
-figcaption small{{display:block;color:#7a8491;margin-top:8px;word-break:break-word}}
-.links{{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}}.links a{{color:#3b6fb6;text-decoration:none;font-weight:600}}
-</style></head><body><header><h1>Scientific chart gallery</h1>
-<p>{TOTAL_CHARTS} chart examples · standard 120/183 mm or Nature 89/183 mm · editable PDF/SVG · 600 dpi PNG · Excel + Python + plotted TSV</p>
-<p>All examples use deterministic synthetic data solely to demonstrate chart grammar and layout.</p></header><main>
-<div class="note"><b>DEMO only.</b> 数值、分组、地图区域、图像与流程均为示意，不是真实实验结果。真实任务请提供自己的数据并先完成数据审计。</div>
-<p><a href="gallery_contact_sheet.jpg"><img src="gallery_contact_sheet.jpg" alt="All chart contact sheet" style="width:100%;height:auto;border:1px solid #dde3e9;background:white"></a></p>
-<div class="controls"><input id="q" type="search" placeholder="Search number, chart or use case" aria-label="Search charts">
-<select id="group" aria-label="Filter group"><option value="">All groups</option>{group_options}</select>
-<span class="count" id="count">{len(items)} charts</span></div>
-<div class="grid" id="grid">{''.join(cards)}</div></main>
-<script>
-const q=document.getElementById('q'), group=document.getElementById('group');
-function filter(){{const term=q.value.toLowerCase();let n=0;document.querySelectorAll('figure').forEach(f=>{{
-const show=(!group.value||f.dataset.group===group.value)&&(!term||f.dataset.search.toLowerCase().includes(term));
-f.hidden=!show;if(show)n++;}});document.getElementById('count').textContent=n+' charts';}}
-q.addEventListener('input',filter);group.addEventListener('change',filter);
-</script></body></html>'''
-(BASE / "index.html").write_text(html, encoding="utf-8")
+# Task-browse taxonomy, README sections, searchable HTML and Plotly explorer.
+build_browse_outputs(items, COLLECTIONS, BASE, SKILL)
 (BASE / "gallery_index.json").write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 aggregate = [{"name": x["name"], "group": x["group"], "title": x["title"],
               "size_mm": [round((BASE / f"{x['name']}.pdf").exists() and
@@ -168,19 +205,4 @@ aggregate = [{"name": x["name"], "group": x["group"], "title": x["title"],
              for x in items if (BASE / f"{x['name']}.manifest.json").exists()]
 (BASE / "gallery_manifest.json").write_text(json.dumps(aggregate, ensure_ascii=False, indent=2), encoding="utf-8")
 
-ref = ["# Chart Example Gallery", "",
-       "Open `gallery/index.html` from a source checkout. Set `GALLERY_OUT` to use another output directory.",
-       f"The gallery contains **{TOTAL_CHARTS} examples**. Each has PNG, PDF, SVG, XLSX, Python, source TSV and manifest. All are labelled DEMO where generated from gallery data and use deterministic synthetic data for encoding/layout only.",
-       "Regenerate from the repository root:", "", "```bash",
-       "python -m pip install -r requirements.txt",
-       "python scripts/generate_chart_gallery.py",
-       "python scripts/generate_chart_gallery_extensions.py",
-       "python scripts/generate_chart_gallery_more.py",
-       "python scripts/generate_charts_extra.py",
-       "python scripts/build_gallery_index.py", "```", "",
-       "Use `ONLY=function_name` for legacy generators or `START=046 END=090` for the registry generator. Never use gallery values as scientific results.", "",
-       "| # | Group | Chart | Data contract | Use |", "|---|---|---|---|---|"]
-for spec in ITEMS:
-    ref.append(f"| {spec.chart_id} | {GROUP_LABELS[spec.group]} | {spec.title} | `{spec.contract}` | {spec.description} |")
-(SKILL / "references" / "chart-gallery.md").write_text("\n".join(ref) + "\n", encoding="utf-8")
 print("INDEX_OK", len(items))

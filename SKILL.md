@@ -121,7 +121,7 @@ Load references only when needed:
 - `references/design-system.md` for typography, color, spacing and layout.
 - `references/statistics-in-figures.md` for uncertainty and statistical encoding.
 - `references/export-illustrator.md` for PDF/SVG editability and export troubleshooting.
-- `references/chart-gallery.md` for 216 visual examples with data contracts, PNG/PDF/SVG, XLSX, Python and source data.
+- `references/chart-gallery.md` for 216 visual examples in 17 task-based browsing collections, with data contracts, PNG/PDF/SVG, XLSX, Python and source data. Open `gallery/index.html` for searchable previews and `gallery/plotly.html` for offline interactive inspection of plotted source tables.
 - `references/rna-seq-legacy.md` for optional RNA-seq recipes.
 - `references/personal-ppt.md` only when that personal dark slide style is explicitly requested.
 

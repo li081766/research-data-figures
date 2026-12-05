@@ -34,6 +34,9 @@ PRIVATE_PATTERNS = [
     (r"(?i)(?:password|passwd|secret|api[_-]?key|token)\s*[:=]\s*['\"][^'\"]{12,}['\"]", "possible credential assignment"),
 ]
 ALLOW_PATHS = {"scripts/audit_release.py"}
+# Minified third-party browser bundles contain framework strings that look
+# like credential assignments but are not project code or secrets.
+SKIP_TEXT_PREFIXES = {"gallery/vendor/"}
 
 
 def iter_files(root: Path):
@@ -52,7 +55,8 @@ def audit(root: Path, max_file_mb: float = 20):
         if size > max_file_mb * 1024 * 1024:
             findings.append({"severity": "ERROR", "path": rel, "kind": "large_file",
                              "detail": f"{size / 1024 / 1024:.1f} MB"})
-        if path.suffix.lower() not in TEXT_SUFFIXES or rel in ALLOW_PATHS:
+        if (path.suffix.lower() not in TEXT_SUFFIXES or rel in ALLOW_PATHS or
+                any(rel.startswith(prefix) for prefix in SKIP_TEXT_PREFIXES)):
             continue
         scanned += 1
         try:

@@ -35,6 +35,21 @@ def test_adaptive_sizes():
         resolve_size("square")
 
 
+def test_browse_taxonomy_and_generated_readme_gallery():
+    from build_gallery_index import COLLECTIONS
+    assigned = [i for config in COLLECTIONS.values() for i in config["ids"]]
+    assert len(COLLECTIONS) == 17
+    assert sorted(assigned) == list(range(1, 217))
+    assert len(set(assigned)) == 216
+    for readme in [Path(__file__).parents[1] / "README.md",
+                   Path(__file__).parents[1] / "README.zh-CN.md"]:
+        text = readme.read_text(encoding="utf-8")
+        assert text.count("<details>") == 17
+        assert text.count('width="250"') == 216
+        assert "plotly.html" in text
+        assert "## What is included" in text or "## 包含内容" in text
+
+
 def test_semantic_aspect_and_balanced_single_panel(tmp_path):
     from nature_style import _main_axes
 

@@ -15,7 +15,10 @@
     "xlsx": "01_distribution_histogram.xlsx",
     "code": "01_distribution_histogram.py",
     "verdict": "PASS",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "002",
@@ -33,7 +36,10 @@
     "xlsx": "02_distribution_ecdf.xlsx",
     "code": "02_distribution_ecdf.py",
     "verdict": "PASS",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "003",
@@ -51,7 +57,10 @@
     "xlsx": "03_comparison_jitter_box.xlsx",
     "code": "03_comparison_jitter_box.py",
     "verdict": "PASS",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "004",
@@ -69,7 +78,10 @@
     "xlsx": "04_comparison_paired_slope.xlsx",
     "code": "04_comparison_paired_slope.py",
     "verdict": "PASS",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "005",
@@ -87,7 +99,10 @@
     "xlsx": "05_trend_dose_response.xlsx",
     "code": "05_trend_dose_response.py",
     "verdict": "PASS",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "dose_response",
+    "collection_en": "Dose–response & synergy",
+    "collection_zh": "剂量反应与协同"
   },
   {
     "num": "006",
@@ -105,7 +120,10 @@
     "xlsx": "06_correlation_scatter_regression.xlsx",
     "code": "06_correlation_scatter_regression.py",
     "verdict": "PASS",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "007",
@@ -123,7 +141,10 @@
     "xlsx": "07_multivariate_correlation_heatmap.xlsx",
     "code": "07_multivariate_correlation_heatmap.py",
     "verdict": "PASS",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "008",
@@ -141,7 +162,10 @@
     "xlsx": "08_multivariate_pca.xlsx",
     "code": "08_multivariate_pca.py",
     "verdict": "PASS",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "009",
@@ -159,7 +183,10 @@
     "xlsx": "09_multivariate_heatmap.xlsx",
     "code": "09_multivariate_heatmap.py",
     "verdict": "PASS",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "010",
@@ -177,7 +204,10 @@
     "xlsx": "10_multivariate_pairplot.xlsx",
     "code": "10_multivariate_pairplot.py",
     "verdict": "PASS",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "011",
@@ -195,7 +225,10 @@
     "xlsx": "11_composition_stacked_proportion.xlsx",
     "code": "11_composition_stacked_proportion.py",
     "verdict": "PASS",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "012",
@@ -213,7 +246,10 @@
     "xlsx": "12_composition_waffle.xlsx",
     "code": "12_composition_waffle.py",
     "verdict": "PASS",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "013",
@@ -231,7 +267,10 @@
     "xlsx": "13_ranking_lollipop.xlsx",
     "code": "13_ranking_lollipop.py",
     "verdict": "PASS",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "014",
@@ -249,7 +288,10 @@
     "xlsx": "14_uncertainty_forest_plot.xlsx",
     "code": "14_uncertainty_forest_plot.py",
     "verdict": "PASS",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "015",
@@ -267,7 +309,10 @@
     "xlsx": "15_prediction_calibration.xlsx",
     "code": "15_prediction_calibration.py",
     "verdict": "PASS",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "016",
@@ -285,7 +330,10 @@
     "xlsx": "16_prediction_roc.xlsx",
     "code": "16_prediction_roc.py",
     "verdict": "PASS",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "017",
@@ -303,7 +351,10 @@
     "xlsx": "17_prediction_pr.xlsx",
     "code": "17_prediction_pr.py",
     "verdict": "PASS",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "018",
@@ -321,7 +372,10 @@
     "xlsx": "18_survival_kaplan_meier.xlsx",
     "code": "18_survival_kaplan_meier.py",
     "verdict": "PASS",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "019",
@@ -339,7 +393,10 @@
     "xlsx": "19_sets_venn.xlsx",
     "code": "19_sets_venn.py",
     "verdict": "PASS",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "020",
@@ -357,7 +414,10 @@
     "xlsx": "20_sets_upset.xlsx",
     "code": "20_sets_upset.py",
     "verdict": "PASS",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "021",
@@ -375,7 +435,10 @@
     "xlsx": "21_flow_sankey.xlsx",
     "code": "21_flow_sankey.py",
     "verdict": "PASS",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "022",
@@ -393,7 +456,10 @@
     "xlsx": "22_time_series_ci.xlsx",
     "code": "22_time_series_ci.py",
     "verdict": "PASS",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "023",
@@ -411,7 +477,10 @@
     "xlsx": "23_signal_spectra.xlsx",
     "code": "23_signal_spectra.py",
     "verdict": "PASS",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "024",
@@ -429,7 +498,10 @@
     "xlsx": "24_signal_genomic_tracks.xlsx",
     "code": "24_signal_genomic_tracks.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "025",
@@ -447,7 +519,10 @@
     "xlsx": "25_spatial_choropleth_schematic.xlsx",
     "code": "25_spatial_choropleth_schematic.py",
     "verdict": "PASS",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "026",
@@ -465,7 +540,10 @@
     "xlsx": "26_network_node_link.xlsx",
     "code": "26_network_node_link.py",
     "verdict": "PASS",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "027",
@@ -483,7 +561,10 @@
     "xlsx": "27_network_tree.xlsx",
     "code": "27_network_tree.py",
     "verdict": "PASS",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "028",
@@ -501,7 +582,10 @@
     "xlsx": "28_image_scale_bar.xlsx",
     "code": "28_image_scale_bar.py",
     "verdict": "PASS",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "029",
@@ -519,7 +603,10 @@
     "xlsx": "29_spatial_expression.xlsx",
     "code": "29_spatial_expression.py",
     "verdict": "PASS",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "030",
@@ -537,7 +624,10 @@
     "xlsx": "30_response_surface_contour.xlsx",
     "code": "30_response_surface_contour.py",
     "verdict": "PASS",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "031",
@@ -555,7 +645,10 @@
     "xlsx": "31_conceptual_workflow.xlsx",
     "code": "31_conceptual_workflow.py",
     "verdict": "PASS",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "032",
@@ -573,7 +666,10 @@
     "xlsx": "32_multipanel_example.xlsx",
     "code": "32_multipanel_example.py",
     "verdict": "PASS",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "033",
@@ -591,7 +687,10 @@
     "xlsx": "33_differential_volcano.xlsx",
     "code": "33_differential_volcano.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "034",
@@ -609,7 +708,10 @@
     "xlsx": "34_differential_manhattan.xlsx",
     "code": "34_differential_manhattan.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "035",
@@ -627,7 +729,10 @@
     "xlsx": "35_singlecell_marker_dotplot.xlsx",
     "code": "35_singlecell_marker_dotplot.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "036",
@@ -645,7 +750,10 @@
     "xlsx": "36_genomics_oncoprint.xlsx",
     "code": "36_genomics_oncoprint.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "037",
@@ -663,7 +771,10 @@
     "xlsx": "37_composition_ternary.xlsx",
     "code": "37_composition_ternary.py",
     "verdict": "PASS",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "038",
@@ -681,7 +792,10 @@
     "xlsx": "38_multivariate_radar.xlsx",
     "code": "38_multivariate_radar.py",
     "verdict": "PASS",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "039",
@@ -699,7 +813,10 @@
     "xlsx": "39_comparison_dumbbell.xlsx",
     "code": "39_comparison_dumbbell.py",
     "verdict": "PASS",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "040",
@@ -717,7 +834,10 @@
     "xlsx": "40_clinical_swimmer.xlsx",
     "code": "40_clinical_swimmer.py",
     "verdict": "PASS",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "041",
@@ -735,7 +855,10 @@
     "xlsx": "41_clinical_decision_curve.xlsx",
     "code": "41_clinical_decision_curve.py",
     "verdict": "PASS",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "042",
@@ -753,7 +876,10 @@
     "xlsx": "42_clinical_waterfall.xlsx",
     "code": "42_clinical_waterfall.py",
     "verdict": "PASS",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "043",
@@ -771,7 +897,10 @@
     "xlsx": "43_singlecell_umap.xlsx",
     "code": "43_singlecell_umap.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "044",
@@ -789,7 +918,10 @@
     "xlsx": "44_differential_effect_comparison.xlsx",
     "code": "44_differential_effect_comparison.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "045",
@@ -807,7 +939,10 @@
     "xlsx": "45_enrichment_grouped_bubble.xlsx",
     "code": "45_enrichment_grouped_bubble.py",
     "verdict": "PASS",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "046",
@@ -825,7 +960,10 @@
     "xlsx": "046_comparison_raincloud.xlsx",
     "code": "046_comparison_raincloud.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "047",
@@ -843,7 +981,10 @@
     "xlsx": "047_comparison_violin_points.xlsx",
     "code": "047_comparison_violin_points.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "048",
@@ -861,7 +1002,10 @@
     "xlsx": "048_comparison_boxen.xlsx",
     "code": "048_comparison_boxen.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "049",
@@ -879,7 +1023,10 @@
     "xlsx": "049_comparison_strip.xlsx",
     "code": "049_comparison_strip.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "050",
@@ -897,7 +1044,10 @@
     "xlsx": "050_comparison_swarm.xlsx",
     "code": "050_comparison_swarm.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "051",
@@ -915,7 +1065,10 @@
     "xlsx": "051_distribution_ridgeline.xlsx",
     "code": "051_distribution_ridgeline.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "052",
@@ -933,7 +1086,10 @@
     "xlsx": "052_comparison_bar_points.xlsx",
     "code": "052_comparison_bar_points.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "053",
@@ -951,7 +1107,10 @@
     "xlsx": "053_comparison_mean_ci.xlsx",
     "code": "053_comparison_mean_ci.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "054",
@@ -969,7 +1128,10 @@
     "xlsx": "054_paired_delta.xlsx",
     "code": "054_paired_delta.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "055",
@@ -987,7 +1149,10 @@
     "xlsx": "055_repeated_measures_interaction.xlsx",
     "code": "055_repeated_measures_interaction.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "056",
@@ -1005,7 +1170,10 @@
     "xlsx": "056_comparison_split_violin.xlsx",
     "code": "056_comparison_split_violin.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "057",
@@ -1023,7 +1191,10 @@
     "xlsx": "057_agreement_bland_altman.xlsx",
     "code": "057_agreement_bland_altman.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "058",
@@ -1041,7 +1212,10 @@
     "xlsx": "058_distribution_qq.xlsx",
     "code": "058_distribution_qq.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "059",
@@ -1059,7 +1233,10 @@
     "xlsx": "059_distribution_pp.xlsx",
     "code": "059_distribution_pp.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "060",
@@ -1077,7 +1254,10 @@
     "xlsx": "060_time_lag_plot.xlsx",
     "code": "060_time_lag_plot.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "061",
@@ -1095,7 +1275,10 @@
     "xlsx": "061_time_autocorrelation.xlsx",
     "code": "061_time_autocorrelation.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "062",
@@ -1113,7 +1296,10 @@
     "xlsx": "062_time_partial_autocorrelation.xlsx",
     "code": "062_time_partial_autocorrelation.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "063",
@@ -1131,7 +1317,10 @@
     "xlsx": "063_trend_lowess.xlsx",
     "code": "063_trend_lowess.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "064",
@@ -1149,7 +1338,10 @@
     "xlsx": "064_trend_segmented.xlsx",
     "code": "064_trend_segmented.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "065",
@@ -1167,7 +1359,10 @@
     "xlsx": "065_trend_theil_sen.xlsx",
     "code": "065_trend_theil_sen.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "066",
@@ -1185,7 +1380,10 @@
     "xlsx": "066_trend_polynomial.xlsx",
     "code": "066_trend_polynomial.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "067",
@@ -1203,7 +1401,10 @@
     "xlsx": "067_correlation_density_2d.xlsx",
     "code": "067_correlation_density_2d.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "068",
@@ -1221,7 +1422,10 @@
     "xlsx": "068_correlation_hexbin.xlsx",
     "code": "068_correlation_hexbin.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "069",
@@ -1239,7 +1443,10 @@
     "xlsx": "069_correlation_marginal_hist.xlsx",
     "code": "069_correlation_marginal_hist.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "070",
@@ -1257,7 +1464,10 @@
     "xlsx": "070_correlation_marginal_density.xlsx",
     "code": "070_correlation_marginal_density.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "071",
@@ -1275,7 +1485,10 @@
     "xlsx": "071_correlation_bubble.xlsx",
     "code": "071_correlation_bubble.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "072",
@@ -1293,7 +1506,10 @@
     "xlsx": "072_relationship_facet_grid.xlsx",
     "code": "072_relationship_facet_grid.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "073",
@@ -1311,7 +1527,10 @@
     "xlsx": "073_ranking_slope.xlsx",
     "code": "073_ranking_slope.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "074",
@@ -1329,7 +1548,10 @@
     "xlsx": "074_ranking_bump.xlsx",
     "code": "074_ranking_bump.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "075",
@@ -1347,7 +1569,10 @@
     "xlsx": "075_trend_area.xlsx",
     "code": "075_trend_area.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "076",
@@ -1365,7 +1590,10 @@
     "xlsx": "076_composition_stacked_area.xlsx",
     "code": "076_composition_stacked_area.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "077",
@@ -1383,7 +1611,10 @@
     "xlsx": "077_events_raster.xlsx",
     "code": "077_events_raster.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "078",
@@ -1401,7 +1632,10 @@
     "xlsx": "078_prediction_interval_band.xlsx",
     "code": "078_prediction_interval_band.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "079",
@@ -1419,7 +1653,10 @@
     "xlsx": "079_uncertainty_horizontal_errorbar.xlsx",
     "code": "079_uncertainty_horizontal_errorbar.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "080",
@@ -1437,7 +1674,10 @@
     "xlsx": "080_comparison_normalized_change.xlsx",
     "code": "080_comparison_normalized_change.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "081",
@@ -1455,7 +1695,10 @@
     "xlsx": "081_distribution_facet_histogram.xlsx",
     "code": "081_distribution_facet_histogram.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "082",
@@ -1473,7 +1716,10 @@
     "xlsx": "082_comparison_horizontal_box.xlsx",
     "code": "082_comparison_horizontal_box.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "083",
@@ -1491,7 +1737,10 @@
     "xlsx": "083_distribution_log_axis.xlsx",
     "code": "083_distribution_log_axis.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "084",
@@ -1509,7 +1758,10 @@
     "xlsx": "084_ecdf_difference.xlsx",
     "code": "084_ecdf_difference.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "085",
@@ -1527,7 +1779,10 @@
     "xlsx": "085_quantile_comparison.xlsx",
     "code": "085_quantile_comparison.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "086",
@@ -1545,7 +1800,10 @@
     "xlsx": "086_regression_residual_fitted.xlsx",
     "code": "086_regression_residual_fitted.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "087",
@@ -1563,7 +1821,10 @@
     "xlsx": "087_regression_scale_location.xlsx",
     "code": "087_regression_scale_location.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "088",
@@ -1581,7 +1842,10 @@
     "xlsx": "088_correlation_lollipop.xlsx",
     "code": "088_correlation_lollipop.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "089",
@@ -1599,7 +1863,10 @@
     "xlsx": "089_regression_added_variable.xlsx",
     "code": "089_regression_added_variable.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "correlation_regression",
+    "collection_en": "Correlation, regression & agreement",
+    "collection_zh": "相关、回归与一致性"
   },
   {
     "num": "090",
@@ -1617,7 +1884,10 @@
     "xlsx": "090_dose_four_parameter.xlsx",
     "code": "090_dose_four_parameter.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "dose_response",
+    "collection_en": "Dose–response & synergy",
+    "collection_zh": "剂量反应与协同"
   },
   {
     "num": "091",
@@ -1635,7 +1905,10 @@
     "xlsx": "091_multivariate_clustermap.xlsx",
     "code": "091_multivariate_clustermap.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "092",
@@ -1653,7 +1926,10 @@
     "xlsx": "092_multivariate_annotated_heatmap.xlsx",
     "code": "092_multivariate_annotated_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "093",
@@ -1671,7 +1947,10 @@
     "xlsx": "093_multivariate_distance.xlsx",
     "code": "093_multivariate_distance.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "094",
@@ -1689,7 +1968,10 @@
     "xlsx": "094_multivariate_covariance.xlsx",
     "code": "094_multivariate_covariance.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "095",
@@ -1707,7 +1989,10 @@
     "xlsx": "095_pca_loadings.xlsx",
     "code": "095_pca_loadings.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "096",
@@ -1725,7 +2010,10 @@
     "xlsx": "096_pca_biplot.xlsx",
     "code": "096_pca_biplot.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "097",
@@ -1743,7 +2031,10 @@
     "xlsx": "097_pca_scree.xlsx",
     "code": "097_pca_scree.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "098",
@@ -1761,7 +2052,10 @@
     "xlsx": "098_ordination_pcoa.xlsx",
     "code": "098_ordination_pcoa.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "099",
@@ -1779,7 +2073,10 @@
     "xlsx": "099_ordination_nmds.xlsx",
     "code": "099_ordination_nmds.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "100",
@@ -1797,7 +2094,10 @@
     "xlsx": "100_ordination_lda.xlsx",
     "code": "100_ordination_lda.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "101",
@@ -1815,7 +2115,10 @@
     "xlsx": "101_singlecell_tsne.xlsx",
     "code": "101_singlecell_tsne.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "102",
@@ -1833,7 +2136,10 @@
     "xlsx": "102_singlecell_umap_facets.xlsx",
     "code": "102_singlecell_umap_facets.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "103",
@@ -1851,7 +2157,10 @@
     "xlsx": "103_multivariate_parallel_coordinates.xlsx",
     "code": "103_multivariate_parallel_coordinates.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "104",
@@ -1869,7 +2178,10 @@
     "xlsx": "104_multivariate_andrews.xlsx",
     "code": "104_multivariate_andrews.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "105",
@@ -1887,7 +2199,10 @@
     "xlsx": "105_radar_small_multiples.xlsx",
     "code": "105_radar_small_multiples.py",
     "verdict": "not run",
-    "group_image": "group_multivariate_matrices.jpg"
+    "group_image": "group_multivariate_matrices.jpg",
+    "collection": "multivariate_ordination",
+    "collection_en": "Multivariate, matrices & ordination",
+    "collection_zh": "多元分析、矩阵与排序"
   },
   {
     "num": "106",
@@ -1905,7 +2220,10 @@
     "xlsx": "106_polar_bar.xlsx",
     "code": "106_polar_bar.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "107",
@@ -1923,7 +2241,10 @@
     "xlsx": "107_circular_histogram.xlsx",
     "code": "107_circular_histogram.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "distributions",
+    "collection_en": "Distributions & densities",
+    "collection_zh": "分布与密度"
   },
   {
     "num": "108",
@@ -1941,7 +2262,10 @@
     "xlsx": "108_composition_stacked_100.xlsx",
     "code": "108_composition_stacked_100.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "109",
@@ -1959,7 +2283,10 @@
     "xlsx": "109_composition_likert.xlsx",
     "code": "109_composition_likert.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "110",
@@ -1977,7 +2304,10 @@
     "xlsx": "110_composition_marimekko.xlsx",
     "code": "110_composition_marimekko.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "111",
@@ -1995,7 +2325,10 @@
     "xlsx": "111_composition_treemap.xlsx",
     "code": "111_composition_treemap.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "112",
@@ -2013,7 +2346,10 @@
     "xlsx": "112_composition_icicle.xlsx",
     "code": "112_composition_icicle.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "113",
@@ -2031,7 +2367,10 @@
     "xlsx": "113_composition_sunburst.xlsx",
     "code": "113_composition_sunburst.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "114",
@@ -2049,7 +2388,10 @@
     "xlsx": "114_composition_packed_circles.xlsx",
     "code": "114_composition_packed_circles.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "115",
@@ -2067,7 +2409,10 @@
     "xlsx": "115_ranking_waterfall_contribution.xlsx",
     "code": "115_ranking_waterfall_contribution.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "116",
@@ -2085,7 +2430,10 @@
     "xlsx": "116_ranking_pareto.xlsx",
     "code": "116_ranking_pareto.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "117",
@@ -2103,7 +2451,10 @@
     "xlsx": "117_composition_funnel.xlsx",
     "code": "117_composition_funnel.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "118",
@@ -2121,7 +2472,10 @@
     "xlsx": "118_uncertainty_bullet.xlsx",
     "code": "118_uncertainty_bullet.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "119",
@@ -2139,7 +2493,10 @@
     "xlsx": "119_ranking_dot.xlsx",
     "code": "119_ranking_dot.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "120",
@@ -2157,7 +2514,10 @@
     "xlsx": "120_comparison_grouped_lollipop.xlsx",
     "code": "120_comparison_grouped_lollipop.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "121",
@@ -2175,7 +2535,10 @@
     "xlsx": "121_comparison_connected_dot_ci.xlsx",
     "code": "121_comparison_connected_dot_ci.py",
     "verdict": "not run",
-    "group_image": "group_distributions_comparisons.jpg"
+    "group_image": "group_distributions_comparisons.jpg",
+    "collection": "group_comparisons",
+    "collection_en": "Group comparisons & paired changes",
+    "collection_zh": "组间比较与配对变化"
   },
   {
     "num": "122",
@@ -2193,7 +2556,10 @@
     "xlsx": "122_forest_smd.xlsx",
     "code": "122_forest_smd.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "123",
@@ -2211,7 +2577,10 @@
     "xlsx": "123_forest_subgroup.xlsx",
     "code": "123_forest_subgroup.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   },
   {
     "num": "124",
@@ -2229,7 +2598,10 @@
     "xlsx": "124_prediction_roc_multi.xlsx",
     "code": "124_prediction_roc_multi.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "125",
@@ -2247,7 +2619,10 @@
     "xlsx": "125_prediction_pr_multi.xlsx",
     "code": "125_prediction_pr_multi.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "126",
@@ -2265,7 +2640,10 @@
     "xlsx": "126_prediction_confusion.xlsx",
     "code": "126_prediction_confusion.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "127",
@@ -2283,7 +2661,10 @@
     "xlsx": "127_prediction_confusion_normalized.xlsx",
     "code": "127_prediction_confusion_normalized.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "128",
@@ -2301,7 +2682,10 @@
     "xlsx": "128_prediction_gains.xlsx",
     "code": "128_prediction_gains.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "129",
@@ -2319,7 +2703,10 @@
     "xlsx": "129_prediction_lift.xlsx",
     "code": "129_prediction_lift.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "130",
@@ -2337,7 +2724,10 @@
     "xlsx": "130_prediction_calibration_hist.xlsx",
     "code": "130_prediction_calibration_hist.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "131",
@@ -2355,7 +2745,10 @@
     "xlsx": "131_prediction_learning_curve.xlsx",
     "code": "131_prediction_learning_curve.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "132",
@@ -2373,7 +2766,10 @@
     "xlsx": "132_prediction_validation_curve.xlsx",
     "code": "132_prediction_validation_curve.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "133",
@@ -2391,7 +2787,10 @@
     "xlsx": "133_prediction_risk_distribution.xlsx",
     "code": "133_prediction_risk_distribution.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "134",
@@ -2409,7 +2808,10 @@
     "xlsx": "134_prediction_threshold_metrics.xlsx",
     "code": "134_prediction_threshold_metrics.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "135",
@@ -2427,7 +2829,10 @@
     "xlsx": "135_shap_summary.xlsx",
     "code": "135_shap_summary.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "prediction_models",
+    "collection_en": "Prediction, diagnostics & explainability",
+    "collection_zh": "预测、模型诊断与可解释性"
   },
   {
     "num": "136",
@@ -2445,7 +2850,10 @@
     "xlsx": "136_survival_risk_table.xlsx",
     "code": "136_survival_risk_table.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "137",
@@ -2463,7 +2871,10 @@
     "xlsx": "137_survival_faceted.xlsx",
     "code": "137_survival_faceted.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "138",
@@ -2481,7 +2892,10 @@
     "xlsx": "138_survival_cumulative_incidence.xlsx",
     "code": "138_survival_cumulative_incidence.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "139",
@@ -2499,7 +2913,10 @@
     "xlsx": "139_clinical_cox_forest.xlsx",
     "code": "139_clinical_cox_forest.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "140",
@@ -2517,7 +2934,10 @@
     "xlsx": "140_clinical_swimmer_events.xlsx",
     "code": "140_clinical_swimmer_events.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "141",
@@ -2535,7 +2955,10 @@
     "xlsx": "141_clinical_spider.xlsx",
     "code": "141_clinical_spider.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "142",
@@ -2553,7 +2976,10 @@
     "xlsx": "142_clinical_waterfall_annotated.xlsx",
     "code": "142_clinical_waterfall_annotated.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "survival_clinical",
+    "collection_en": "Survival, oncology & clinical trajectories",
+    "collection_zh": "生存、肿瘤与临床轨迹"
   },
   {
     "num": "143",
@@ -2571,7 +2997,10 @@
     "xlsx": "143_flow_response_sankey.xlsx",
     "code": "143_flow_response_sankey.py",
     "verdict": "not run",
-    "group_image": "group_clinical_survival.jpg"
+    "group_image": "group_clinical_survival.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "144",
@@ -2589,7 +3018,10 @@
     "xlsx": "144_flow_alluvial_cohort.xlsx",
     "code": "144_flow_alluvial_cohort.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "145",
@@ -2607,7 +3039,10 @@
     "xlsx": "145_sets_parallel.xlsx",
     "code": "145_sets_parallel.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "146",
@@ -2625,7 +3060,10 @@
     "xlsx": "146_network_chord.xlsx",
     "code": "146_network_chord.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "147",
@@ -2643,7 +3081,10 @@
     "xlsx": "147_genomics_circos_links.xlsx",
     "code": "147_genomics_circos_links.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "148",
@@ -2661,7 +3102,10 @@
     "xlsx": "148_sets_membership_matrix.xlsx",
     "code": "148_sets_membership_matrix.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "149",
@@ -2679,7 +3123,10 @@
     "xlsx": "149_sets_venn_two.xlsx",
     "code": "149_sets_venn_two.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "150",
@@ -2697,7 +3144,10 @@
     "xlsx": "150_sets_euler_three.xlsx",
     "code": "150_sets_euler_three.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "151",
@@ -2715,7 +3165,10 @@
     "xlsx": "151_sets_heatmap.xlsx",
     "code": "151_sets_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_sets_flow.jpg"
+    "group_image": "group_sets_flow.jpg",
+    "collection": "sets_flows",
+    "collection_en": "Sets, intersections & flows",
+    "collection_zh": "集合、交集与流向"
   },
   {
     "num": "152",
@@ -2733,7 +3186,10 @@
     "xlsx": "152_volcano_faceted.xlsx",
     "code": "152_volcano_faceted.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "153",
@@ -2751,7 +3207,10 @@
     "xlsx": "153_differential_ma.xlsx",
     "code": "153_differential_ma.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "154",
@@ -2769,7 +3228,10 @@
     "xlsx": "154_volcano_labeled.xlsx",
     "code": "154_volcano_labeled.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "155",
@@ -2787,7 +3249,10 @@
     "xlsx": "155_volcano_enrichment_composite.xlsx",
     "code": "155_volcano_enrichment_composite.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "156",
@@ -2805,7 +3270,10 @@
     "xlsx": "156_manhattan_labeled.xlsx",
     "code": "156_manhattan_labeled.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "157",
@@ -2823,7 +3291,10 @@
     "xlsx": "157_gwas_qq.xlsx",
     "code": "157_gwas_qq.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "158",
@@ -2841,7 +3312,10 @@
     "xlsx": "158_enrichment_dot.xlsx",
     "code": "158_enrichment_dot.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "159",
@@ -2859,7 +3333,10 @@
     "xlsx": "159_enrichment_bar_count.xlsx",
     "code": "159_enrichment_bar_count.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "160",
@@ -2877,7 +3354,10 @@
     "xlsx": "160_gsea_running_score.xlsx",
     "code": "160_gsea_running_score.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "161",
@@ -2895,7 +3375,10 @@
     "xlsx": "161_enrichment_network.xlsx",
     "code": "161_enrichment_network.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "162",
@@ -2913,7 +3396,10 @@
     "xlsx": "162_enrichment_cnet.xlsx",
     "code": "162_enrichment_cnet.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "163",
@@ -2931,7 +3417,10 @@
     "xlsx": "163_enrichment_map.xlsx",
     "code": "163_enrichment_map.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "164",
@@ -2949,7 +3438,10 @@
     "xlsx": "164_wgcna_dendrogram.xlsx",
     "code": "164_wgcna_dendrogram.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "165",
@@ -2967,7 +3459,10 @@
     "xlsx": "165_wgcna_module_trait.xlsx",
     "code": "165_wgcna_module_trait.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "166",
@@ -2985,7 +3480,10 @@
     "xlsx": "166_wgcna_eigengene.xlsx",
     "code": "166_wgcna_eigengene.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "167",
@@ -3003,7 +3501,10 @@
     "xlsx": "167_oncoprint_annotated.xlsx",
     "code": "167_oncoprint_annotated.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "168",
@@ -3021,7 +3522,10 @@
     "xlsx": "168_mutation_lollipop.xlsx",
     "code": "168_mutation_lollipop.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "169",
@@ -3039,7 +3543,10 @@
     "xlsx": "169_genomics_cnv_segments.xlsx",
     "code": "169_genomics_cnv_segments.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "170",
@@ -3057,7 +3564,10 @@
     "xlsx": "170_genomics_coverage.xlsx",
     "code": "170_genomics_coverage.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "171",
@@ -3075,7 +3585,10 @@
     "xlsx": "171_circular_tree_heatmap.xlsx",
     "code": "171_circular_tree_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "172",
@@ -3093,7 +3606,10 @@
     "xlsx": "172_circular_bar.xlsx",
     "code": "172_circular_bar.py",
     "verdict": "not run",
-    "group_image": "group_composition_ranking.jpg"
+    "group_image": "group_composition_ranking.jpg",
+    "collection": "composition_ranking",
+    "collection_en": "Composition, ranking & polar",
+    "collection_zh": "组成、排名与极坐标"
   },
   {
     "num": "173",
@@ -3111,7 +3627,10 @@
     "xlsx": "173_genomic_ideogram.xlsx",
     "code": "173_genomic_ideogram.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "174",
@@ -3129,7 +3648,10 @@
     "xlsx": "174_genome_synteny_arcs.xlsx",
     "code": "174_genome_synteny_arcs.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "175",
@@ -3147,7 +3669,10 @@
     "xlsx": "175_crispr_screen_rank.xlsx",
     "code": "175_crispr_screen_rank.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "176",
@@ -3165,7 +3690,10 @@
     "xlsx": "176_differential_heatmap.xlsx",
     "code": "176_differential_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "177",
@@ -3183,7 +3711,10 @@
     "xlsx": "177_sample_correlation_tree.xlsx",
     "code": "177_sample_correlation_tree.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "178",
@@ -3201,7 +3732,10 @@
     "xlsx": "178_gsea_ridge.xlsx",
     "code": "178_gsea_ridge.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "differential_enrichment",
+    "collection_en": "Differential signals & enrichment",
+    "collection_zh": "差异信号与富集分析"
   },
   {
     "num": "179",
@@ -3219,7 +3753,10 @@
     "xlsx": "179_deconvolution_stacked.xlsx",
     "code": "179_deconvolution_stacked.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "180",
@@ -3237,7 +3774,10 @@
     "xlsx": "180_cell_communication_heatmap.xlsx",
     "code": "180_cell_communication_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "181",
@@ -3255,7 +3795,10 @@
     "xlsx": "181_time_multiseries.xlsx",
     "code": "181_time_multiseries.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "182",
@@ -3273,7 +3816,10 @@
     "xlsx": "182_time_calendar_heatmap.xlsx",
     "code": "182_time_calendar_heatmap.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "183",
@@ -3291,7 +3837,10 @@
     "xlsx": "183_time_circadian.xlsx",
     "code": "183_time_circadian.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "184",
@@ -3309,7 +3858,10 @@
     "xlsx": "184_time_gantt.xlsx",
     "code": "184_time_gantt.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "185",
@@ -3327,7 +3879,10 @@
     "xlsx": "185_time_event_sequence.xlsx",
     "code": "185_time_event_sequence.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "186",
@@ -3345,7 +3900,10 @@
     "xlsx": "186_concept_timeline.xlsx",
     "code": "186_concept_timeline.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "187",
@@ -3363,7 +3921,10 @@
     "xlsx": "187_signal_spectrogram.xlsx",
     "code": "187_signal_spectrogram.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "188",
@@ -3381,7 +3942,10 @@
     "xlsx": "188_signal_chromatogram.xlsx",
     "code": "188_signal_chromatogram.py",
     "verdict": "not run",
-    "group_image": "group_time_signals.jpg"
+    "group_image": "group_time_signals.jpg",
+    "collection": "time_signals",
+    "collection_en": "Time series, events & signals",
+    "collection_zh": "时间序列、事件与信号"
   },
   {
     "num": "189",
@@ -3399,7 +3963,10 @@
     "xlsx": "189_qpcr_amplification.xlsx",
     "code": "189_qpcr_amplification.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "190",
@@ -3417,7 +3984,10 @@
     "xlsx": "190_qpcr_melt.xlsx",
     "code": "190_qpcr_melt.py",
     "verdict": "not run",
-    "group_image": "group_omics_enrichment.jpg"
+    "group_image": "group_omics_enrichment.jpg",
+    "collection": "omics_genomics",
+    "collection_en": "Omics, single-cell & genomics",
+    "collection_zh": "组学、单细胞与基因组"
   },
   {
     "num": "191",
@@ -3435,7 +4005,10 @@
     "xlsx": "191_dose_matrix_synergy.xlsx",
     "code": "191_dose_matrix_synergy.py",
     "verdict": "not run",
-    "group_image": "group_trends_relationships.jpg"
+    "group_image": "group_trends_relationships.jpg",
+    "collection": "dose_response",
+    "collection_en": "Dose–response & synergy",
+    "collection_zh": "剂量反应与协同"
   },
   {
     "num": "192",
@@ -3453,7 +4026,10 @@
     "xlsx": "192_spatial_point_map.xlsx",
     "code": "192_spatial_point_map.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "193",
@@ -3471,7 +4047,10 @@
     "xlsx": "193_spatial_grid.xlsx",
     "code": "193_spatial_grid.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "194",
@@ -3489,7 +4068,10 @@
     "xlsx": "194_spatial_vector_field.xlsx",
     "code": "194_spatial_vector_field.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "195",
@@ -3507,7 +4089,10 @@
     "xlsx": "195_spatial_region_bubbles.xlsx",
     "code": "195_spatial_region_bubbles.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "196",
@@ -3525,7 +4110,10 @@
     "xlsx": "196_network_modules.xlsx",
     "code": "196_network_modules.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "197",
@@ -3543,7 +4131,10 @@
     "xlsx": "197_network_bipartite.xlsx",
     "code": "197_network_bipartite.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "198",
@@ -3561,7 +4152,10 @@
     "xlsx": "198_network_directed.xlsx",
     "code": "198_network_directed.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "199",
@@ -3579,7 +4173,10 @@
     "xlsx": "199_network_degree_distribution.xlsx",
     "code": "199_network_degree_distribution.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "200",
@@ -3597,7 +4194,10 @@
     "xlsx": "200_network_centrality.xlsx",
     "code": "200_network_centrality.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "201",
@@ -3615,7 +4215,10 @@
     "xlsx": "201_tree_dendrogram.xlsx",
     "code": "201_tree_dendrogram.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "202",
@@ -3633,7 +4236,10 @@
     "xlsx": "202_tree_phylogeny.xlsx",
     "code": "202_tree_phylogeny.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "203",
@@ -3651,7 +4257,10 @@
     "xlsx": "203_tree_circular.xlsx",
     "code": "203_tree_circular.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "networks_trees",
+    "collection_en": "Networks, dendrograms & trees",
+    "collection_zh": "网络、树状图与系统发育"
   },
   {
     "num": "204",
@@ -3669,7 +4278,10 @@
     "xlsx": "204_image_multichannel.xlsx",
     "code": "204_image_multichannel.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "205",
@@ -3687,7 +4299,10 @@
     "xlsx": "205_image_roi_quantification.xlsx",
     "code": "205_image_roi_quantification.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "206",
@@ -3705,7 +4320,10 @@
     "xlsx": "206_image_colocalization.xlsx",
     "code": "206_image_colocalization.py",
     "verdict": "not run",
-    "group_image": "group_spatial_networks.jpg"
+    "group_image": "group_spatial_networks.jpg",
+    "collection": "spatial_images",
+    "collection_en": "Spatial data, maps & images",
+    "collection_zh": "空间数据、地图与图像"
   },
   {
     "num": "207",
@@ -3723,7 +4341,10 @@
     "xlsx": "207_concept_decision_tree.xlsx",
     "code": "207_concept_decision_tree.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "208",
@@ -3741,7 +4362,10 @@
     "xlsx": "208_concept_study_design.xlsx",
     "code": "208_concept_study_design.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "209",
@@ -3759,7 +4383,10 @@
     "xlsx": "209_concept_mechanism.xlsx",
     "code": "209_concept_mechanism.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "210",
@@ -3777,7 +4404,10 @@
     "xlsx": "210_multipanel_main_figure.xlsx",
     "code": "210_multipanel_main_figure.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "211",
@@ -3795,7 +4425,10 @@
     "xlsx": "211_multipanel_supplementary.xlsx",
     "code": "211_multipanel_supplementary.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "212",
@@ -3813,7 +4446,10 @@
     "xlsx": "212_multipanel_hero_inset.xlsx",
     "code": "212_multipanel_hero_inset.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "213",
@@ -3831,7 +4467,10 @@
     "xlsx": "213_multipanel_qc.xlsx",
     "code": "213_multipanel_qc.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "214",
@@ -3849,7 +4488,10 @@
     "xlsx": "214_data_missingness.xlsx",
     "code": "214_data_missingness.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "multipanel_quality",
+    "collection_en": "Multipanel figures & data quality",
+    "collection_zh": "多面板图与数据质量"
   },
   {
     "num": "215",
@@ -3867,7 +4509,10 @@
     "xlsx": "215_concept_data_provenance.xlsx",
     "code": "215_concept_data_provenance.py",
     "verdict": "not run",
-    "group_image": "group_concept_multipanel.jpg"
+    "group_image": "group_concept_multipanel.jpg",
+    "collection": "workflows_concepts",
+    "collection_en": "Workflows, study design & concepts",
+    "collection_zh": "流程、研究设计与概念图"
   },
   {
     "num": "216",
@@ -3885,6 +4530,9 @@
     "xlsx": "216_forest_heatmap_composite.xlsx",
     "code": "216_forest_heatmap_composite.py",
     "verdict": "not run",
-    "group_image": "group_uncertainty_prediction.jpg"
+    "group_image": "group_uncertainty_prediction.jpg",
+    "collection": "uncertainty_estimates",
+    "collection_en": "Effect estimates & uncertainty",
+    "collection_zh": "效应量与不确定性"
   }
 ]

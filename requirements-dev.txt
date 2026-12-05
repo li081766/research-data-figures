@@ -1,2 +1,5 @@
 -r requirements.txt
 pytest>=7.4,<10
+# Optional: rebuild the offline Plotly data explorer. The generated HTML ships
+# a local plotly.min.js, so viewing gallery/plotly.html does not need Plotly.
+plotly>=5.24,<8
