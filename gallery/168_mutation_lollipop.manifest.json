@@ -1,0 +1,59 @@
+{
+  "chart_id": "168",
+  "caption": "Mutation lollipop. Variant positions along a protein/domain axis.",
+  "statistics": {
+    "variants": 12,
+    "domains": [
+      "Domain A",
+      "Domain B",
+      "Domain C"
+    ],
+    "domain_coordinates": true,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "168",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 94.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": 12,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/168_mutation_lollipop.pdf",
+    "pages": 1,
+    "text_characters": 180,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "168_mutation_lollipop.pdf",
+    ".svg": "168_mutation_lollipop.svg",
+    ".png": "168_mutation_lollipop.png",
+    ".source.tsv": "168_mutation_lollipop.source.tsv",
+    ".xlsx": "168_mutation_lollipop.xlsx",
+    ".py": "168_mutation_lollipop.py",
+    ".manifest.json": "168_mutation_lollipop.manifest.json"
+  }
+}

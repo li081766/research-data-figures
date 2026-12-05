@@ -1,0 +1,52 @@
+{
+  "chart_id": "207",
+  "caption": "Decision tree. Branching decisions and terminal outcomes.",
+  "statistics": {
+    "demo": true,
+    "nodes": 7,
+    "stages": 2,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 110,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 7,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/207_concept_decision_tree.pdf",
+    "pages": 1,
+    "text_characters": 221,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "207_concept_decision_tree.pdf",
+    ".svg": "207_concept_decision_tree.svg",
+    ".png": "207_concept_decision_tree.png",
+    ".source.tsv": "207_concept_decision_tree.source.tsv",
+    ".xlsx": "207_concept_decision_tree.xlsx",
+    ".py": "207_concept_decision_tree.py",
+    ".manifest.json": "207_concept_decision_tree.manifest.json"
+  }
+}

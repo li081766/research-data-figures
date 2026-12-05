@@ -1,19 +1,26 @@
 {
-  "output_prefix": "21_flow_sankey",
+  "chart_id": "021",
+  "caption": "Sankey / alluvial. Quantity-conserving flows between stages.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 69.85,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.75
   },
   "png_dpi": 600,
+  "source_rows": 3,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "21_flow_sankey.pdf",
+    "pdf": "gallery/21_flow_sankey.pdf",
     "pages": 1,
     "text_characters": 37,
     "minimum_glyph_pt": 5.3,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "21_flow_sankey.pdf",
+    ".svg": "21_flow_sankey.svg",
+    ".png": "21_flow_sankey.png",
+    ".source.tsv": "21_flow_sankey.source.tsv",
+    ".xlsx": "21_flow_sankey.xlsx",
+    ".py": "21_flow_sankey.py",
+    ".manifest.json": "21_flow_sankey.manifest.json"
   }
 }

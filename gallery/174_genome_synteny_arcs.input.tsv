@@ -1,0 +1,13 @@
+source_chrom	source_start	source_end	target_chrom	target_start	target_end
+chr1	20	35	chr2	30	45
+chr2	37	52	chr1	52	67
+chr1	54	69	chr2	74	89
+chr2	71	86	chr1	96	111
+chr1	88	103	chr2	118	133
+chr2	105	120	chr1	140	155
+chr1	122	137	chr2	30	45
+chr2	139	154	chr1	52	67
+chr1	156	171	chr2	74	89
+chr2	173	188	chr1	96	111
+chr1	190	205	chr2	118	133
+chr2	207	222	chr1	140	155

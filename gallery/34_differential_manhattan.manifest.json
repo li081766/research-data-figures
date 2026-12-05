@@ -1,5 +1,9 @@
 {
-  "output_prefix": "34_differential_manhattan",
+  "chart_id": "034",
+  "caption": "Manhattan plot. Association signals along genomic coordinates.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
     "width_mm": 182.88,
     "height_mm": 67.82,
@@ -8,13 +12,15 @@
     "height_in": 2.6700787401574804
   },
   "png_dpi": 600,
+  "source_rows": 3360,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "34_differential_manhattan.pdf",
+    "pdf": "gallery/34_differential_manhattan.pdf",
     "pages": 1,
     "text_characters": 77,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "34_differential_manhattan.pdf",
+    ".svg": "34_differential_manhattan.svg",
+    ".png": "34_differential_manhattan.png",
+    ".source.tsv": "34_differential_manhattan.source.tsv",
+    ".xlsx": "34_differential_manhattan.xlsx",
+    ".py": "34_differential_manhattan.py",
+    ".manifest.json": "34_differential_manhattan.manifest.json"
   }
 }

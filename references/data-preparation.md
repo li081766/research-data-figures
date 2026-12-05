@@ -130,6 +130,19 @@ python scripts/prep_data.py clean data.tsv --output-dir qc \
 
 The cleaner never deletes range/category violations or outliers and never imputes values. Use a separate, study-specific script for scientifically justified filtering; preserve its code and exclusion list.
 
+## 7.1 Processed-data workbook required for figure delivery
+
+After plotting, write an `.xlsx` workbook with at least:
+
+- `plotted_data`: the exact rows, aggregated statistics or matrix used by the marks, including group, replicate, uncertainty, threshold and label columns;
+- `input_data`: the pre-plotting table after explicit column mapping, when it differs from the plotted summary; for simple charts it may duplicate `plotted_data`;
+- `data_dictionary`: column name, dtype, confirmed meaning, unit, transformation and role;
+- `figure_metadata`: chart ID/title, input hashes, mapping, filters/exclusions, sample and replicate counts, statistical method, error definition, dimensions, seed and DEMO status.
+
+Keep the corresponding `.source.tsv` as a diff-friendly text copy. Excel is a delivery format, not a substitute for the immutable raw input. If data were aggregated, include both raw observations used for the calculation and the plotted summary when practical. Do not include patient identifiers or unnecessary sensitive columns in the figure workbook.
+
+For registry-driven charts, pass explicit mapping such as `{"group": "treatment", "value": "response"}`. The runtime renames mapped columns but does not implicitly filter missing values, outliers or inconvenient rows; renderers must state any complete-case calculation they perform and record affected row counts.
+
 ## 8. Minimal acceptance gate
 
 Before plotting or modeling, be able to answer yes to:

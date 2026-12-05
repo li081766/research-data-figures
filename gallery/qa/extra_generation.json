@@ -1,0 +1,18 @@
+{
+  "selected": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "records": [
+    {
+      "id": "212",
+      "name": "212_multipanel_hero_inset",
+      "size_mm": [
+        183.0,
+        112
+      ],
+      "rows": 150,
+      "pass": true
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,54 @@
+{
+  "chart_id": "206",
+  "caption": "Colocalization scatter. Two channel intensities and correlation threshold.",
+  "statistics": {
+    "demo": true,
+    "n_complete": 360,
+    "pearson": 0.8110621981754296,
+    "spearman": 0.7238317168085144,
+    "thresholds": {},
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 76,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9921259842519685
+  },
+  "png_dpi": 600,
+  "source_rows": 360,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/206_image_colocalization.pdf",
+    "pages": 1,
+    "text_characters": 197,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "206_image_colocalization.pdf",
+    ".svg": "206_image_colocalization.svg",
+    ".png": "206_image_colocalization.png",
+    ".source.tsv": "206_image_colocalization.source.tsv",
+    ".xlsx": "206_image_colocalization.xlsx",
+    ".py": "206_image_colocalization.py",
+    ".manifest.json": "206_image_colocalization.manifest.json"
+  }
+}

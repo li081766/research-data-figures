@@ -1,20 +1,26 @@
 {
-  "output_prefix": "33_differential_volcano",
+  "chart_id": "033",
+  "caption": "Volcano. Effect size and significance with thresholds.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 81.79,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 3.2200787401574806
   },
   "png_dpi": 600,
+  "source_rows": 1400,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "33_differential_volcano.pdf",
+    "pdf": "gallery/33_differential_volcano.pdf",
     "pages": 1,
     "text_characters": 92,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "33_differential_volcano.pdf",
+    ".svg": "33_differential_volcano.svg",
+    ".png": "33_differential_volcano.png",
+    ".source.tsv": "33_differential_volcano.source.tsv",
+    ".xlsx": "33_differential_volcano.xlsx",
+    ".py": "33_differential_volcano.py",
+    ".manifest.json": "33_differential_volcano.manifest.json"
   }
 }

@@ -1,0 +1,55 @@
+{
+  "chart_id": "058",
+  "caption": "Normal Q-Q plot. Distributional assessment against theoretical quantiles.",
+  "statistics": {
+    "demo": true,
+    "rows": 130,
+    "excluded_missing": 0,
+    "normal_reference": "standard normal order statistics",
+    "slope": 1.122285553512007,
+    "intercept": 0.027422508740221403,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 130,
+  "input_rows": 130,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/058_distribution_qq.pdf",
+    "pages": 1,
+    "text_characters": 96,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "058_distribution_qq.pdf",
+    ".svg": "058_distribution_qq.svg",
+    ".png": "058_distribution_qq.png",
+    ".source.tsv": "058_distribution_qq.source.tsv",
+    ".xlsx": "058_distribution_qq.xlsx",
+    ".py": "058_distribution_qq.py",
+    ".manifest.json": "058_distribution_qq.manifest.json"
+  }
+}

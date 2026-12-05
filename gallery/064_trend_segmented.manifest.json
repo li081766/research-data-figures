@@ -1,0 +1,57 @@
+{
+  "chart_id": "064",
+  "caption": "Segmented regression. Change-point trend with distinct slopes.",
+  "statistics": {
+    "demo": true,
+    "rows": 120,
+    "excluded_missing": 0,
+    "breakpoint": 5.387301607346179,
+    "slope_before": 0.5712701587371779,
+    "slope_after": 1.501054420723503,
+    "slope_change": 0.9297842619863251,
+    "selection": "minimum SSE, central 18-82% candidate x",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 120,
+  "input_rows": 120,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/064_trend_segmented.pdf",
+    "pages": 1,
+    "text_characters": 101,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "064_trend_segmented.pdf",
+    ".svg": "064_trend_segmented.svg",
+    ".png": "064_trend_segmented.png",
+    ".source.tsv": "064_trend_segmented.source.tsv",
+    ".xlsx": "064_trend_segmented.xlsx",
+    ".py": "064_trend_segmented.py",
+    ".manifest.json": "064_trend_segmented.manifest.json"
+  }
+}

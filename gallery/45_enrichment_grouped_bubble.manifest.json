@@ -1,20 +1,26 @@
 {
-  "output_prefix": "45_enrichment_grouped_bubble",
+  "chart_id": "045",
+  "caption": "Grouped enrichment bubble. Significance, effect and gene count across pathways.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 85.85,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 3.3799212598425195
   },
   "png_dpi": 600,
+  "source_rows": 32,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "45_enrichment_grouped_bubble.pdf",
+    "pdf": "gallery/45_enrichment_grouped_bubble.pdf",
     "pages": 1,
     "text_characters": 160,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "45_enrichment_grouped_bubble.pdf",
+    ".svg": "45_enrichment_grouped_bubble.svg",
+    ".png": "45_enrichment_grouped_bubble.png",
+    ".source.tsv": "45_enrichment_grouped_bubble.source.tsv",
+    ".xlsx": "45_enrichment_grouped_bubble.xlsx",
+    ".py": "45_enrichment_grouped_bubble.py",
+    ".manifest.json": "45_enrichment_grouped_bubble.manifest.json"
   }
 }

@@ -63,6 +63,15 @@ KIND_BY_PREFIX = {
 
 def finish(name, fig, source, *, inputs=(), filters=None, required=(), height=None,
            align=False, kind=None):
+    from chart_catalog import get_chart
+    from chart_common import generate_reproduction_script
+    chart_spec = get_chart(int(name[:2]))
+    code_path = OUT / f'{name}.py'
+    import inspect
+    caller = inspect.currentframe().f_back
+    function_name = caller.f_code.co_name
+    generate_reproduction_script(code_path, chart_spec,
+        legacy_callable=('generate_chart_gallery', function_name))
     kind = kind or KIND_BY_PREFIX.get(name[:3])
     if kind:
         main_axes = [a for a in fig.axes if hasattr(a, 'get_xlim') and a.get_position().width > .12]
@@ -77,14 +86,20 @@ def finish(name, fig, source, *, inputs=(), filters=None, required=(), height=No
     manifest = save_figure(fig, prefix, spec, source_data=source, inputs=inputs,
                            filters={'purpose': 'SYNTHETIC DEMO ONLY; not a scientific result',
                                     **(filters or {})},
-                           required_text=required, align_panels=align)
+                           required_text=required, align_panels=align,
+                           code=code_path, chart_id=chart_spec.chart_id,
+                           caption=f'{chart_spec.title}. {chart_spec.description}',
+                           statistics={'demo': True, 'purpose': 'Synthetic gallery data'},
+                           input_is_plotted_source=True)
     MANIFESTS.append({'name': name, 'size_mm': [spec.width_mm, spec.height_mm],
                       'pdf_pass': manifest['pdf_audit']['pass']})
     print('OK', name, f'{w:.1f}x{h:.1f}', flush=True)
 
 
 def single(height=62, ncols=1):
-    return new_axes(SizeSpec(89, height, 'single'), ncols=ncols)
+    venue = os.environ.get('FIGURE_VENUE', 'standard')
+    width = 89 if venue == 'nature' else 120
+    return new_axes(SizeSpec(width, height, 'single'), ncols=ncols)
 
 
 def double(height=90, ncols=1):
@@ -416,9 +431,19 @@ def chart_upset():
     assert sum(row['count'] for row in intersections)==len(set().union(*sets.values()))
     fig,source,filters=draw_upset(intersections,{n:len(s) for n,s in sets.items()},
                                   max_intersections=12,width_mm=183,height_mm=105,demo=True)
+    from chart_catalog import get_chart
+    from chart_common import generate_reproduction_script
+    chart_spec = get_chart(20)
+    code_path = OUT / '20_sets_upset.py'
+    generate_reproduction_script(code_path, chart_spec,
+        legacy_callable=('generate_chart_gallery', 'chart_upset'))
     manifest=save_figure(fig,OUT/'20_sets_upset',SizeSpec(183,105,'double'),
                          source_data=source,filters={'synthetic':'DEMO only',**filters},
-                         required_text=['Intersection size','Set size'])
+                         required_text=['Intersection size','Set size'],
+                         code=code_path, chart_id='020',
+                         caption=f'{chart_spec.title}. {chart_spec.description}',
+                         statistics={'demo': True, **filters},
+                         input_is_plotted_source=True)
     MANIFESTS.append({'name':'20_sets_upset','size_mm':[183,105],
                       'pdf_pass':manifest['pdf_audit']['pass']})
     print('OK 20_sets_upset 183.0x105.0',flush=True)
@@ -623,7 +648,8 @@ def main():
     import os
     only = set(os.environ.get('ONLY', '').split(',')) if os.environ.get('ONLY') else None
     for fn in funcs:
-        if only and fn.__name__ not in only:
+        chart_number = funcs.index(fn) + 1
+        if only and fn.__name__ not in only and f'{chart_number:02d}' not in only and f'{chart_number:03d}' not in only:
             continue
         try:
             fn()

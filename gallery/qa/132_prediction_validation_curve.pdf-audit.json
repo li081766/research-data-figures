@@ -1,0 +1,20 @@
+{
+  "pdf": "gallery/132_prediction_validation_curve.pdf",
+  "pages": 1,
+  "text_characters": 194,
+  "minimum_glyph_pt": 5.6,
+  "small_glyph_sizes_pt": [],
+  "required_text_missing": [],
+  "fonts": [
+    {
+      "xref": 17,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+ArialMT",
+      "embedded": true
+    }
+  ],
+  "non_outlined_text": true,
+  "font_embedding_check": true,
+  "pass": true
+}

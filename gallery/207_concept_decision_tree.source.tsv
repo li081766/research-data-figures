@@ -1,0 +1,8 @@
+id	x	y	label	node_type	parent	branch
+Q0	0.5	0.84	Eligible and assessed?	decision		
+Q1	0.27	0.55	Primary endpoint available?	decision	Q0	Yes
+Q2	0.73	0.55	Validation cohort?	decision	Q0	No
+O1	0.1	0.2	Include in primary analysis	outcome	Q1	Yes
+O2	0.36	0.2	Exclude: missing endpoint	outcome	Q1	No
+O3	0.64	0.2	Internal sensitivity analysis	outcome	Q2	No
+O4	0.9	0.2	Independent replication	outcome	Q2	Yes

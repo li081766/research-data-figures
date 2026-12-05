@@ -1,0 +1,56 @@
+{
+  "chart_id": "103",
+  "caption": "Parallel coordinates. Profiles across several normalized variables.",
+  "statistics": {
+    "rows": 24,
+    "metrics": 5,
+    "normalization": "per metric min-max",
+    "missing_profile_policy": "error on incomplete profiles",
+    "demo": true,
+    "chart_id": "103",
+    "source_rows": 24,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 100,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 24,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/103_multivariate_parallel_coordinates.pdf",
+    "pages": 1,
+    "text_characters": 139,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "103_multivariate_parallel_coordinates.pdf",
+    ".svg": "103_multivariate_parallel_coordinates.svg",
+    ".png": "103_multivariate_parallel_coordinates.png",
+    ".source.tsv": "103_multivariate_parallel_coordinates.source.tsv",
+    ".xlsx": "103_multivariate_parallel_coordinates.xlsx",
+    ".py": "103_multivariate_parallel_coordinates.py",
+    ".manifest.json": "103_multivariate_parallel_coordinates.manifest.json"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "chart_id": "070",
+  "caption": "Scatter + marginal densities. Joint trend and smooth marginal distributions.",
+  "statistics": {
+    "demo": true,
+    "rows": 150,
+    "excluded_missing": 0,
+    "marginal": "kernel density",
+    "linear_slope": 0.7465745368636657,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 150.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.905511811023622
+  },
+  "png_dpi": 600,
+  "source_rows": 150,
+  "input_rows": 150,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/070_correlation_marginal_density.pdf",
+    "pages": 1,
+    "text_characters": 130,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "070_correlation_marginal_density.pdf",
+    ".svg": "070_correlation_marginal_density.svg",
+    ".png": "070_correlation_marginal_density.png",
+    ".source.tsv": "070_correlation_marginal_density.source.tsv",
+    ".xlsx": "070_correlation_marginal_density.xlsx",
+    ".py": "070_correlation_marginal_density.py",
+    ".manifest.json": "070_correlation_marginal_density.manifest.json"
+  }
+}

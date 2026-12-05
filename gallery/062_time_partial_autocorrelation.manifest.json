@@ -1,0 +1,58 @@
+{
+  "chart_id": "062",
+  "caption": "Partial autocorrelation. Lag dependence after intermediate lags.",
+  "statistics": {
+    "demo": true,
+    "rows": 160,
+    "excluded_missing": 0,
+    "max_lag": 24,
+    "ci95_bound": 0.1549516053482506,
+    "definition": "PACF",
+    "significant_lags": [
+      1
+    ],
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 25,
+  "input_rows": 160,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/062_time_partial_autocorrelation.pdf",
+    "pages": 1,
+    "text_characters": 136,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "062_time_partial_autocorrelation.pdf",
+    ".svg": "062_time_partial_autocorrelation.svg",
+    ".png": "062_time_partial_autocorrelation.png",
+    ".source.tsv": "062_time_partial_autocorrelation.source.tsv",
+    ".xlsx": "062_time_partial_autocorrelation.xlsx",
+    ".py": "062_time_partial_autocorrelation.py",
+    ".manifest.json": "062_time_partial_autocorrelation.manifest.json"
+  }
+}

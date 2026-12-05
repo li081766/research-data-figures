@@ -1,0 +1,56 @@
+{
+  "chart_id": "144",
+  "caption": "Alluvial cohort transitions. Stratum-preserving flows across stages.",
+  "statistics": {
+    "flows": 16,
+    "total_flow": 232.0,
+    "layers": 3,
+    "conservation": "common flow-unit scale; edge values unchanged; in/out imbalance leaves unused node height",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "144",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 16,
+  "input_rows": 16,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/144_flow_alluvial_cohort.pdf",
+    "pages": 1,
+    "text_characters": 111,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "144_flow_alluvial_cohort.pdf",
+    ".svg": "144_flow_alluvial_cohort.svg",
+    ".png": "144_flow_alluvial_cohort.png",
+    ".source.tsv": "144_flow_alluvial_cohort.source.tsv",
+    ".xlsx": "144_flow_alluvial_cohort.xlsx",
+    ".py": "144_flow_alluvial_cohort.py",
+    ".manifest.json": "144_flow_alluvial_cohort.manifest.json"
+  }
+}

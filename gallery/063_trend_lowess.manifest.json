@@ -1,0 +1,54 @@
+{
+  "chart_id": "063",
+  "caption": "LOWESS smooth. Local trend without assuming linearity.",
+  "statistics": {
+    "demo": true,
+    "rows": 110,
+    "excluded_missing": 0,
+    "method": "local linear LOWESS",
+    "frac": 0.4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 110,
+  "input_rows": 110,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/063_trend_lowess.pdf",
+    "pages": 1,
+    "text_characters": 98,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "063_trend_lowess.pdf",
+    ".svg": "063_trend_lowess.svg",
+    ".png": "063_trend_lowess.png",
+    ".source.tsv": "063_trend_lowess.source.tsv",
+    ".xlsx": "063_trend_lowess.xlsx",
+    ".py": "063_trend_lowess.py",
+    ".manifest.json": "063_trend_lowess.manifest.json"
+  }
+}

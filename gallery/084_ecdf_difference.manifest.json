@@ -1,0 +1,58 @@
+{
+  "chart_id": "084",
+  "caption": "ECDF difference + zero. Difference between two cumulative distributions.",
+  "statistics": {
+    "demo": true,
+    "rows": 235,
+    "groups": 2,
+    "excluded_missing": 0,
+    "first_group": "Control",
+    "second_group": "Treatment",
+    "ks_statistic": 0.35854545454545456,
+    "ks_pvalue": 3.2590370999361055e-07,
+    "definition": "ECDF(first) - ECDF(second)",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 301,
+  "input_rows": 235,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/084_ecdf_difference.pdf",
+    "pages": 1,
+    "text_characters": 131,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "084_ecdf_difference.pdf",
+    ".svg": "084_ecdf_difference.svg",
+    ".png": "084_ecdf_difference.png",
+    ".source.tsv": "084_ecdf_difference.source.tsv",
+    ".xlsx": "084_ecdf_difference.xlsx",
+    ".py": "084_ecdf_difference.py",
+    ".manifest.json": "084_ecdf_difference.manifest.json"
+  }
+}

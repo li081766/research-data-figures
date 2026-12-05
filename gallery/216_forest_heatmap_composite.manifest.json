@@ -1,0 +1,64 @@
+{
+  "chart_id": "216",
+  "caption": "Forest + heatmap composite. Effect estimates alongside a compact study-level matrix.",
+  "statistics": {
+    "demo": true,
+    "studies": 10,
+    "covariates": [
+      "n",
+      "events",
+      "quality"
+    ],
+    "normalization": "min-max within each covariate; annotations show original values",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 145,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.708661417322835
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/216_forest_heatmap_composite.pdf",
+    "pages": 1,
+    "text_characters": 422,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 24,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "216_forest_heatmap_composite.pdf",
+    ".svg": "216_forest_heatmap_composite.svg",
+    ".png": "216_forest_heatmap_composite.png",
+    ".source.tsv": "216_forest_heatmap_composite.source.tsv",
+    ".xlsx": "216_forest_heatmap_composite.xlsx",
+    ".py": "216_forest_heatmap_composite.py",
+    ".manifest.json": "216_forest_heatmap_composite.manifest.json"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "chart_id": "161",
+  "caption": "Enrichment gene network. Pathway nodes connected by shared genes.",
+  "statistics": {
+    "nodes": 8,
+    "edges": 17,
+    "layout": "deterministic spring",
+    "weight": "shared genes or similarity as supplied",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "161",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 105,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 17,
+  "input_rows": 17,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/161_enrichment_network.pdf",
+    "pages": 1,
+    "text_characters": 126,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "161_enrichment_network.pdf",
+    ".svg": "161_enrichment_network.svg",
+    ".png": "161_enrichment_network.png",
+    ".source.tsv": "161_enrichment_network.source.tsv",
+    ".xlsx": "161_enrichment_network.xlsx",
+    ".py": "161_enrichment_network.py",
+    ".manifest.json": "161_enrichment_network.manifest.json"
+  }
+}

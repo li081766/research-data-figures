@@ -1,0 +1,55 @@
+{
+  "chart_id": "137",
+  "caption": "Faceted Kaplan-Meier. Stratified survival panels on shared axes.",
+  "statistics": {
+    "strata": 2,
+    "groups": 2,
+    "n": 84,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "137",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 147.83,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.820078740157481
+  },
+  "png_dpi": 600,
+  "source_rows": 84,
+  "input_rows": 84,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/137_survival_faceted.pdf",
+    "pages": 1,
+    "text_characters": 233,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "137_survival_faceted.pdf",
+    ".svg": "137_survival_faceted.svg",
+    ".png": "137_survival_faceted.png",
+    ".source.tsv": "137_survival_faceted.source.tsv",
+    ".xlsx": "137_survival_faceted.xlsx",
+    ".py": "137_survival_faceted.py",
+    ".manifest.json": "137_survival_faceted.manifest.json"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "chart_id": "059",
+  "caption": "P-P plot. Empirical versus theoretical cumulative probabilities.",
+  "statistics": {
+    "demo": true,
+    "rows": 130,
+    "excluded_missing": 0,
+    "mean": -0.03592108834459084,
+    "sd": 1.0263830691190274,
+    "reference": "normal distribution fitted by mean and SD",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 130,
+  "input_rows": 130,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/059_distribution_pp.pdf",
+    "pages": 1,
+    "text_characters": 138,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "059_distribution_pp.pdf",
+    ".svg": "059_distribution_pp.svg",
+    ".png": "059_distribution_pp.png",
+    ".source.tsv": "059_distribution_pp.source.tsv",
+    ".xlsx": "059_distribution_pp.xlsx",
+    ".py": "059_distribution_pp.py",
+    ".manifest.json": "059_distribution_pp.manifest.json"
+  }
+}

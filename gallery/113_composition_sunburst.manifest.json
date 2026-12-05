@@ -1,0 +1,56 @@
+{
+  "chart_id": "113",
+  "caption": "Sunburst. Nested radial hierarchy; labels limited to readable slices.",
+  "statistics": {
+    "levels": 3,
+    "nodes": 13,
+    "total_value": 185.0,
+    "labels": "only angularly readable sectors are labeled",
+    "demo": true,
+    "chart_id": "113",
+    "source_rows": 13,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 115,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.52755905511811
+  },
+  "png_dpi": 600,
+  "source_rows": 13,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/113_composition_sunburst.pdf",
+    "pages": 1,
+    "text_characters": 114,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "113_composition_sunburst.pdf",
+    ".svg": "113_composition_sunburst.svg",
+    ".png": "113_composition_sunburst.png",
+    ".source.tsv": "113_composition_sunburst.source.tsv",
+    ".xlsx": "113_composition_sunburst.xlsx",
+    ".py": "113_composition_sunburst.py",
+    ".manifest.json": "113_composition_sunburst.manifest.json"
+  }
+}

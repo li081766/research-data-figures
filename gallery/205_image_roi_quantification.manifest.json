@@ -1,0 +1,60 @@
+{
+  "chart_id": "205",
+  "caption": "Image + ROI quantification. Regions of interest paired with measured values.",
+  "statistics": {
+    "demo": true,
+    "rois": 6,
+    "synthetic_image": true,
+    "coordinates_supplied": true,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/205_image_roi_quantification.pdf",
+    "pages": 1,
+    "text_characters": 211,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 23,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "205_image_roi_quantification.pdf",
+    ".svg": "205_image_roi_quantification.svg",
+    ".png": "205_image_roi_quantification.png",
+    ".source.tsv": "205_image_roi_quantification.source.tsv",
+    ".xlsx": "205_image_roi_quantification.xlsx",
+    ".py": "205_image_roi_quantification.py",
+    ".manifest.json": "205_image_roi_quantification.manifest.json"
+  }
+}

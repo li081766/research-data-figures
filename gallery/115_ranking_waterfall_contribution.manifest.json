@@ -1,0 +1,56 @@
+{
+  "chart_id": "115",
+  "caption": "Contribution waterfall. Sequential positive/negative changes from start to end.",
+  "statistics": {
+    "steps": 6,
+    "start_total": 100.0,
+    "end_total": 126.0,
+    "final_added": false,
+    "demo": true,
+    "chart_id": "115",
+    "source_rows": 6,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/115_ranking_waterfall_contribution.pdf",
+    "pages": 1,
+    "text_characters": 173,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "115_ranking_waterfall_contribution.pdf",
+    ".svg": "115_ranking_waterfall_contribution.svg",
+    ".png": "115_ranking_waterfall_contribution.png",
+    ".source.tsv": "115_ranking_waterfall_contribution.source.tsv",
+    ".xlsx": "115_ranking_waterfall_contribution.xlsx",
+    ".py": "115_ranking_waterfall_contribution.py",
+    ".manifest.json": "115_ranking_waterfall_contribution.manifest.json"
+  }
+}

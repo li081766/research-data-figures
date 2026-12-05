@@ -1,0 +1,56 @@
+{
+  "chart_id": "131",
+  "caption": "Learning curve. Training and validation score versus sample size.",
+  "statistics": {
+    "training_sizes": 8,
+    "gap_at_largest_n": 0.1549759259956507,
+    "points": 8,
+    "uncertainty": "SD bands only if *_std supplied",
+    "demo": true,
+    "chart_id": "131",
+    "source_rows": 8,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/131_prediction_learning_curve.pdf",
+    "pages": 1,
+    "text_characters": 174,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "131_prediction_learning_curve.pdf",
+    ".svg": "131_prediction_learning_curve.svg",
+    ".png": "131_prediction_learning_curve.png",
+    ".source.tsv": "131_prediction_learning_curve.source.tsv",
+    ".xlsx": "131_prediction_learning_curve.xlsx",
+    ".py": "131_prediction_learning_curve.py",
+    ".manifest.json": "131_prediction_learning_curve.manifest.json"
+  }
+}

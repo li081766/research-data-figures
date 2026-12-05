@@ -14,6 +14,8 @@ data/
 qc/
 output/
 outputs/
+figures/
+reproduced/
 *.cleaned.tsv
 
 # Secrets and environment files

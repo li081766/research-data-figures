@@ -1,0 +1,52 @@
+{
+  "chart_id": "192",
+  "caption": "Spatial point map. Coordinates, group labels and scale bar.",
+  "statistics": {
+    "demo": true,
+    "points": 96,
+    "groups": 3,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 88,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.4645669291338583
+  },
+  "png_dpi": 600,
+  "source_rows": 96,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/192_spatial_point_map.pdf",
+    "pages": 1,
+    "text_characters": 163,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "192_spatial_point_map.pdf",
+    ".svg": "192_spatial_point_map.svg",
+    ".png": "192_spatial_point_map.png",
+    ".source.tsv": "192_spatial_point_map.source.tsv",
+    ".xlsx": "192_spatial_point_map.xlsx",
+    ".py": "192_spatial_point_map.py",
+    ".manifest.json": "192_spatial_point_map.manifest.json"
+  }
+}

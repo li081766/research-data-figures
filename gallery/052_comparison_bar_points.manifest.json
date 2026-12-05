@@ -1,0 +1,81 @@
+{
+  "chart_id": "052",
+  "caption": "Bar + raw points. Group mean/interval without hiding observations.",
+  "statistics": {
+    "demo": true,
+    "rows": 120,
+    "groups": 4,
+    "excluded_missing": 0,
+    "group_n": {
+      "Control": 30,
+      "Low dose": 30,
+      "High dose": 30,
+      "Recovery": 30
+    },
+    "mean_95ci": {
+      "Control": {
+        "mean": 4.027985744437408,
+        "half_width": 0.25424658037477205,
+        "n": 30
+      },
+      "Low dose": {
+        "mean": 4.714952302317108,
+        "half_width": 0.2971331907402396,
+        "n": 30
+      },
+      "High dose": {
+        "mean": 5.18644974400589,
+        "half_width": 0.36960432750927735,
+        "n": 30
+      },
+      "Recovery": {
+        "mean": 4.825051398814341,
+        "half_width": 0.23268652901294293,
+        "n": 30
+      }
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 120,
+  "input_rows": 120,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/052_comparison_bar_points.pdf",
+    "pages": 1,
+    "text_characters": 103,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "052_comparison_bar_points.pdf",
+    ".svg": "052_comparison_bar_points.svg",
+    ".png": "052_comparison_bar_points.png",
+    ".source.tsv": "052_comparison_bar_points.source.tsv",
+    ".xlsx": "052_comparison_bar_points.xlsx",
+    ".py": "052_comparison_bar_points.py",
+    ".manifest.json": "052_comparison_bar_points.manifest.json"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "chart_id": "053",
+  "caption": "Mean + 95% CI. Precision of group means with raw sample size.",
+  "statistics": {
+    "demo": true,
+    "rows": 136,
+    "groups": 4,
+    "excluded_missing": 0,
+    "group_n": {
+      "Control": 34,
+      "Low dose": 34,
+      "High dose": 34,
+      "Recovery": 34
+    },
+    "mean_95ci": {
+      "Control": {
+        "mean": 4.056671467483692,
+        "half_width": 0.21425439061290108,
+        "n": 34
+      },
+      "Low dose": {
+        "mean": 4.696060203744786,
+        "half_width": 0.23226699287937044,
+        "n": 34
+      },
+      "High dose": {
+        "mean": 5.49250472568033,
+        "half_width": 0.2978796530559671,
+        "n": 34
+      },
+      "Recovery": {
+        "mean": 5.161122330587228,
+        "half_width": 0.2315172775536846,
+        "n": 34
+      }
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 136,
+  "input_rows": 136,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/053_comparison_mean_ci.pdf",
+    "pages": 1,
+    "text_characters": 124,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "053_comparison_mean_ci.pdf",
+    ".svg": "053_comparison_mean_ci.svg",
+    ".png": "053_comparison_mean_ci.png",
+    ".source.tsv": "053_comparison_mean_ci.source.tsv",
+    ".xlsx": "053_comparison_mean_ci.xlsx",
+    ".py": "053_comparison_mean_ci.py",
+    ".manifest.json": "053_comparison_mean_ci.manifest.json"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "chart_id": "150",
+  "caption": "Three-set Euler approximation. Proportional-ish overlap only when geometry is feasible.",
+  "statistics": {
+    "set_sizes": {
+      "Set A": 34,
+      "Set B": 29,
+      "Set C": 26
+    },
+    "intersections": {
+      "A only": 6,
+      "B only": 4,
+      "C only": 1,
+      "A∩B only": 6,
+      "A∩C only": 6,
+      "B∩C only": 3,
+      "A∩B∩C": 16
+    },
+    "geometry": "Radius scales with sqrt(set size); overlaps are qualitative, not exact area-proportional Euler geometry; counts are exact",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "150",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 90,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 89,
+  "input_rows": 89,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/150_sets_euler_three.pdf",
+    "pages": 1,
+    "text_characters": 218,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "150_sets_euler_three.pdf",
+    ".svg": "150_sets_euler_three.svg",
+    ".png": "150_sets_euler_three.png",
+    ".source.tsv": "150_sets_euler_three.source.tsv",
+    ".xlsx": "150_sets_euler_three.xlsx",
+    ".py": "150_sets_euler_three.py",
+    ".manifest.json": "150_sets_euler_three.manifest.json"
+  }
+}

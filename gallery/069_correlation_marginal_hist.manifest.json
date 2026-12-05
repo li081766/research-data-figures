@@ -1,0 +1,54 @@
+{
+  "chart_id": "069",
+  "caption": "Scatter + marginal histograms. Joint relationship plus marginal distributions.",
+  "statistics": {
+    "demo": true,
+    "rows": 150,
+    "excluded_missing": 0,
+    "marginal": "histogram",
+    "linear_slope": 0.6692328434479737,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 150.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.905511811023622
+  },
+  "png_dpi": 600,
+  "source_rows": 150,
+  "input_rows": 150,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/069_correlation_marginal_hist.pdf",
+    "pages": 1,
+    "text_characters": 116,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "069_correlation_marginal_hist.pdf",
+    ".svg": "069_correlation_marginal_hist.svg",
+    ".png": "069_correlation_marginal_hist.png",
+    ".source.tsv": "069_correlation_marginal_hist.source.tsv",
+    ".xlsx": "069_correlation_marginal_hist.xlsx",
+    ".py": "069_correlation_marginal_hist.py",
+    ".manifest.json": "069_correlation_marginal_hist.manifest.json"
+  }
+}

@@ -1,5 +1,10 @@
 {
-  "output_prefix": "10_multivariate_pairplot",
+  "chart_id": "010",
+  "caption": "Pair plot. Pairwise relationships and marginal distributions.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
     "width_mm": 88.9,
     "height_mm": 88.9,
@@ -8,12 +13,14 @@
     "height_in": 3.5000000000000004
   },
   "png_dpi": 600,
+  "source_rows": 70,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "10_multivariate_pairplot.pdf",
+    "pdf": "gallery/10_multivariate_pairplot.pdf",
     "pages": 1,
     "text_characters": 224,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "10_multivariate_pairplot.pdf",
+    ".svg": "10_multivariate_pairplot.svg",
+    ".png": "10_multivariate_pairplot.png",
+    ".source.tsv": "10_multivariate_pairplot.source.tsv",
+    ".xlsx": "10_multivariate_pairplot.xlsx",
+    ".py": "10_multivariate_pairplot.py",
+    ".manifest.json": "10_multivariate_pairplot.manifest.json"
   }
 }

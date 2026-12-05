@@ -1,0 +1,59 @@
+{
+  "chart_id": "152",
+  "caption": "Faceted volcano. Effect/significance across conditions on shared scales.",
+  "statistics": {
+    "conditions": 4,
+    "n": 720,
+    "thresholds": {
+      "log2FC": 1,
+      "raw_p": 0.05
+    },
+    "multiple_testing": "not adjusted by renderer; supply adjusted P if required",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "152",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 145.8,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.740157480314961
+  },
+  "png_dpi": 600,
+  "source_rows": 720,
+  "input_rows": 720,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/152_volcano_faceted.pdf",
+    "pages": 1,
+    "text_characters": 381,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "152_volcano_faceted.pdf",
+    ".svg": "152_volcano_faceted.svg",
+    ".png": "152_volcano_faceted.png",
+    ".source.tsv": "152_volcano_faceted.source.tsv",
+    ".xlsx": "152_volcano_faceted.xlsx",
+    ".py": "152_volcano_faceted.py",
+    ".manifest.json": "152_volcano_faceted.manifest.json"
+  }
+}

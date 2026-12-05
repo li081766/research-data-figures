@@ -1,0 +1,57 @@
+{
+  "chart_id": "133",
+  "caption": "Risk-score distribution. Score separation by outcome with threshold.",
+  "statistics": {
+    "threshold": 0.5451749288238651,
+    "threshold_source": "Youden J in-sample; validate threshold independently",
+    "positive_class": "1",
+    "observations": 360,
+    "bins": 30,
+    "demo": true,
+    "chart_id": "133",
+    "source_rows": 60,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 95,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7401574803149606
+  },
+  "png_dpi": 600,
+  "source_rows": 60,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/133_prediction_risk_distribution.pdf",
+    "pages": 1,
+    "text_characters": 133,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "133_prediction_risk_distribution.pdf",
+    ".svg": "133_prediction_risk_distribution.svg",
+    ".png": "133_prediction_risk_distribution.png",
+    ".source.tsv": "133_prediction_risk_distribution.source.tsv",
+    ".xlsx": "133_prediction_risk_distribution.xlsx",
+    ".py": "133_prediction_risk_distribution.py",
+    ".manifest.json": "133_prediction_risk_distribution.manifest.json"
+  }
+}

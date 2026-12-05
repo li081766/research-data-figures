@@ -1,20 +1,26 @@
 {
-  "output_prefix": "35_singlecell_marker_dotplot",
+  "chart_id": "035",
+  "caption": "Marker dot plot. Mean expression and percent expressing cells.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 91.95,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 3.6200787401574805
   },
   "png_dpi": 600,
+  "source_rows": 50,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "35_singlecell_marker_dotplot.pdf",
+    "pdf": "gallery/35_singlecell_marker_dotplot.pdf",
     "pages": 1,
     "text_characters": 201,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "35_singlecell_marker_dotplot.pdf",
+    ".svg": "35_singlecell_marker_dotplot.svg",
+    ".png": "35_singlecell_marker_dotplot.png",
+    ".source.tsv": "35_singlecell_marker_dotplot.source.tsv",
+    ".xlsx": "35_singlecell_marker_dotplot.xlsx",
+    ".py": "35_singlecell_marker_dotplot.py",
+    ".manifest.json": "35_singlecell_marker_dotplot.manifest.json"
   }
 }

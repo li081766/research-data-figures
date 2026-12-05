@@ -91,3 +91,29 @@ Assign each panel a role:
 5. supporting detail in Extended Data/Supplement.
 
 Do not repeat the same result in bar, pie and table. Remove a panel if it does not change the reader's conclusion.
+
+## 11. Use the 216-entry registry
+
+`chart_catalog.py` and `references/chart-gallery.md` list every supported example with its canonical data contract. Run:
+
+```bash
+python scripts/plot_chart.py --list
+```
+
+Select by scientific relationship, then map the user's columns to the canonical names. Examples:
+
+| Need | Candidate IDs / families | Minimum data idea |
+|---|---|---|
+| Raw distribution plus density | 046 raincloud, 047 violin, 051 ridgeline | `group,value`; enough observations for density |
+| Agreement / model diagnostics | 057 Bland–Altman, 086–087 residuals, 126–134 classification | paired methods, predictions or scores with outcomes |
+| Large matrices / clustering | 091–094, 165, 177 | samples × features or long `row,col,value` |
+| Composition hierarchy | 108–114 | group/category/value or parent/child/value |
+| Clinical time-to-event | 136–142 | time, event, group; patient intervals and event types |
+| Sets and flows | 143–151 | set/member or source/target/value; exact intersection semantics |
+| Omics-specific | 152–180 | effect/P values, genomic coordinates, enrichment or module scores |
+| Time/signal/space/network | 181–206 | actual units, coordinates, edges or image scale |
+| Composite and provenance | 207–216 | panel-specific tables with distinct roles |
+
+Variants such as horizontal, faceted, normalized or annotated charts are counted separately only when they solve a different layout or statistical task. Do not generate a wall of near-duplicates for a real dataset: choose the one variant that makes the claim clearest.
+
+For every selected chart, record sample unit, missing-value handling, aggregation, uncertainty definition, ordering rule, multiple-testing correction and whether validation is internal or external. A registry entry supplies a drawing grammar, not a universal statistical test.

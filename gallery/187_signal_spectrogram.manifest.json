@@ -1,0 +1,52 @@
+{
+  "chart_id": "187",
+  "caption": "Spectrogram. Frequency power over time with sequential colour scale.",
+  "statistics": {
+    "demo": true,
+    "time_bins": 61,
+    "frequency_bins": 65,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 82,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.2283464566929134
+  },
+  "png_dpi": 600,
+  "source_rows": 3965,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/187_signal_spectrogram.pdf",
+    "pages": 1,
+    "text_characters": 172,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "187_signal_spectrogram.pdf",
+    ".svg": "187_signal_spectrogram.svg",
+    ".png": "187_signal_spectrogram.png",
+    ".source.tsv": "187_signal_spectrogram.source.tsv",
+    ".xlsx": "187_signal_spectrogram.xlsx",
+    ".py": "187_signal_spectrogram.py",
+    ".manifest.json": "187_signal_spectrogram.manifest.json"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "chart_id": "078",
+  "caption": "Prediction vs confidence band. Mean CI and wider observation prediction interval.",
+  "statistics": {
+    "demo": true,
+    "rows": 90,
+    "excluded_missing": 0,
+    "slope": 0.7083349895152612,
+    "intercept": 1.84058554117194,
+    "mean_interval": "95% mean-response CI",
+    "prediction_interval": "95% observation prediction interval",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 90,
+  "input_rows": 90,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/078_prediction_interval_band.pdf",
+    "pages": 1,
+    "text_characters": 152,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "078_prediction_interval_band.pdf",
+    ".svg": "078_prediction_interval_band.svg",
+    ".png": "078_prediction_interval_band.png",
+    ".source.tsv": "078_prediction_interval_band.source.tsv",
+    ".xlsx": "078_prediction_interval_band.xlsx",
+    ".py": "078_prediction_interval_band.py",
+    ".manifest.json": "078_prediction_interval_band.manifest.json"
+  }
+}

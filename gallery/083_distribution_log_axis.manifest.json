@@ -1,0 +1,55 @@
+{
+  "chart_id": "083",
+  "caption": "Log-scale distribution. Positive right-skewed measurements on log axis.",
+  "statistics": {
+    "demo": true,
+    "rows": 210,
+    "excluded_missing": 0,
+    "median": 3.109945575116023,
+    "scale": "log10 x",
+    "bins": "log-spaced",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 210,
+  "input_rows": 210,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/083_distribution_log_axis.pdf",
+    "pages": 1,
+    "text_characters": 108,
+    "minimum_glyph_pt": 5.6,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "083_distribution_log_axis.pdf",
+    ".svg": "083_distribution_log_axis.svg",
+    ".png": "083_distribution_log_axis.png",
+    ".source.tsv": "083_distribution_log_axis.source.tsv",
+    ".xlsx": "083_distribution_log_axis.xlsx",
+    ".py": "083_distribution_log_axis.py",
+    ".manifest.json": "083_distribution_log_axis.manifest.json"
+  }
+}

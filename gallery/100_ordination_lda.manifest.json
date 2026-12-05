@@ -1,0 +1,56 @@
+{
+  "chart_id": "100",
+  "caption": "LDA ordination. Supervised discriminant axes with validation caveat.",
+  "statistics": {
+    "ordinates": 72,
+    "group_count": 3,
+    "decision_boundary": "in-sample LDA regions; not validation performance",
+    "method": "LDA",
+    "demo": true,
+    "chart_id": "100",
+    "source_rows": 72,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 108,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.251968503937008
+  },
+  "png_dpi": 600,
+  "source_rows": 72,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/100_ordination_lda.pdf",
+    "pages": 1,
+    "text_characters": 146,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "100_ordination_lda.pdf",
+    ".svg": "100_ordination_lda.svg",
+    ".png": "100_ordination_lda.png",
+    ".source.tsv": "100_ordination_lda.source.tsv",
+    ".xlsx": "100_ordination_lda.xlsx",
+    ".py": "100_ordination_lda.py",
+    ".manifest.json": "100_ordination_lda.manifest.json"
+  }
+}

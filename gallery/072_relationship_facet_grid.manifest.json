@@ -1,0 +1,62 @@
+{
+  "chart_id": "072",
+  "caption": "Faceted scatter. Same axes across categorical panels.",
+  "statistics": {
+    "demo": true,
+    "rows": 128,
+    "excluded_missing": 0,
+    "row_levels": [
+      "Wild type",
+      "Knockout"
+    ],
+    "col_levels": [
+      "Vehicle",
+      "Treated"
+    ],
+    "panels": 4,
+    "scales": "shared x and y limits",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 128,
+  "input_rows": 128,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/072_relationship_facet_grid.pdf",
+    "pages": 1,
+    "text_characters": 205,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "072_relationship_facet_grid.pdf",
+    ".svg": "072_relationship_facet_grid.svg",
+    ".png": "072_relationship_facet_grid.png",
+    ".source.tsv": "072_relationship_facet_grid.source.tsv",
+    ".xlsx": "072_relationship_facet_grid.xlsx",
+    ".py": "072_relationship_facet_grid.py",
+    ".manifest.json": "072_relationship_facet_grid.manifest.json"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "chart_id": "090",
+  "caption": "Four-parameter dose-response. Sigmoid fit, asymptotes and IC50 reference.",
+  "statistics": {
+    "demo": true,
+    "rows": 36,
+    "excluded_missing": 0,
+    "bottom": 0.15475218081356154,
+    "top": 1.0774052928286184,
+    "log10_ic50": 0.25552045094100295,
+    "ic50": 1.8010279429083573,
+    "hill": -1.1773200753363222,
+    "parameter_se": [
+      0.06858556641821693,
+      0.04686266446510056,
+      0.12405457009864476,
+      0.2167183742043573
+    ],
+    "equation": "bottom + (top-bottom)/(1+exp(-hill*(log10(dose)-log10(IC50))))",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 36,
+  "input_rows": 36,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/090_dose_four_parameter.pdf",
+    "pages": 1,
+    "text_characters": 121,
+    "minimum_glyph_pt": 5.6,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "090_dose_four_parameter.pdf",
+    ".svg": "090_dose_four_parameter.svg",
+    ".png": "090_dose_four_parameter.png",
+    ".source.tsv": "090_dose_four_parameter.source.tsv",
+    ".xlsx": "090_dose_four_parameter.xlsx",
+    ".py": "090_dose_four_parameter.py",
+    ".manifest.json": "090_dose_four_parameter.manifest.json"
+  }
+}

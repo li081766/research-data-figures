@@ -1,5 +1,9 @@
 {
-  "output_prefix": "38_multivariate_radar",
+  "chart_id": "038",
+  "caption": "Radar chart. Comparable metrics across a small number of models.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
     "width_mm": 88.9,
     "height_mm": 95.76,
@@ -8,13 +12,15 @@
     "height_in": 3.770078740157481
   },
   "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "38_multivariate_radar.pdf",
+    "pdf": "gallery/38_multivariate_radar.pdf",
     "pages": 1,
     "text_characters": 148,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "38_multivariate_radar.pdf",
+    ".svg": "38_multivariate_radar.svg",
+    ".png": "38_multivariate_radar.png",
+    ".source.tsv": "38_multivariate_radar.source.tsv",
+    ".xlsx": "38_multivariate_radar.xlsx",
+    ".py": "38_multivariate_radar.py",
+    ".manifest.json": "38_multivariate_radar.manifest.json"
   }
 }

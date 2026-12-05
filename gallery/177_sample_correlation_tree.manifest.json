@@ -1,0 +1,56 @@
+{
+  "chart_id": "177",
+  "caption": "Sample correlation + clustering. Sample similarity matrix and hierarchical ordering.",
+  "statistics": {
+    "samples": 10,
+    "entries": 100,
+    "linkage": "average",
+    "symmetry": "each supplied pair mirrored; diagonal=1; all pairs required",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "177",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 100,
+  "input_rows": 100,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/177_sample_correlation_tree.pdf",
+    "pages": 1,
+    "text_characters": 237,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "177_sample_correlation_tree.pdf",
+    ".svg": "177_sample_correlation_tree.svg",
+    ".png": "177_sample_correlation_tree.png",
+    ".source.tsv": "177_sample_correlation_tree.source.tsv",
+    ".xlsx": "177_sample_correlation_tree.xlsx",
+    ".py": "177_sample_correlation_tree.py",
+    ".manifest.json": "177_sample_correlation_tree.manifest.json"
+  }
+}

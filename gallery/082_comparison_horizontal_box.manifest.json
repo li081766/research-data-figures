@@ -1,0 +1,62 @@
+{
+  "chart_id": "082",
+  "caption": "Horizontal box + points. Long category labels and horizontal value scale.",
+  "statistics": {
+    "demo": true,
+    "rows": 7,
+    "groups": 7,
+    "excluded_missing": 0,
+    "group_n": {
+      "Intrinsic growth rate": 1,
+      "Cell viability under stress": 1,
+      "Pathway activation score": 1,
+      "Mitochondrial respiration": 1,
+      "Inflammatory cytokine release": 1,
+      "Colony formation efficiency": 1,
+      "Wound closure migration": 1
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 7,
+  "input_rows": 7,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/082_comparison_horizontal_box.pdf",
+    "pages": 1,
+    "text_characters": 243,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "082_comparison_horizontal_box.pdf",
+    ".svg": "082_comparison_horizontal_box.svg",
+    ".png": "082_comparison_horizontal_box.png",
+    ".source.tsv": "082_comparison_horizontal_box.source.tsv",
+    ".xlsx": "082_comparison_horizontal_box.xlsx",
+    ".py": "082_comparison_horizontal_box.py",
+    ".manifest.json": "082_comparison_horizontal_box.manifest.json"
+  }
+}

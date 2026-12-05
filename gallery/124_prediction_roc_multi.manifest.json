@@ -1,0 +1,62 @@
+{
+  "chart_id": "124",
+  "caption": "Multi-model ROC. Compare ROC curves with AUC and validation unit.",
+  "statistics": {
+    "auc": {
+      "Model A": 0.669625,
+      "Model B": 0.8240625,
+      "Model C": 0.9232499999999999
+    },
+    "positive_class": "1",
+    "models": 3,
+    "observations": 780,
+    "negative_class": "0",
+    "validation": "internal curves only; confirm independent validation unit",
+    "demo": true,
+    "chart_id": "124",
+    "source_rows": 255,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 95,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7401574803149606
+  },
+  "png_dpi": 600,
+  "source_rows": 255,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/124_prediction_roc_multi.pdf",
+    "pages": 1,
+    "text_characters": 284,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "124_prediction_roc_multi.pdf",
+    ".svg": "124_prediction_roc_multi.svg",
+    ".png": "124_prediction_roc_multi.png",
+    ".source.tsv": "124_prediction_roc_multi.source.tsv",
+    ".xlsx": "124_prediction_roc_multi.xlsx",
+    ".py": "124_prediction_roc_multi.py",
+    ".manifest.json": "124_prediction_roc_multi.manifest.json"
+  }
+}

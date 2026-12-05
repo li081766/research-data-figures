@@ -1,0 +1,57 @@
+{
+  "chart_id": "087",
+  "caption": "Scale-location diagnostic. Spread of standardized residuals.",
+  "statistics": {
+    "demo": true,
+    "rows": 105,
+    "excluded_missing": 0,
+    "slope": 0.5182427412452477,
+    "intercept": 2.154106995875832,
+    "residual_sigma": 0.6596702369590459,
+    "diagnostic": "scale_location",
+    "smooth": "LOWESS f=0.55",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 105,
+  "input_rows": 105,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/087_regression_scale_location.pdf",
+    "pages": 1,
+    "text_characters": 110,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "087_regression_scale_location.pdf",
+    ".svg": "087_regression_scale_location.svg",
+    ".png": "087_regression_scale_location.png",
+    ".source.tsv": "087_regression_scale_location.source.tsv",
+    ".xlsx": "087_regression_scale_location.xlsx",
+    ".py": "087_regression_scale_location.py",
+    ".manifest.json": "087_regression_scale_location.manifest.json"
+  }
+}

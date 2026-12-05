@@ -1,0 +1,56 @@
+{
+  "chart_id": "132",
+  "caption": "Validation curve. Model complexity and bias-variance trade-off.",
+  "statistics": {
+    "best_validation_parameter": "3.0",
+    "selection": "maximum supplied validation score; optimistic if also used for final reporting",
+    "points": 8,
+    "uncertainty": "SD bands only if *_std supplied",
+    "demo": true,
+    "chart_id": "132",
+    "source_rows": 8,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 90,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/132_prediction_validation_curve.pdf",
+    "pages": 1,
+    "text_characters": 194,
+    "minimum_glyph_pt": 5.6,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "132_prediction_validation_curve.pdf",
+    ".svg": "132_prediction_validation_curve.svg",
+    ".png": "132_prediction_validation_curve.png",
+    ".source.tsv": "132_prediction_validation_curve.source.tsv",
+    ".xlsx": "132_prediction_validation_curve.xlsx",
+    ".py": "132_prediction_validation_curve.py",
+    ".manifest.json": "132_prediction_validation_curve.manifest.json"
+  }
+}

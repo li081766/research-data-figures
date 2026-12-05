@@ -1,0 +1,61 @@
+{
+  "chart_id": "156",
+  "caption": "Manhattan with lead labels. Lead loci and genomic thresholds.",
+  "statistics": {
+    "variants": 1560,
+    "chromosomes": 6,
+    "lead_labels": 60,
+    "labels_shown_max": 12,
+    "label_rule": "up to two strongest supplied leads per chromosome; collision-filtered",
+    "thresholds": {
+      "genome_wide": 5e-08,
+      "suggestive": 1e-05
+    },
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "156",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 105.92,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.17007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 1560,
+  "input_rows": 1560,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/156_manhattan_labeled.pdf",
+    "pages": 1,
+    "text_characters": 203,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "156_manhattan_labeled.pdf",
+    ".svg": "156_manhattan_labeled.svg",
+    ".png": "156_manhattan_labeled.png",
+    ".source.tsv": "156_manhattan_labeled.source.tsv",
+    ".xlsx": "156_manhattan_labeled.xlsx",
+    ".py": "156_manhattan_labeled.py",
+    ".manifest.json": "156_manhattan_labeled.manifest.json"
+  }
+}

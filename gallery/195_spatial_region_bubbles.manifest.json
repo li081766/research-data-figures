@@ -1,0 +1,59 @@
+{
+  "chart_id": "195",
+  "caption": "Regional bubble map schematic. Counts/rates at abstract region centroids.",
+  "statistics": {
+    "demo": true,
+    "regions": 6,
+    "geometry": "abstract schematic",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 92,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.6220472440944884
+  },
+  "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/195_spatial_region_bubbles.pdf",
+    "pages": 1,
+    "text_characters": 198,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 23,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "195_spatial_region_bubbles.pdf",
+    ".svg": "195_spatial_region_bubbles.svg",
+    ".png": "195_spatial_region_bubbles.png",
+    ".source.tsv": "195_spatial_region_bubbles.source.tsv",
+    ".xlsx": "195_spatial_region_bubbles.xlsx",
+    ".py": "195_spatial_region_bubbles.py",
+    ".manifest.json": "195_spatial_region_bubbles.manifest.json"
+  }
+}

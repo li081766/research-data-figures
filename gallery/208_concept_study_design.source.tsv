@@ -1,0 +1,13 @@
+id	x	y	label	stage	parent
+C1	0.12	0.72	"Discovery cohort
+n = 80"	Cohort	
+C2	0.12	0.36	"Validation cohort
+n = 40"	Cohort	
+A1	0.38	0.78	Baseline omics	Assay	C1
+A2	0.38	0.5	Longitudinal follow-up	Assay	C1
+A3	0.38	0.2	Clinical endpoints	Assay	C2
+T1	0.65	0.78	Week 0	Time	A1
+T2	0.65	0.5	Week 6	Time	A2
+T3	0.65	0.2	Month 12	Time	A3
+U1	0.88	0.48	"Analysis unit:
+participant / visit"	Analysis	T2

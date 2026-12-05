@@ -1,0 +1,13 @@
+position	count	variant	domain	domain_start	domain_end
+42	7	missense	Domain A	20	145
+78	2	truncating	Domain A	20	145
+116	9	amplification	Domain A	20	145
+151	6	missense	Domain A	20	145
+190	2	truncating	Domain B	175	300
+224	3	amplification	Domain B	175	300
+267	1	missense	Domain B	175	300
+302	5	truncating	Domain B	175	300
+338	6	amplification	Domain C	330	420
+371	6	missense	Domain C	330	420
+405	9	truncating	Domain C	330	420
+442	4	amplification	Domain C	330	420

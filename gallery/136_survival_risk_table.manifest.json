@@ -1,0 +1,64 @@
+{
+  "chart_id": "136",
+  "caption": "Kaplan-Meier + risk table. Survival curves and number at risk over time.",
+  "statistics": {
+    "groups": 2,
+    "n": 84,
+    "events": 57,
+    "censored": 27,
+    "risk_times": [
+      0.0,
+      27.8175,
+      55.635,
+      83.4525,
+      111.27
+    ],
+    "method": "Kaplan-Meier; + marks censoring",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "136",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 84,
+  "input_rows": 84,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/136_survival_risk_table.pdf",
+    "pages": 1,
+    "text_characters": 271,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "136_survival_risk_table.pdf",
+    ".svg": "136_survival_risk_table.svg",
+    ".png": "136_survival_risk_table.png",
+    ".source.tsv": "136_survival_risk_table.source.tsv",
+    ".xlsx": "136_survival_risk_table.xlsx",
+    ".py": "136_survival_risk_table.py",
+    ".manifest.json": "136_survival_risk_table.manifest.json"
+  }
+}

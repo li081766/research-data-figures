@@ -1,0 +1,29 @@
+source	target	weight	group
+A1	A2	1.08	Module A
+A1	A3	1.17	Module A
+A3	A4	1.56	Module A
+A4	A6	1.14	Module A
+A5	A6	1.09	Module A
+B1	B4	1.87	Module B
+B1	B5	1.67	Module B
+B1	B6	1.68	Module B
+B2	B3	1.98	Module B
+B2	B5	0.71	Module B
+B2	B6	1.14	Module B
+B3	B4	1.57	Module B
+B3	B5	0.72	Module B
+B5	B6	0.59	Module B
+C1	C6	1.59	Module C
+C2	C3	1.89	Module C
+C2	C4	1.37	Module C
+C2	C5	1.68	Module C
+C3	C5	0.88	Module C
+C4	C6	0.82	Module C
+C5	C6	1.69	Module C
+A1	B3	0.5	Cross-module
+A4	B2	0.5	Cross-module
+A2	B4	0.5	Cross-module
+A1	B1	0.5	Cross-module
+A1	C3	0.5	Cross-module
+A6	C6	0.5	Cross-module
+A2	C5	0.5	Cross-module

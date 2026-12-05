@@ -1,0 +1,56 @@
+{
+  "chart_id": "112",
+  "caption": "Icicle hierarchy. Hierarchy levels as adjacent rectangular partitions.",
+  "statistics": {
+    "levels": 3,
+    "nodes": 8,
+    "orientation": "root at top",
+    "labels": "narrow partitions omitted to avoid overlap",
+    "demo": true,
+    "chart_id": "112",
+    "source_rows": 8,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 115,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.52755905511811
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/112_composition_icicle.pdf",
+    "pages": 1,
+    "text_characters": 131,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "112_composition_icicle.pdf",
+    ".svg": "112_composition_icicle.svg",
+    ".png": "112_composition_icicle.png",
+    ".source.tsv": "112_composition_icicle.source.tsv",
+    ".xlsx": "112_composition_icicle.xlsx",
+    ".py": "112_composition_icicle.py",
+    ".manifest.json": "112_composition_icicle.manifest.json"
+  }
+}

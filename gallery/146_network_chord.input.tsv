@@ -1,0 +1,12 @@
+source	target	value
+T cell	B cell	14
+T cell	Myeloid	23
+T cell	Stromal	19
+B cell	T cell	11
+B cell	Myeloid	23
+B cell	Stromal	6
+Myeloid	T cell	11
+Myeloid	B cell	15
+Myeloid	Stromal	13
+Stromal	T cell	7
+Stromal	B cell	4

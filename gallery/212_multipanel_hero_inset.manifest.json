@@ -1,0 +1,60 @@
+{
+  "chart_id": "212",
+  "caption": "Hero + inset composite. Main relationship with magnified subset and marginal summary.",
+  "statistics": {
+    "demo": true,
+    "n": 150,
+    "zoom_n": 46,
+    "slope": 0.711814181457649,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 112,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.409448818897638
+  },
+  "png_dpi": 600,
+  "source_rows": 150,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/212_multipanel_hero_inset.pdf",
+    "pages": 1,
+    "text_characters": 233,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 24,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "212_multipanel_hero_inset.pdf",
+    ".svg": "212_multipanel_hero_inset.svg",
+    ".png": "212_multipanel_hero_inset.png",
+    ".source.tsv": "212_multipanel_hero_inset.source.tsv",
+    ".xlsx": "212_multipanel_hero_inset.xlsx",
+    ".py": "212_multipanel_hero_inset.py",
+    ".manifest.json": "212_multipanel_hero_inset.manifest.json"
+  }
+}

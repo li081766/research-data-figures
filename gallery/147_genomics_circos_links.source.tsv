@@ -1,0 +1,10 @@
+source	target	value
+chr12:8Mb	chr5:33Mb	8
+chr1:12Mb	chr3:9Mb	9
+chr2:21Mb	chr5:33Mb	2
+chr3:9Mb	chr12:8Mb	6
+chr3:9Mb	chr1:48Mb	5
+chr5:33Mb	chr9:41Mb	10
+chr7:15Mb	chr12:8Mb	9
+chr7:15Mb	chr2:21Mb	17
+chr9:41Mb	chr7:15Mb	5

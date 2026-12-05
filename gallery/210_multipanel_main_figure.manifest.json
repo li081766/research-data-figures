@@ -1,0 +1,63 @@
+{
+  "chart_id": "210",
+  "caption": "Main-figure multipanel. Hero result plus quantification and model summary.",
+  "statistics": {
+    "demo": true,
+    "panel_rows": {
+      "a": 96,
+      "b": 72,
+      "c": 3
+    },
+    "regression_slope": 0.5095534729160593,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 180,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 7.086614173228347
+  },
+  "png_dpi": 600,
+  "source_rows": 171,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/210_multipanel_main_figure.pdf",
+    "pages": 1,
+    "text_characters": 304,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 26,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "210_multipanel_main_figure.pdf",
+    ".svg": "210_multipanel_main_figure.svg",
+    ".png": "210_multipanel_main_figure.png",
+    ".source.tsv": "210_multipanel_main_figure.source.tsv",
+    ".xlsx": "210_multipanel_main_figure.xlsx",
+    ".py": "210_multipanel_main_figure.py",
+    ".manifest.json": "210_multipanel_main_figure.manifest.json"
+  }
+}

@@ -21,6 +21,10 @@ Default: **Arial** for Latin text and **PingFang SC** for Chinese when a Chinese
 
 These are physical PDF points at final figure size. Do not shrink tick/axis text below these values merely to fit; enlarge the canvas, shorten labels, wrap text semantically, or split the figure. Figure titles inside axes are usually omitted in manuscript figures because captions carry the title; when a title is present, use 12 pt.
 
+### Canvas sizing v2
+
+Use `resolve_size(venue="standard")` for reports, slides and the gallery: **120 mm** for one panel and **183 mm** for two or more columns. Use `venue="nature"` (or `FIGURE_VENUE=nature`) for journal columns: **89 mm** and **183 mm**. The full-page ceiling is **183 × 247 mm**, not a default target. Estimate height from row count, facet rows/columns, wrapped labels, colorbars and legends. A 20-row horizontal chart may need roughly 130–160 mm; a 3 × 2 facet grid usually needs at least 100–120 mm. Never use `bbox_inches="tight"` to conceal overflow because it changes physical output dimensions.
+
 ### Automatic frame rule
 
 | Frame | Chart types | Treatment |

@@ -1,5 +1,9 @@
 {
-  "output_prefix": "42_clinical_waterfall",
+  "chart_id": "042",
+  "caption": "Waterfall plot. Per-subject change sorted by magnitude.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
     "width_mm": 182.88,
     "height_mm": 65.79,
@@ -8,13 +12,15 @@
     "height_in": 2.590157480314961
   },
   "png_dpi": 600,
+  "source_rows": 24,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "42_clinical_waterfall.pdf",
+    "pdf": "gallery/42_clinical_waterfall.pdf",
     "pages": 1,
     "text_characters": 151,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "42_clinical_waterfall.pdf",
+    ".svg": "42_clinical_waterfall.svg",
+    ".png": "42_clinical_waterfall.png",
+    ".source.tsv": "42_clinical_waterfall.source.tsv",
+    ".xlsx": "42_clinical_waterfall.xlsx",
+    ".py": "42_clinical_waterfall.py",
+    ".manifest.json": "42_clinical_waterfall.manifest.json"
   }
 }

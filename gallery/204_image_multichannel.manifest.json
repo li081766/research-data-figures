@@ -1,0 +1,64 @@
+{
+  "chart_id": "204",
+  "caption": "Multichannel image + scale. Separated channels and merged view with scale.",
+  "statistics": {
+    "demo": true,
+    "channels": [
+      "Channel 1",
+      "Channel 2",
+      "Channel 3"
+    ],
+    "synthetic": true,
+    "pixels_long_table": 15552,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 82,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.2283464566929134
+  },
+  "png_dpi": 600,
+  "source_rows": 15552,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/204_image_multichannel.pdf",
+    "pages": 1,
+    "text_characters": 158,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 26,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "204_image_multichannel.pdf",
+    ".svg": "204_image_multichannel.svg",
+    ".png": "204_image_multichannel.png",
+    ".source.tsv": "204_image_multichannel.source.tsv",
+    ".xlsx": "204_image_multichannel.xlsx",
+    ".py": "204_image_multichannel.py",
+    ".manifest.json": "204_image_multichannel.manifest.json"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "chart_id": "169",
+  "caption": "CNV segment tracks. Copy-number segments across genomic bins/samples.",
+  "statistics": {
+    "segments": 48,
+    "samples": 4,
+    "chromosomes": 3,
+    "colour_scale": "centered at 0, clipped to [-2, 2]",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "169",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 48,
+  "input_rows": 48,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/169_genomics_cnv_segments.pdf",
+    "pages": 1,
+    "text_characters": 187,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "169_genomics_cnv_segments.pdf",
+    ".svg": "169_genomics_cnv_segments.svg",
+    ".png": "169_genomics_cnv_segments.png",
+    ".source.tsv": "169_genomics_cnv_segments.source.tsv",
+    ".xlsx": "169_genomics_cnv_segments.xlsx",
+    ".py": "169_genomics_cnv_segments.py",
+    ".manifest.json": "169_genomics_cnv_segments.manifest.json"
+  }
+}

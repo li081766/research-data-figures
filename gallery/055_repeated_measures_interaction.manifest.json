@@ -1,0 +1,56 @@
+{
+  "chart_id": "055",
+  "caption": "Repeated-measures interaction. Two factors and paired trajectories.",
+  "statistics": {
+    "demo": true,
+    "rows": 100,
+    "excluded_missing": 0,
+    "times": 5,
+    "groups": 2,
+    "trajectories": 20,
+    "interval": "mean ± 95% CI",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 66,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.598425196850394
+  },
+  "png_dpi": 600,
+  "source_rows": 100,
+  "input_rows": 100,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/055_repeated_measures_interaction.pdf",
+    "pages": 1,
+    "text_characters": 102,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "055_repeated_measures_interaction.pdf",
+    ".svg": "055_repeated_measures_interaction.svg",
+    ".png": "055_repeated_measures_interaction.png",
+    ".source.tsv": "055_repeated_measures_interaction.source.tsv",
+    ".xlsx": "055_repeated_measures_interaction.xlsx",
+    ".py": "055_repeated_measures_interaction.py",
+    ".manifest.json": "055_repeated_measures_interaction.manifest.json"
+  }
+}

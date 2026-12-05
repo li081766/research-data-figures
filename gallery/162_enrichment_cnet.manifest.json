@@ -1,0 +1,55 @@
+{
+  "chart_id": "162",
+  "caption": "Gene-concept network. Genes linked to the pathways they support.",
+  "statistics": {
+    "genes": 10,
+    "pathways": 4,
+    "edges": 19,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "162",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 110,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 19,
+  "input_rows": 19,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/162_enrichment_cnet.pdf",
+    "pages": 1,
+    "text_characters": 181,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "162_enrichment_cnet.pdf",
+    ".svg": "162_enrichment_cnet.svg",
+    ".png": "162_enrichment_cnet.png",
+    ".source.tsv": "162_enrichment_cnet.source.tsv",
+    ".xlsx": "162_enrichment_cnet.xlsx",
+    ".py": "162_enrichment_cnet.py",
+    ".manifest.json": "162_enrichment_cnet.manifest.json"
+  }
+}

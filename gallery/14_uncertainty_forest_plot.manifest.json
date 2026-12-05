@@ -1,19 +1,26 @@
 {
-  "output_prefix": "14_uncertainty_forest_plot",
+  "chart_id": "014",
+  "caption": "Forest + CI. Effect estimates and confidence intervals.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 75.95,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.990157480314961
   },
   "png_dpi": 600,
+  "source_rows": 7,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "14_uncertainty_forest_plot.pdf",
+    "pdf": "gallery/14_uncertainty_forest_plot.pdf",
     "pages": 1,
     "text_characters": 123,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "14_uncertainty_forest_plot.pdf",
+    ".svg": "14_uncertainty_forest_plot.svg",
+    ".png": "14_uncertainty_forest_plot.png",
+    ".source.tsv": "14_uncertainty_forest_plot.source.tsv",
+    ".xlsx": "14_uncertainty_forest_plot.xlsx",
+    ".py": "14_uncertainty_forest_plot.py",
+    ".manifest.json": "14_uncertainty_forest_plot.manifest.json"
   }
 }

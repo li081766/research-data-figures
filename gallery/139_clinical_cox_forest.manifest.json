@@ -1,0 +1,56 @@
+{
+  "chart_id": "139",
+  "caption": "Cox hazard forest. Hazard ratios on log scale with CI and reference 1.",
+  "statistics": {
+    "n_terms": 6,
+    "reference": 1.0,
+    "scale": "log",
+    "ci_order_validated": true,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "139",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 65,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 2.5590551181102366
+  },
+  "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": 6,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/139_clinical_cox_forest.pdf",
+    "pages": 1,
+    "text_characters": 267,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "139_clinical_cox_forest.pdf",
+    ".svg": "139_clinical_cox_forest.svg",
+    ".png": "139_clinical_cox_forest.png",
+    ".source.tsv": "139_clinical_cox_forest.source.tsv",
+    ".xlsx": "139_clinical_cox_forest.xlsx",
+    ".py": "139_clinical_cox_forest.py",
+    ".manifest.json": "139_clinical_cox_forest.manifest.json"
+  }
+}

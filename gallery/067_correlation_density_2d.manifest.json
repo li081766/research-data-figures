@@ -1,0 +1,53 @@
+{
+  "chart_id": "067",
+  "caption": "2D density contours. Joint density when points overplot.",
+  "statistics": {
+    "demo": true,
+    "rows": 360,
+    "excluded_missing": 0,
+    "method": "Gaussian 2D kernel density",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 86.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.3858267716535435
+  },
+  "png_dpi": 600,
+  "source_rows": 360,
+  "input_rows": 360,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/067_correlation_density_2d.pdf",
+    "pages": 1,
+    "text_characters": 163,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "067_correlation_density_2d.pdf",
+    ".svg": "067_correlation_density_2d.svg",
+    ".png": "067_correlation_density_2d.png",
+    ".source.tsv": "067_correlation_density_2d.source.tsv",
+    ".xlsx": "067_correlation_density_2d.xlsx",
+    ".py": "067_correlation_density_2d.py",
+    ".manifest.json": "067_correlation_density_2d.manifest.json"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "chart_id": "130",
+  "caption": "Calibration + score histogram. Reliability and prediction-score support together.",
+  "statistics": {
+    "bins": 10,
+    "brier_score": 0.2173199532857138,
+    "positive_class": "1",
+    "uncertainty": "normal approximation 95% SE by bin",
+    "empty_bins_omitted": true,
+    "demo": true,
+    "chart_id": "130",
+    "source_rows": 50,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 50,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/130_prediction_calibration_hist.pdf",
+    "pages": 1,
+    "text_characters": 208,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "130_prediction_calibration_hist.pdf",
+    ".svg": "130_prediction_calibration_hist.svg",
+    ".png": "130_prediction_calibration_hist.png",
+    ".source.tsv": "130_prediction_calibration_hist.source.tsv",
+    ".xlsx": "130_prediction_calibration_hist.xlsx",
+    ".py": "130_prediction_calibration_hist.py",
+    ".manifest.json": "130_prediction_calibration_hist.manifest.json"
+  }
+}

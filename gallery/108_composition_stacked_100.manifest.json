@@ -1,0 +1,56 @@
+{
+  "chart_id": "108",
+  "caption": "100% stacked bars. Relative composition across many samples.",
+  "statistics": {
+    "normalization": "within-sample total",
+    "samples": 16,
+    "categories": 4,
+    "label_threshold": 0.085,
+    "demo": true,
+    "chart_id": "108",
+    "source_rows": 64,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 112,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.409448818897638
+  },
+  "png_dpi": 600,
+  "source_rows": 64,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/108_composition_stacked_100.pdf",
+    "pages": 1,
+    "text_characters": 449,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "108_composition_stacked_100.pdf",
+    ".svg": "108_composition_stacked_100.svg",
+    ".png": "108_composition_stacked_100.png",
+    ".source.tsv": "108_composition_stacked_100.source.tsv",
+    ".xlsx": "108_composition_stacked_100.xlsx",
+    ".py": "108_composition_stacked_100.py",
+    ".manifest.json": "108_composition_stacked_100.manifest.json"
+  }
+}

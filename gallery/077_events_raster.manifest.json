@@ -1,0 +1,65 @@
+{
+  "chart_id": "077",
+  "caption": "Event raster. Discrete event times across units.",
+  "statistics": {
+    "demo": true,
+    "rows": 84,
+    "excluded_missing": 0,
+    "units": 9,
+    "events": 84,
+    "events_per_unit": {
+      "Unit 1": 6,
+      "Unit 2": 13,
+      "Unit 3": 12,
+      "Unit 4": 6,
+      "Unit 5": 12,
+      "Unit 6": 12,
+      "Unit 7": 10,
+      "Unit 8": 6,
+      "Unit 9": 7
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 111.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.3700787401574805
+  },
+  "png_dpi": 600,
+  "source_rows": 84,
+  "input_rows": 84,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/077_events_raster.pdf",
+    "pages": 1,
+    "text_characters": 128,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "077_events_raster.pdf",
+    ".svg": "077_events_raster.svg",
+    ".png": "077_events_raster.png",
+    ".source.tsv": "077_events_raster.source.tsv",
+    ".xlsx": "077_events_raster.xlsx",
+    ".py": "077_events_raster.py",
+    ".manifest.json": "077_events_raster.manifest.json"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "chart_id": "175",
+  "caption": "CRISPR screen rank. Gene-level effect ranking and selected hits.",
+  "statistics": {
+    "genes": 32,
+    "nominal_p_lt_0_05": 27,
+    "ranking": "ascending supplied score",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "175",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 94.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 32,
+  "input_rows": 32,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/175_crispr_screen_rank.pdf",
+    "pages": 1,
+    "text_characters": 241,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "175_crispr_screen_rank.pdf",
+    ".svg": "175_crispr_screen_rank.svg",
+    ".png": "175_crispr_screen_rank.png",
+    ".source.tsv": "175_crispr_screen_rank.source.tsv",
+    ".xlsx": "175_crispr_screen_rank.xlsx",
+    ".py": "175_crispr_screen_rank.py",
+    ".manifest.json": "175_crispr_screen_rank.manifest.json"
+  }
+}

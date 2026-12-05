@@ -1,0 +1,56 @@
+{
+  "chart_id": "099",
+  "caption": "NMDS ordination. Rank-based ordination with stress note.",
+  "statistics": {
+    "ordinates": 72,
+    "group_count": 3,
+    "stress": 0.14,
+    "method": "NMDS",
+    "demo": true,
+    "chart_id": "099",
+    "source_rows": 72,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 108,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.251968503937008
+  },
+  "png_dpi": 600,
+  "source_rows": 72,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/099_ordination_nmds.pdf",
+    "pages": 1,
+    "text_characters": 141,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "099_ordination_nmds.pdf",
+    ".svg": "099_ordination_nmds.svg",
+    ".png": "099_ordination_nmds.png",
+    ".source.tsv": "099_ordination_nmds.source.tsv",
+    ".xlsx": "099_ordination_nmds.xlsx",
+    ".py": "099_ordination_nmds.py",
+    ".manifest.json": "099_ordination_nmds.manifest.json"
+  }
+}

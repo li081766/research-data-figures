@@ -1,78 +1,98 @@
 [
   {
     "name": "01_distribution_histogram",
+    "group": "distribution",
+    "title": "Histogram + KDE + rug",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "02_distribution_ecdf",
+    "group": "distribution",
+    "title": "ECDF",
     "size_mm": [
-      88.9,
+      119.89,
       61.98
     ],
     "pdf_pass": true
   },
   {
     "name": "03_comparison_jitter_box",
+    "group": "distribution",
+    "title": "Jitter + boxplot",
     "size_mm": [
-      88.9,
+      119.89,
       67.82
     ],
     "pdf_pass": true
   },
   {
     "name": "04_comparison_paired_slope",
+    "group": "distribution",
+    "title": "Paired slope",
     "size_mm": [
-      88.9,
+      119.89,
       61.98
     ],
     "pdf_pass": true
   },
   {
     "name": "05_trend_dose_response",
+    "group": "relationship",
+    "title": "Dose response",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "06_correlation_scatter_regression",
+    "group": "relationship",
+    "title": "Scatter + regression CI",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "07_multivariate_correlation_heatmap",
+    "group": "multivariate",
+    "title": "Correlation heatmap",
     "size_mm": [
-      88.9,
+      119.89,
       75.95
     ],
     "pdf_pass": true
   },
   {
     "name": "08_multivariate_pca",
+    "group": "multivariate",
+    "title": "PCA scatter",
     "size_mm": [
-      88.9,
+      119.89,
       65.79
     ],
     "pdf_pass": true
   },
   {
     "name": "09_multivariate_heatmap",
+    "group": "multivariate",
+    "title": "Feature heatmap",
     "size_mm": [
-      88.9,
+      119.89,
       87.88
     ],
     "pdf_pass": true
   },
   {
     "name": "10_multivariate_pairplot",
+    "group": "multivariate",
+    "title": "Pair plot",
     "size_mm": [
       88.9,
       88.9
@@ -81,78 +101,98 @@
   },
   {
     "name": "11_composition_stacked_proportion",
+    "group": "composition",
+    "title": "Stacked proportion",
     "size_mm": [
-      88.9,
+      119.89,
       61.98
     ],
     "pdf_pass": true
   },
   {
     "name": "12_composition_waffle",
+    "group": "composition",
+    "title": "Waffle chart",
     "size_mm": [
-      88.9,
+      119.89,
       65.79
     ],
     "pdf_pass": true
   },
   {
     "name": "13_ranking_lollipop",
+    "group": "composition",
+    "title": "Ranking lollipop",
     "size_mm": [
-      88.9,
+      119.89,
       81.79
     ],
     "pdf_pass": true
   },
   {
     "name": "14_uncertainty_forest_plot",
+    "group": "prediction",
+    "title": "Forest + CI",
     "size_mm": [
-      88.9,
+      119.89,
       75.95
     ],
     "pdf_pass": true
   },
   {
     "name": "15_prediction_calibration",
+    "group": "prediction",
+    "title": "Calibration curve",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "16_prediction_roc",
+    "group": "prediction",
+    "title": "ROC curve",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "17_prediction_pr",
+    "group": "prediction",
+    "title": "Precision-recall curve",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "18_survival_kaplan_meier",
+    "group": "clinical",
+    "title": "Kaplan-Meier",
     "size_mm": [
-      88.9,
+      119.89,
       63.75
     ],
     "pdf_pass": true
   },
   {
     "name": "19_sets_venn",
+    "group": "sets_flow",
+    "title": "Three-set Venn",
     "size_mm": [
-      88.9,
+      119.89,
       67.82
     ],
     "pdf_pass": true
   },
   {
     "name": "20_sets_upset",
+    "group": "sets_flow",
+    "title": "UpSet",
     "size_mm": [
       183,
       105
@@ -161,30 +201,38 @@
   },
   {
     "name": "21_flow_sankey",
+    "group": "sets_flow",
+    "title": "Sankey / alluvial",
     "size_mm": [
-      88.9,
+      119.89,
       69.85
     ],
     "pdf_pass": true
   },
   {
     "name": "22_time_series_ci",
+    "group": "time_signal",
+    "title": "Time series + CI",
     "size_mm": [
-      88.9,
+      119.89,
       65.79
     ],
     "pdf_pass": true
   },
   {
     "name": "23_signal_spectra",
+    "group": "time_signal",
+    "title": "Offset spectra",
     "size_mm": [
-      88.9,
+      119.89,
       67.82
     ],
     "pdf_pass": true
   },
   {
     "name": "24_signal_genomic_tracks",
+    "group": "omics",
+    "title": "Genomic tracks",
     "size_mm": [
       88.9,
       71.88
@@ -193,54 +241,68 @@
   },
   {
     "name": "25_spatial_choropleth_schematic",
+    "group": "spatial_network",
+    "title": "Choropleth schematic",
     "size_mm": [
-      88.9,
+      119.89,
       71.88
     ],
     "pdf_pass": true
   },
   {
     "name": "26_network_node_link",
+    "group": "spatial_network",
+    "title": "Network node-link",
     "size_mm": [
-      88.9,
+      119.89,
       77.98
     ],
     "pdf_pass": true
   },
   {
     "name": "27_network_tree",
+    "group": "spatial_network",
+    "title": "Tree / phylogeny",
     "size_mm": [
-      88.9,
+      119.89,
       69.85
     ],
     "pdf_pass": true
   },
   {
     "name": "28_image_scale_bar",
+    "group": "spatial_network",
+    "title": "Image + scale bar",
     "size_mm": [
-      88.9,
+      119.89,
       69.85
     ],
     "pdf_pass": true
   },
   {
     "name": "29_spatial_expression",
+    "group": "spatial_network",
+    "title": "Spatial expression",
     "size_mm": [
-      88.9,
+      119.89,
       67.82
     ],
     "pdf_pass": true
   },
   {
     "name": "30_response_surface_contour",
+    "group": "relationship",
+    "title": "Response surface contour",
     "size_mm": [
-      88.9,
+      119.89,
       67.82
     ],
     "pdf_pass": true
   },
   {
     "name": "31_conceptual_workflow",
+    "group": "concept",
+    "title": "Conceptual workflow",
     "size_mm": [
       182.88,
       65.79
@@ -249,6 +311,8 @@
   },
   {
     "name": "32_multipanel_example",
+    "group": "concept",
+    "title": "Multipanel figure",
     "size_mm": [
       182.88,
       65.79
@@ -257,14 +321,18 @@
   },
   {
     "name": "33_differential_volcano",
+    "group": "omics",
+    "title": "Volcano",
     "size_mm": [
-      88.9,
+      119.89,
       81.79
     ],
     "pdf_pass": true
   },
   {
     "name": "34_differential_manhattan",
+    "group": "omics",
+    "title": "Manhattan plot",
     "size_mm": [
       182.88,
       67.82
@@ -273,14 +341,18 @@
   },
   {
     "name": "35_singlecell_marker_dotplot",
+    "group": "omics",
+    "title": "Marker dot plot",
     "size_mm": [
-      88.9,
+      119.89,
       91.95
     ],
     "pdf_pass": true
   },
   {
     "name": "36_genomics_oncoprint",
+    "group": "omics",
+    "title": "OncoPrint",
     "size_mm": [
       182.88,
       91.95
@@ -289,14 +361,18 @@
   },
   {
     "name": "37_composition_ternary",
+    "group": "composition",
+    "title": "Ternary plot",
     "size_mm": [
-      88.9,
+      119.89,
       77.98
     ],
     "pdf_pass": true
   },
   {
     "name": "38_multivariate_radar",
+    "group": "multivariate",
+    "title": "Radar chart",
     "size_mm": [
       88.9,
       95.76
@@ -305,30 +381,38 @@
   },
   {
     "name": "39_comparison_dumbbell",
+    "group": "distribution",
+    "title": "Dumbbell chart",
     "size_mm": [
-      88.9,
+      119.89,
       81.79
     ],
     "pdf_pass": true
   },
   {
     "name": "40_clinical_swimmer",
+    "group": "clinical",
+    "title": "Swimmer plot",
     "size_mm": [
-      88.9,
+      119.89,
       95.76
     ],
     "pdf_pass": true
   },
   {
     "name": "41_clinical_decision_curve",
+    "group": "prediction",
+    "title": "Decision curve",
     "size_mm": [
-      88.9,
+      119.89,
       77.98
     ],
     "pdf_pass": true
   },
   {
     "name": "42_clinical_waterfall",
+    "group": "clinical",
+    "title": "Waterfall plot",
     "size_mm": [
       182.88,
       65.79
@@ -337,25 +421,1741 @@
   },
   {
     "name": "43_singlecell_umap",
+    "group": "omics",
+    "title": "UMAP embedding",
     "size_mm": [
-      88.9,
+      119.89,
       75.95
     ],
     "pdf_pass": true
   },
   {
     "name": "44_differential_effect_comparison",
+    "group": "omics",
+    "title": "Dual-condition effect comparison",
     "size_mm": [
-      88.9,
+      119.89,
       71.88
     ],
     "pdf_pass": true
   },
   {
     "name": "45_enrichment_grouped_bubble",
+    "group": "omics",
+    "title": "Grouped enrichment bubble",
     "size_mm": [
-      88.9,
+      119.89,
       85.85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "046_comparison_raincloud",
+    "group": "distribution",
+    "title": "Raincloud plot",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "047_comparison_violin_points",
+    "group": "distribution",
+    "title": "Violin + raw points",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "048_comparison_boxen",
+    "group": "distribution",
+    "title": "Boxen plot",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "049_comparison_strip",
+    "group": "distribution",
+    "title": "Strip plot",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "050_comparison_swarm",
+    "group": "distribution",
+    "title": "Beeswarm plot",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "051_distribution_ridgeline",
+    "group": "distribution",
+    "title": "Ridgeline densities",
+    "size_mm": [
+      120.0,
+      105.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "052_comparison_bar_points",
+    "group": "distribution",
+    "title": "Bar + raw points",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "053_comparison_mean_ci",
+    "group": "distribution",
+    "title": "Mean + 95% CI",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "054_paired_delta",
+    "group": "distribution",
+    "title": "Paired delta distribution",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "055_repeated_measures_interaction",
+    "group": "relationship",
+    "title": "Repeated-measures interaction",
+    "size_mm": [
+      120.0,
+      66
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "056_comparison_split_violin",
+    "group": "distribution",
+    "title": "Split violin",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "057_agreement_bland_altman",
+    "group": "relationship",
+    "title": "Bland-Altman agreement",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "058_distribution_qq",
+    "group": "relationship",
+    "title": "Normal Q-Q plot",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "059_distribution_pp",
+    "group": "relationship",
+    "title": "P-P plot",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "060_time_lag_plot",
+    "group": "time_signal",
+    "title": "Lag plot",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "061_time_autocorrelation",
+    "group": "time_signal",
+    "title": "Autocorrelation function",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "062_time_partial_autocorrelation",
+    "group": "time_signal",
+    "title": "Partial autocorrelation",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "063_trend_lowess",
+    "group": "relationship",
+    "title": "LOWESS smooth",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "064_trend_segmented",
+    "group": "relationship",
+    "title": "Segmented regression",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "065_trend_theil_sen",
+    "group": "relationship",
+    "title": "Robust Theil-Sen fit",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "066_trend_polynomial",
+    "group": "relationship",
+    "title": "Polynomial fit + CI",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "067_correlation_density_2d",
+    "group": "relationship",
+    "title": "2D density contours",
+    "size_mm": [
+      120.0,
+      86.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "068_correlation_hexbin",
+    "group": "relationship",
+    "title": "Hexbin density",
+    "size_mm": [
+      120.0,
+      86.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "069_correlation_marginal_hist",
+    "group": "relationship",
+    "title": "Scatter + marginal histograms",
+    "size_mm": [
+      183.0,
+      150.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "070_correlation_marginal_density",
+    "group": "relationship",
+    "title": "Scatter + marginal densities",
+    "size_mm": [
+      183.0,
+      150.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "071_correlation_bubble",
+    "group": "relationship",
+    "title": "Bubble scatter",
+    "size_mm": [
+      120.0,
+      76.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "072_relationship_facet_grid",
+    "group": "relationship",
+    "title": "Faceted scatter",
+    "size_mm": [
+      183.0,
+      135.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "073_ranking_slope",
+    "group": "composition",
+    "title": "Slope chart",
+    "size_mm": [
+      120.0,
+      110.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "074_ranking_bump",
+    "group": "composition",
+    "title": "Bump chart",
+    "size_mm": [
+      120.0,
+      99.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "075_trend_area",
+    "group": "time_signal",
+    "title": "Area chart",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "076_composition_stacked_area",
+    "group": "composition",
+    "title": "Stacked area",
+    "size_mm": [
+      120.0,
+      78.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "077_events_raster",
+    "group": "time_signal",
+    "title": "Event raster",
+    "size_mm": [
+      120.0,
+      111.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "078_prediction_interval_band",
+    "group": "relationship",
+    "title": "Prediction vs confidence band",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "079_uncertainty_horizontal_errorbar",
+    "group": "relationship",
+    "title": "Horizontal error bars",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "080_comparison_normalized_change",
+    "group": "distribution",
+    "title": "Normalized change from baseline",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "081_distribution_facet_histogram",
+    "group": "distribution",
+    "title": "Faceted histograms",
+    "size_mm": [
+      183.0,
+      130.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "082_comparison_horizontal_box",
+    "group": "distribution",
+    "title": "Horizontal box + points",
+    "size_mm": [
+      120.0,
+      105.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "083_distribution_log_axis",
+    "group": "distribution",
+    "title": "Log-scale distribution",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "084_ecdf_difference",
+    "group": "distribution",
+    "title": "ECDF difference + zero",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "085_quantile_comparison",
+    "group": "relationship",
+    "title": "Quantile comparison",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "086_regression_residual_fitted",
+    "group": "relationship",
+    "title": "Residuals vs fitted",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "087_regression_scale_location",
+    "group": "relationship",
+    "title": "Scale-location diagnostic",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "088_correlation_lollipop",
+    "group": "relationship",
+    "title": "Correlation coefficients",
+    "size_mm": [
+      120.0,
+      116.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "089_regression_added_variable",
+    "group": "relationship",
+    "title": "Added-variable plot",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "090_dose_four_parameter",
+    "group": "relationship",
+    "title": "Four-parameter dose-response",
+    "size_mm": [
+      120.0,
+      74.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "091_multivariate_clustermap",
+    "group": "multivariate",
+    "title": "Hierarchical clustermap",
+    "size_mm": [
+      183.0,
+      155
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "092_multivariate_annotated_heatmap",
+    "group": "multivariate",
+    "title": "Annotated sample heatmap",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "093_multivariate_distance",
+    "group": "multivariate",
+    "title": "Sample distance matrix",
+    "size_mm": [
+      183.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "094_multivariate_covariance",
+    "group": "multivariate",
+    "title": "Covariance matrix",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "095_pca_loadings",
+    "group": "multivariate",
+    "title": "PCA loadings",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "096_pca_biplot",
+    "group": "multivariate",
+    "title": "PCA biplot",
+    "size_mm": [
+      183.0,
+      125
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "097_pca_scree",
+    "group": "multivariate",
+    "title": "Scree plot",
+    "size_mm": [
+      120.0,
+      78
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "098_ordination_pcoa",
+    "group": "multivariate",
+    "title": "PCoA ordination",
+    "size_mm": [
+      120.0,
+      108
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "099_ordination_nmds",
+    "group": "multivariate",
+    "title": "NMDS ordination",
+    "size_mm": [
+      120.0,
+      108
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "100_ordination_lda",
+    "group": "multivariate",
+    "title": "LDA ordination",
+    "size_mm": [
+      183.0,
+      108
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "101_singlecell_tsne",
+    "group": "omics",
+    "title": "t-SNE embedding",
+    "size_mm": [
+      120.0,
+      118
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "102_singlecell_umap_facets",
+    "group": "omics",
+    "title": "UMAP facets by condition",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "103_multivariate_parallel_coordinates",
+    "group": "multivariate",
+    "title": "Parallel coordinates",
+    "size_mm": [
+      183.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "104_multivariate_andrews",
+    "group": "multivariate",
+    "title": "Andrews curves",
+    "size_mm": [
+      183.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "105_radar_small_multiples",
+    "group": "multivariate",
+    "title": "Radar small multiples",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "106_polar_bar",
+    "group": "composition",
+    "title": "Polar / rose bars",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "107_circular_histogram",
+    "group": "distribution",
+    "title": "Circular histogram",
+    "size_mm": [
+      120.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "108_composition_stacked_100",
+    "group": "composition",
+    "title": "100% stacked bars",
+    "size_mm": [
+      183.0,
+      112
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "109_composition_likert",
+    "group": "composition",
+    "title": "Diverging Likert bars",
+    "size_mm": [
+      183.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "110_composition_marimekko",
+    "group": "composition",
+    "title": "Marimekko / mosaic",
+    "size_mm": [
+      183.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "111_composition_treemap",
+    "group": "composition",
+    "title": "Treemap",
+    "size_mm": [
+      183.0,
+      115
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "112_composition_icicle",
+    "group": "composition",
+    "title": "Icicle hierarchy",
+    "size_mm": [
+      183.0,
+      115
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "113_composition_sunburst",
+    "group": "composition",
+    "title": "Sunburst",
+    "size_mm": [
+      120.0,
+      115
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "114_composition_packed_circles",
+    "group": "composition",
+    "title": "Packed circles",
+    "size_mm": [
+      183.0,
+      115
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "115_ranking_waterfall_contribution",
+    "group": "composition",
+    "title": "Contribution waterfall",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "116_ranking_pareto",
+    "group": "composition",
+    "title": "Pareto chart",
+    "size_mm": [
+      183.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "117_composition_funnel",
+    "group": "composition",
+    "title": "Stage funnel counts",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "118_uncertainty_bullet",
+    "group": "prediction",
+    "title": "Bullet chart",
+    "size_mm": [
+      120.0,
+      85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "119_ranking_dot",
+    "group": "composition",
+    "title": "Ranked dot plot",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "120_comparison_grouped_lollipop",
+    "group": "composition",
+    "title": "Grouped lollipop",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "121_comparison_connected_dot_ci",
+    "group": "distribution",
+    "title": "Connected-dot change + CI",
+    "size_mm": [
+      183.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "122_forest_smd",
+    "group": "prediction",
+    "title": "Standardized mean difference forest",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "123_forest_subgroup",
+    "group": "prediction",
+    "title": "Subgroup forest",
+    "size_mm": [
+      183.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "124_prediction_roc_multi",
+    "group": "prediction",
+    "title": "Multi-model ROC",
+    "size_mm": [
+      120.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "125_prediction_pr_multi",
+    "group": "prediction",
+    "title": "Multi-model PR",
+    "size_mm": [
+      120.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "126_prediction_confusion",
+    "group": "prediction",
+    "title": "Confusion matrix",
+    "size_mm": [
+      120.0,
+      85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "127_prediction_confusion_normalized",
+    "group": "prediction",
+    "title": "Normalized confusion matrix",
+    "size_mm": [
+      120.0,
+      85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "128_prediction_gains",
+    "group": "prediction",
+    "title": "Cumulative gains",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "129_prediction_lift",
+    "group": "prediction",
+    "title": "Lift curve",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "130_prediction_calibration_hist",
+    "group": "prediction",
+    "title": "Calibration + score histogram",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "131_prediction_learning_curve",
+    "group": "prediction",
+    "title": "Learning curve",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "132_prediction_validation_curve",
+    "group": "prediction",
+    "title": "Validation curve",
+    "size_mm": [
+      183.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "133_prediction_risk_distribution",
+    "group": "prediction",
+    "title": "Risk-score distribution",
+    "size_mm": [
+      120.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "134_prediction_threshold_metrics",
+    "group": "prediction",
+    "title": "Threshold metric trade-off",
+    "size_mm": [
+      183.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "135_shap_summary",
+    "group": "omics",
+    "title": "SHAP summary beeswarm",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "136_survival_risk_table",
+    "group": "clinical",
+    "title": "Kaplan-Meier + risk table",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "137_survival_faceted",
+    "group": "clinical",
+    "title": "Faceted Kaplan-Meier",
+    "size_mm": [
+      183.0,
+      147.83
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "138_survival_cumulative_incidence",
+    "group": "clinical",
+    "title": "Cumulative incidence",
+    "size_mm": [
+      120.0,
+      115.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "139_clinical_cox_forest",
+    "group": "clinical",
+    "title": "Cox hazard forest",
+    "size_mm": [
+      183.0,
+      65
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "140_clinical_swimmer_events",
+    "group": "clinical",
+    "title": "Swimmer with multiple events",
+    "size_mm": [
+      120.0,
+      133.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "141_clinical_spider",
+    "group": "clinical",
+    "title": "Spider trajectories",
+    "size_mm": [
+      120.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "142_clinical_waterfall_annotated",
+    "group": "clinical",
+    "title": "Clinical waterfall + response",
+    "size_mm": [
+      120.0,
+      127.47
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "143_flow_response_sankey",
+    "group": "clinical",
+    "title": "Response transition Sankey",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "144_flow_alluvial_cohort",
+    "group": "sets_flow",
+    "title": "Alluvial cohort transitions",
+    "size_mm": [
+      120.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "145_sets_parallel",
+    "group": "sets_flow",
+    "title": "Parallel sets",
+    "size_mm": [
+      183.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "146_network_chord",
+    "group": "sets_flow",
+    "title": "Chord relationship diagram",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "147_genomics_circos_links",
+    "group": "omics",
+    "title": "Circular genomic links",
+    "size_mm": [
+      183.0,
+      170
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "148_sets_membership_matrix",
+    "group": "sets_flow",
+    "title": "Set membership matrix",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "149_sets_venn_two",
+    "group": "sets_flow",
+    "title": "Two-set Venn",
+    "size_mm": [
+      120.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "150_sets_euler_three",
+    "group": "sets_flow",
+    "title": "Three-set Euler approximation",
+    "size_mm": [
+      183.0,
+      90
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "151_sets_heatmap",
+    "group": "sets_flow",
+    "title": "Set similarity heatmap",
+    "size_mm": [
+      120.0,
+      106.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "152_volcano_faceted",
+    "group": "omics",
+    "title": "Faceted volcano",
+    "size_mm": [
+      183.0,
+      145.8
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "153_differential_ma",
+    "group": "omics",
+    "title": "MA plot",
+    "size_mm": [
+      120.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "154_volcano_labeled",
+    "group": "omics",
+    "title": "Volcano with priority labels",
+    "size_mm": [
+      120.0,
+      111.98
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "155_volcano_enrichment_composite",
+    "group": "omics",
+    "title": "Volcano + enrichment composite",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "156_manhattan_labeled",
+    "group": "omics",
+    "title": "Manhattan with lead labels",
+    "size_mm": [
+      183.0,
+      105.92
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "157_gwas_qq",
+    "group": "omics",
+    "title": "GWAS Q-Q plot",
+    "size_mm": [
+      120.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "158_enrichment_dot",
+    "group": "omics",
+    "title": "Enrichment dot plot",
+    "size_mm": [
+      120.0,
+      121.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "159_enrichment_bar_count",
+    "group": "omics",
+    "title": "Enrichment bar + gene count",
+    "size_mm": [
+      120.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "160_gsea_running_score",
+    "group": "omics",
+    "title": "GSEA running enrichment",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "161_enrichment_network",
+    "group": "omics",
+    "title": "Enrichment gene network",
+    "size_mm": [
+      183.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "162_enrichment_cnet",
+    "group": "omics",
+    "title": "Gene-concept network",
+    "size_mm": [
+      183.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "163_enrichment_map",
+    "group": "omics",
+    "title": "Enrichment similarity map",
+    "size_mm": [
+      183.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "164_wgcna_dendrogram",
+    "group": "omics",
+    "title": "WGCNA clustering dendrogram",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "165_wgcna_module_trait",
+    "group": "omics",
+    "title": "Module-trait heatmap",
+    "size_mm": [
+      183.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "166_wgcna_eigengene",
+    "group": "omics",
+    "title": "Module eigengene trajectories",
+    "size_mm": [
+      183.0,
+      84.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "167_oncoprint_annotated",
+    "group": "omics",
+    "title": "OncoPrint + clinical tracks",
+    "size_mm": [
+      183,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "168_mutation_lollipop",
+    "group": "omics",
+    "title": "Mutation lollipop",
+    "size_mm": [
+      183.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "169_genomics_cnv_segments",
+    "group": "omics",
+    "title": "CNV segment tracks",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "170_genomics_coverage",
+    "group": "omics",
+    "title": "Coverage + annotation",
+    "size_mm": [
+      120.0,
+      101
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "171_circular_tree_heatmap",
+    "group": "omics",
+    "title": "Circular tree + heatmap tracks",
+    "size_mm": [
+      183.0,
+      180
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "172_circular_bar",
+    "group": "composition",
+    "title": "Circular bar chart",
+    "size_mm": [
+      120.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "173_genomic_ideogram",
+    "group": "omics",
+    "title": "Genomic ideogram",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "174_genome_synteny_arcs",
+    "group": "omics",
+    "title": "Synteny / genomic arcs",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "175_crispr_screen_rank",
+    "group": "omics",
+    "title": "CRISPR screen rank",
+    "size_mm": [
+      183.0,
+      94.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "176_differential_heatmap",
+    "group": "omics",
+    "title": "DEG expression heatmap",
+    "size_mm": [
+      183.0,
+      145
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "177_sample_correlation_tree",
+    "group": "omics",
+    "title": "Sample correlation + clustering",
+    "size_mm": [
+      183.0,
+      135
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "178_gsea_ridge",
+    "group": "omics",
+    "title": "Pathway enrichment ridge",
+    "size_mm": [
+      120.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "179_deconvolution_stacked",
+    "group": "omics",
+    "title": "Cell-type composition bars",
+    "size_mm": [
+      183.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "180_cell_communication_heatmap",
+    "group": "omics",
+    "title": "Cell communication heatmap",
+    "size_mm": [
+      120.0,
+      106.0
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "181_time_multiseries",
+    "group": "time_signal",
+    "title": "Multi-series time plot",
+    "size_mm": [
+      120.0,
+      66
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "182_time_calendar_heatmap",
+    "group": "time_signal",
+    "title": "Calendar heatmap",
+    "size_mm": [
+      183.0,
+      100
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "183_time_circadian",
+    "group": "time_signal",
+    "title": "Circadian phase profiles",
+    "size_mm": [
+      120.0,
+      66
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "184_time_gantt",
+    "group": "time_signal",
+    "title": "Gantt / task intervals",
+    "size_mm": [
+      120.0,
+      94
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "185_time_event_sequence",
+    "group": "time_signal",
+    "title": "Event sequence plot",
+    "size_mm": [
+      120.0,
+      94
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "186_concept_timeline",
+    "group": "concept",
+    "title": "Milestone timeline",
+    "size_mm": [
+      183.0,
+      85
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "187_signal_spectrogram",
+    "group": "time_signal",
+    "title": "Spectrogram",
+    "size_mm": [
+      120.0,
+      82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "188_signal_chromatogram",
+    "group": "time_signal",
+    "title": "Chromatogram",
+    "size_mm": [
+      120.0,
+      64
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "189_qpcr_amplification",
+    "group": "omics",
+    "title": "qPCR amplification curves",
+    "size_mm": [
+      120.0,
+      68
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "190_qpcr_melt",
+    "group": "omics",
+    "title": "qPCR melt curves",
+    "size_mm": [
+      120.0,
+      66
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "191_dose_matrix_synergy",
+    "group": "relationship",
+    "title": "Dose-response combination matrix",
+    "size_mm": [
+      120.0,
+      82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "192_spatial_point_map",
+    "group": "spatial_network",
+    "title": "Spatial point map",
+    "size_mm": [
+      120.0,
+      88
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "193_spatial_grid",
+    "group": "spatial_network",
+    "title": "Spatial grid / raster",
+    "size_mm": [
+      120.0,
+      84
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "194_spatial_vector_field",
+    "group": "spatial_network",
+    "title": "Vector field / trajectories",
+    "size_mm": [
+      120.0,
+      82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "195_spatial_region_bubbles",
+    "group": "spatial_network",
+    "title": "Regional bubble map schematic",
+    "size_mm": [
+      183.0,
+      92
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "196_network_modules",
+    "group": "spatial_network",
+    "title": "Module network",
+    "size_mm": [
+      183.0,
+      96
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "197_network_bipartite",
+    "group": "spatial_network",
+    "title": "Bipartite network",
+    "size_mm": [
+      183.0,
+      106
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "198_network_directed",
+    "group": "spatial_network",
+    "title": "Directed network",
+    "size_mm": [
+      120.0,
+      105
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "199_network_degree_distribution",
+    "group": "spatial_network",
+    "title": "Degree distribution",
+    "size_mm": [
+      120.0,
+      66
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "200_network_centrality",
+    "group": "spatial_network",
+    "title": "Centrality ranking",
+    "size_mm": [
+      120.0,
+      131
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "201_tree_dendrogram",
+    "group": "spatial_network",
+    "title": "Hierarchical dendrogram",
+    "size_mm": [
+      183.0,
+      115
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "202_tree_phylogeny",
+    "group": "spatial_network",
+    "title": "Phylogenetic tree + scale",
+    "size_mm": [
+      120.0,
+      86
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "203_tree_circular",
+    "group": "spatial_network",
+    "title": "Circular tree",
+    "size_mm": [
+      183.0,
+      175
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "204_image_multichannel",
+    "group": "spatial_network",
+    "title": "Multichannel image + scale",
+    "size_mm": [
+      183.0,
+      82
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "205_image_roi_quantification",
+    "group": "spatial_network",
+    "title": "Image + ROI quantification",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "206_image_colocalization",
+    "group": "spatial_network",
+    "title": "Colocalization scatter",
+    "size_mm": [
+      120.0,
+      76
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "207_concept_decision_tree",
+    "group": "concept",
+    "title": "Decision tree",
+    "size_mm": [
+      183.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "208_concept_study_design",
+    "group": "concept",
+    "title": "Study design schematic",
+    "size_mm": [
+      183.0,
+      110
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "209_concept_mechanism",
+    "group": "concept",
+    "title": "Mechanism schematic skeleton",
+    "size_mm": [
+      183.0,
+      120
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "210_multipanel_main_figure",
+    "group": "concept",
+    "title": "Main-figure multipanel",
+    "size_mm": [
+      183.0,
+      180
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "211_multipanel_supplementary",
+    "group": "concept",
+    "title": "Supplementary multipanel",
+    "size_mm": [
+      183.0,
+      180
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "212_multipanel_hero_inset",
+    "group": "concept",
+    "title": "Hero + inset composite",
+    "size_mm": [
+      183.0,
+      112
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "213_multipanel_qc",
+    "group": "concept",
+    "title": "Data QC multipanel",
+    "size_mm": [
+      183.0,
+      165
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "214_data_missingness",
+    "group": "concept",
+    "title": "Missingness pattern heatmap",
+    "size_mm": [
+      183.0,
+      142
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "215_concept_data_provenance",
+    "group": "concept",
+    "title": "Data provenance flow",
+    "size_mm": [
+      183.0,
+      95
+    ],
+    "pdf_pass": true
+  },
+  {
+    "name": "216_forest_heatmap_composite",
+    "group": "prediction",
+    "title": "Forest + heatmap composite",
+    "size_mm": [
+      183.0,
+      145
     ],
     "pdf_pass": true
   }

@@ -1,0 +1,55 @@
+{
+  "chart_id": "117",
+  "caption": "Stage funnel counts. Retention counts across ordered conversion stages.",
+  "statistics": {
+    "stages": 5,
+    "overall_retention": 0.13333333333333333,
+    "order": "input row order is stage order",
+    "demo": true,
+    "chart_id": "117",
+    "source_rows": 5,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 5,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/117_composition_funnel.pdf",
+    "pages": 1,
+    "text_characters": 218,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "117_composition_funnel.pdf",
+    ".svg": "117_composition_funnel.svg",
+    ".png": "117_composition_funnel.png",
+    ".source.tsv": "117_composition_funnel.source.tsv",
+    ".xlsx": "117_composition_funnel.xlsx",
+    ".py": "117_composition_funnel.py",
+    ".manifest.json": "117_composition_funnel.manifest.json"
+  }
+}

@@ -5,6 +5,7 @@ the shared typography/palette/export contract.
 """
 from __future__ import annotations
 
+import inspect
 import os
 import sys
 from pathlib import Path
@@ -33,18 +34,29 @@ def demo(ax):
             color=PALETTE['grey'], va='bottom')
 
 
-def finish(num, name, fig, df, kind, required=()):
+def finish(num, name, fig, df, kind, required=(), code_module=None, code_function=None):
+    from chart_catalog import get_chart
+    from chart_common import generate_reproduction_script
     style_axis(fig.axes[0], kind=kind) if fig.axes else None
     w, h = fig.get_figwidth()*25.4, fig.get_figheight()*25.4
-    spec = SizeSpec(round(w,2), round(h,2), 'gallery')
-    m=save_figure(fig, OUT/f'{num}_{name}', spec, source_data=df,
+    size = SizeSpec(round(w,2), round(h,2), 'gallery')
+    chart_spec = get_chart(int(num))
+    code_path = OUT / f'{num}_{name}.py'
+    function_name = code_function or inspect.currentframe().f_back.f_code.co_name
+    generate_reproduction_script(code_path, chart_spec,
+        legacy_callable=(code_module or 'generate_chart_gallery_extensions', function_name))
+    m=save_figure(fig, OUT/f'{num}_{name}', size, source_data=df,
                   filters={'purpose':'SYNTHETIC DEMO ONLY','reference':'BioFigure visual catalog'},
-                  required_text=required)
+                  required_text=required, code=code_path, chart_id=chart_spec.chart_id,
+                  caption=f'{chart_spec.title}. {chart_spec.description}',
+                  statistics={'demo': True}, input_is_plotted_source=True)
     RECORDS.append({'num':num,'name':name,'size':[w,h],'pass':m['pdf_audit']['pass']})
     print('OK',num,name,flush=True)
 
 
-def single(h=72): return new_axes(SizeSpec(89,h,'single'))
+def single(h=72):
+    width = 89 if os.environ.get('FIGURE_VENUE', 'standard') == 'nature' else 120
+    return new_axes(SizeSpec(width,h,'single'))
 def double(h=85): return new_axes(SizeSpec(183,h,'double'))
 
 
@@ -200,8 +212,10 @@ def dumbbell():
 
 
 def swimmer():
-    patients=[f'P{i+1}' for i in range(12)]; starts=np.zeros(12); ends=RNG.uniform(4,24,12)
-    progression=RNG.uniform(2,20,12); response=RNG.choice(['CR','PR','SD','PD'],12)
+    patients=[f'P{i+1}' for i in range(12)]; starts=np.zeros(12); ends=RNG.uniform(8,24,12)
+    # Event markers must occur within each observed follow-up interval.
+    progression=np.array([RNG.uniform(2, max(2.1, end-.5)) for end in ends])
+    response=RNG.choice(['CR','PR','SD','PD'],12)
     fig,ax=single(96); y=np.arange(12)
     for yi,end in zip(y,ends): ax.barh(yi,end,height=.42,color=PALETTE['light_blue'],edgecolor='none')
     ax.scatter(progression,y,s=20,marker='D',color=group_color(0),label='Progression',zorder=3)
@@ -248,7 +262,12 @@ def waterfall():
 
 
 def main():
-    for fn in [volcano,manhattan,dotplot,oncoprint,ternary,radar,dumbbell,swimmer,decision_curve,waterfall]:
+    import os
+    only = {x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()}
+    funcs = [volcano,manhattan,dotplot,oncoprint,ternary,radar,dumbbell,swimmer,decision_curve,waterfall]
+    for number, fn in zip(range(33, 43), funcs):
+        if only and fn.__name__ not in only and str(number) not in only and f'{number:03d}' not in only:
+            continue
         fn()
     import json
     (OUT/'extension_manifest.json').write_text(json.dumps(RECORDS,indent=2))

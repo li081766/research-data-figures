@@ -1,0 +1,56 @@
+{
+  "chart_id": "143",
+  "caption": "Response transition Sankey. Patient category flows between time points.",
+  "statistics": {
+    "flows": 15,
+    "total_flow": 103.0,
+    "layers": 2,
+    "conservation": "common flow-unit scale; edge values unchanged; in/out imbalance leaves unused node height",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "143",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 15,
+  "input_rows": 15,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/143_flow_response_sankey.pdf",
+    "pages": 1,
+    "text_characters": 173,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "143_flow_response_sankey.pdf",
+    ".svg": "143_flow_response_sankey.svg",
+    ".png": "143_flow_response_sankey.png",
+    ".source.tsv": "143_flow_response_sankey.source.tsv",
+    ".xlsx": "143_flow_response_sankey.xlsx",
+    ".py": "143_flow_response_sankey.py",
+    ".manifest.json": "143_flow_response_sankey.manifest.json"
+  }
+}

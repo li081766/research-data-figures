@@ -1,0 +1,55 @@
+{
+  "chart_id": "173",
+  "caption": "Genomic ideogram. Chromosome lengths, centromeres and selected loci.",
+  "statistics": {
+    "chromosomes": 4,
+    "bands": 20,
+    "coordinate_units": "as supplied; no bp-to-Mb conversion assumed",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "173",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 20,
+  "input_rows": 20,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/173_genomic_ideogram.pdf",
+    "pages": 1,
+    "text_characters": 175,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "173_genomic_ideogram.pdf",
+    ".svg": "173_genomic_ideogram.svg",
+    ".png": "173_genomic_ideogram.png",
+    ".source.tsv": "173_genomic_ideogram.source.tsv",
+    ".xlsx": "173_genomic_ideogram.xlsx",
+    ".py": "173_genomic_ideogram.py",
+    ".manifest.json": "173_genomic_ideogram.manifest.json"
+  }
+}

@@ -1,5 +1,10 @@
 {
-  "output_prefix": "24_signal_genomic_tracks",
+  "chart_id": "024",
+  "caption": "Genomic tracks. Shared genomic coordinates and annotation tracks.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
     "width_mm": 88.9,
     "height_mm": 71.88,
@@ -8,12 +13,14 @@
     "height_in": 2.8299212598425196
   },
   "png_dpi": 600,
+  "source_rows": 1000,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "24_signal_genomic_tracks.pdf",
+    "pdf": "gallery/24_signal_genomic_tracks.pdf",
     "pages": 1,
     "text_characters": 106,
     "minimum_glyph_pt": 5.8,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "skipped: optional audit_panel_alignment unavailable",
+  "artifacts": {
+    ".pdf": "24_signal_genomic_tracks.pdf",
+    ".svg": "24_signal_genomic_tracks.svg",
+    ".png": "24_signal_genomic_tracks.png",
+    ".source.tsv": "24_signal_genomic_tracks.source.tsv",
+    ".xlsx": "24_signal_genomic_tracks.xlsx",
+    ".py": "24_signal_genomic_tracks.py",
+    ".manifest.json": "24_signal_genomic_tracks.manifest.json"
   }
 }

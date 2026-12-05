@@ -1,0 +1,56 @@
+{
+  "chart_id": "116",
+  "caption": "Pareto chart. Sorted contributions and cumulative percentage.",
+  "statistics": {
+    "categories": 10,
+    "total": 153.0,
+    "categories_to_80_percent": 5,
+    "aggregation": "sum duplicate labels",
+    "demo": true,
+    "chart_id": "116",
+    "source_rows": 10,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 90,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/116_ranking_pareto.pdf",
+    "pages": 1,
+    "text_characters": 209,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "116_ranking_pareto.pdf",
+    ".svg": "116_ranking_pareto.svg",
+    ".png": "116_ranking_pareto.png",
+    ".source.tsv": "116_ranking_pareto.source.tsv",
+    ".xlsx": "116_ranking_pareto.xlsx",
+    ".py": "116_ranking_pareto.py",
+    ".manifest.json": "116_ranking_pareto.manifest.json"
+  }
+}

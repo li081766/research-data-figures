@@ -1,0 +1,56 @@
+{
+  "chart_id": "165",
+  "caption": "Module-trait heatmap. Module-trait correlations and P values.",
+  "statistics": {
+    "modules": 6,
+    "traits": 6,
+    "pvalue_rule": "minimum P for duplicate module/trait rows",
+    "multiple_testing_adjusted": false,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "165",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 100,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 36,
+  "input_rows": 36,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/165_wgcna_module_trait.pdf",
+    "pages": 1,
+    "text_characters": 759,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "165_wgcna_module_trait.pdf",
+    ".svg": "165_wgcna_module_trait.svg",
+    ".png": "165_wgcna_module_trait.png",
+    ".source.tsv": "165_wgcna_module_trait.source.tsv",
+    ".xlsx": "165_wgcna_module_trait.xlsx",
+    ".py": "165_wgcna_module_trait.py",
+    ".manifest.json": "165_wgcna_module_trait.manifest.json"
+  }
+}

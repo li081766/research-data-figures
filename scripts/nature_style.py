@@ -19,7 +19,8 @@ import numpy as np
 import pandas as pd
 
 MM = 1 / 25.4
-SINGLE_MM = 89.0
+SINGLE_MM = 89.0  # Nature column; use STANDARD_SINGLE_MM outside that venue.
+STANDARD_SINGLE_MM = 120.0
 DOUBLE_MM = 183.0
 FULL_HEIGHT_MM = 247.0
 MAX_TEXT_HEIGHT_MM = 170.0  # usual main-figure depth reserved for legend
@@ -57,7 +58,7 @@ mpl.rcParams.update({
 })
 
 # Semantic palette registry adapted from the user's general palette library.
-from palettes import NATURE  # noqa: F401
+from palettes import NATURE, group_color  # noqa: F401
 PALETTE = {
     "blue": "#4477BB",
     "light_blue": "#88CCEE",
@@ -92,24 +93,48 @@ class SizeSpec:
 
 def resolve_size(mode: str = "auto", *, n_items: int = 6, n_sources: int = 1,
                  long_labels: bool = False, height_mm: float | None = None,
-                 row_mm: float = 5.0) -> SizeSpec:
-    """Choose single/double/full without silently changing user override."""
+                 row_mm: float = 5.0, n_rows: int = 1, n_cols: int = 1,
+                 has_colorbar: bool = False, legend_items: int = 0,
+                 venue: str = "standard", min_height_mm: float = 58.0) -> SizeSpec:
+    """Choose physical canvas from content density.
+
+    ``standard`` uses 120 mm for one panel; ``nature`` retains the 89 mm column.
+    Explicit ``height_mm`` is a user override and is never silently cropped.
+    ``full`` means a 183 x 247 mm page, not automatic full height for every tall
+    chart; tall categorical figures may instead keep a narrower canvas.
+    """
     mode = mode.lower()
+    venue = venue.lower()
     if mode not in {"auto", "single", "double", "full"}:
         raise ValueError("size must be auto, single, double or full")
-    estimated_h = height_mm or min(FULL_HEIGHT_MM, max(58.0, 34.0 + n_items * row_mm))
+    if venue not in {"standard", "nature"}:
+        raise ValueError("venue must be standard or nature")
+    single_w = SINGLE_MM if venue == "nature" else STANDARD_SINGLE_MM
+    label_mm = 10.0 if long_labels else 0.0
+    colorbar_mm = 12.0 if has_colorbar else 0.0
+    legend_mm = min(24.0, 5.0 * (1 + legend_items // 4)) if legend_items else 0.0
+    panel_rows = max(1, n_rows)
+    panel_cols = max(1, n_cols)
+    row_height = 50.0 if panel_rows > 1 else 34.0
+    estimated_h = (height_mm or max(min_height_mm,
+                   row_height * panel_rows + n_items * row_mm / max(1, panel_cols)
+                   + label_mm + colorbar_mm + legend_mm))
+    wide = (n_sources >= 3 or panel_cols >= 2 or
+            (long_labels and n_sources > 1) or
+            (n_items <= 4 and n_sources >= 3))
     if mode == "auto":
-        wide = n_sources >= 4 or (long_labels and n_sources > 1) or n_items <= 4 and n_sources >= 3
-        if estimated_h > MAX_TEXT_HEIGHT_MM:
+        if estimated_h > FULL_HEIGHT_MM:
             mode = "full"
         elif wide:
             mode = "double"
         else:
             mode = "single"
     if mode == "single":
-        return SizeSpec(SINGLE_MM, height_mm or min(MAX_TEXT_HEIGHT_MM, max(58.0, estimated_h)), "single")
+        h = height_mm or min(FULL_HEIGHT_MM, max(min_height_mm, estimated_h))
+        return SizeSpec(single_w, h, "single")
     if mode == "double":
-        return SizeSpec(DOUBLE_MM, height_mm or min(MAX_TEXT_HEIGHT_MM, max(60.0, estimated_h)), "double")
+        h = height_mm or min(FULL_HEIGHT_MM, max(60.0, estimated_h))
+        return SizeSpec(DOUBLE_MM, h, "double")
     return SizeSpec(DOUBLE_MM, height_mm or FULL_HEIGHT_MM, "full")
 
 
@@ -203,6 +228,8 @@ def read_table(path: str | Path, **kwargs) -> pd.DataFrame:
     path = Path(path)
     if not path.exists():
         raise FileNotFoundError(path)
+    if path.suffix.lower() in {".xlsx", ".xlsm"}:
+        return pd.read_excel(path, **kwargs)
     sep = kwargs.pop("sep", None)
     if sep is None:
         with open(path, "r", encoding="utf-8", errors="replace") as fh:
@@ -215,6 +242,16 @@ def read_table(path: str | Path, **kwargs) -> pd.DataFrame:
         return pd.read_csv(path, sep=sep, **kwargs)
     except pd.errors.ParserError:
         return pd.read_csv(path, sep=None, engine="python", **kwargs)
+
+
+def portable_path(path: str | Path) -> str:
+    """Return a repository-relative label without local user directories."""
+    path = Path(path)
+    try:
+        root = Path(__file__).resolve().parents[1]
+        return path.resolve().relative_to(root).as_posix()
+    except (OSError, ValueError):
+        return path.name
 
 
 def sha256(path: str | Path) -> str:
@@ -243,11 +280,13 @@ def audit_pdf(path: str | Path, min_pt: float = 5.0,
             fonts.append({"xref": font[0], "ext": font[1], "type": font[2],
                           "basefont": font[3], "embedded": font[1].lower() != "n/a"})
     all_text = "\n".join(texts)
-    missing = [s for s in required_text if s and s not in all_text]
+    normalized_text = re.sub(r"\s+", " ", all_text)
+    missing = [s for s in required_text if s and
+               re.sub(r"\s+", " ", str(s)) not in normalized_text]
     small = sorted({round(s, 2) for s in sizes if s + 0.05 < min_pt})
     embedded = all(f["ext"].lower() in {"ttf", "cid", "otf"} for f in fonts if f["type"] != "Type0")
     result = {
-        "pdf": str(path), "pages": len(doc), "text_characters": len(all_text),
+        "pdf": portable_path(path), "pages": len(doc), "text_characters": len(all_text),
         "minimum_glyph_pt": round(min(sizes), 3) if sizes else None,
         "small_glyph_sizes_pt": small, "required_text_missing": missing,
         "fonts": fonts, "non_outlined_text": len(all_text.strip()) > 0,
@@ -258,13 +297,88 @@ def audit_pdf(path: str | Path, min_pt: float = 5.0,
     return result
 
 
+def _excel_safe(frame: pd.DataFrame) -> pd.DataFrame:
+    """Convert Python containers to editable cell text for Excel."""
+    out = frame.copy()
+    out.columns = [str(c) for c in out.columns]
+    for col in out.columns:
+        if out[col].map(lambda v: isinstance(v, (tuple, list, dict, set))).any():
+            out[col] = out[col].map(
+                lambda v: ";".join(map(str, v)) if isinstance(v, (tuple, list, set))
+                else json.dumps(v, ensure_ascii=False) if isinstance(v, dict) else v)
+    return out
+
+
+def json_default(value):
+    """JSON fallback for NumPy scalars/arrays and other analysis objects."""
+    if isinstance(value, np.generic):
+        return value.item()
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, (set, tuple)):
+        return list(value)
+    return str(value)
+
+
+def write_excel(path: str | Path, source_data: pd.DataFrame, *,
+                data_dictionary: pd.DataFrame | None = None,
+                figure_metadata: dict | None = None,
+                input_data: pd.DataFrame | None = None) -> Path:
+    """Write plotted data, original input, definitions and metadata to XLSX."""
+    path = Path(path)
+    plotted = _excel_safe(source_data)
+    original = _excel_safe(input_data) if input_data is not None else plotted
+    if data_dictionary is None:
+        data_dictionary = pd.DataFrame({
+            "column": plotted.columns,
+            "dtype": [str(plotted[c].dtype) for c in plotted.columns],
+            "description": ["Values actually used by the plot"] * len(plotted.columns),
+        })
+    rows = []
+    for key, value in (figure_metadata or {}).items():
+        if isinstance(value, (dict, list, tuple)):
+            value = json.dumps(value, ensure_ascii=False, default=json_default)
+        rows.append({"item": str(key), "value": value})
+    metadata = pd.DataFrame(rows, columns=["item", "value"])
+    with pd.ExcelWriter(path, engine="openpyxl") as writer:
+        plotted.to_excel(writer, sheet_name="plotted_data", index=False)
+        original.to_excel(writer, sheet_name="input_data", index=False)
+        data_dictionary.to_excel(writer, sheet_name="data_dictionary", index=False)
+        metadata.to_excel(writer, sheet_name="figure_metadata", index=False)
+        for sheet_name, frame in [("plotted_data", plotted), ("input_data", original),
+                                  ("data_dictionary", data_dictionary),
+                                  ("figure_metadata", metadata)]:
+            ws = writer.sheets[sheet_name]
+            ws.freeze_panes = "A2"
+            if len(frame.columns):
+                ws.auto_filter.ref = ws.dimensions
+            for idx, col in enumerate(frame.columns, start=1):
+                values = frame[col].astype(str).head(250)
+                width = min(48, max(10, len(str(col)) + 2,
+                                     int(values.map(len).max() if len(values) else 0) + 2))
+                ws.column_dimensions[ws.cell(1, idx).column_letter].width = width
+    return path
+
+
 def save_figure(fig, out_prefix: str | Path, size: SizeSpec, *,
                 source_data: pd.DataFrame | None = None,
                 inputs: Sequence[str | Path] = (),
                 filters: dict | None = None,
                 required_text: Iterable[str] = (),
-                dpi: int = 600, align_panels: bool = False) -> dict:
-    """Save exact-size PDF/SVG/PNG, source table, manifest and PDF text audit."""
+                dpi: int = 600, align_panels: bool = False,
+                excel: bool = True, code: str | Path | None = None,
+                data_dictionary: pd.DataFrame | None = None,
+                caption: str | None = None,
+                statistics: dict | None = None,
+                chart_id: str | None = None,
+                input_data: pd.DataFrame | None = None,
+                input_is_plotted_source: bool = False) -> dict:
+    """Save exact-size PDF/SVG/PNG, XLSX, source table, code and manifest.
+
+    Legacy DEMO generators often have one table that is both input and plotted
+    source. Set ``input_is_plotted_source=True`` for that case; real analyses
+    should pass the actual pre-plotting input separately when it differs.
+    """
     out_prefix = Path(out_prefix)
     out_prefix.parent.mkdir(parents=True, exist_ok=True)
     # Enforce the 8/10/12 hierarchy after all titles and legends are created.
@@ -277,16 +391,19 @@ def save_figure(fig, out_prefix: str | Path, size: SizeSpec, *,
     candidates = [out_prefix.parent.parent / "qa", out_prefix.parent / "qa"]
     qa_dir = next((q for q in candidates if q.parent.name == "nature_optimized"), out_prefix.parent / "qa")
     qa_dir.mkdir(parents=True, exist_ok=True)
+    alignment_report = "not requested"
     if align_panels:
         try:
             from audit_panel_alignment import require_matplotlib_panel_alignment
-        except ImportError as exc:
-            raise RuntimeError("Alignment audit unavailable; put audit_panel_alignment.py on PYTHONPATH") from exc
-        require_matplotlib_panel_alignment(
-            fig, json_out=qa_dir / f"{out_prefix.name}.alignment.json",
-            overlay_svg=qa_dir / f"{out_prefix.name}.alignment.svg",
-            tolerance_pt=1.5, gutter_tolerance_pt=1.5,
-            require_panel_labels=False, strict=True)
+        except ImportError:
+            alignment_report = "skipped: optional audit_panel_alignment unavailable"
+        else:
+            require_matplotlib_panel_alignment(
+                fig, json_out=qa_dir / f"{out_prefix.name}.alignment.json",
+                overlay_svg=qa_dir / f"{out_prefix.name}.alignment.svg",
+                tolerance_pt=1.5, gutter_tolerance_pt=1.5,
+                require_panel_labels=False, strict=True)
+            alignment_report = str(qa_dir / f"{out_prefix.name}.alignment.json")
     pdf_path = out_prefix.with_suffix(".pdf")
     svg_path = out_prefix.with_suffix(".svg")
     png_path = out_prefix.with_suffix(".png")
@@ -297,22 +414,49 @@ def save_figure(fig, out_prefix: str | Path, size: SizeSpec, *,
     plt.close(fig)
     if source_data is not None:
         source_data.to_csv(out_prefix.with_suffix(".source.tsv"), sep="\t", index=False)
+        if input_data is not None:
+            _excel_safe(input_data).to_csv(
+                out_prefix.with_suffix(".input.tsv"), sep="\t", index=False)
+        if excel:
+            write_excel(out_prefix.with_suffix(".xlsx"), source_data,
+                        data_dictionary=data_dictionary,
+                        input_data=input_data if input_data is not None or
+                        input_is_plotted_source else None,
+                        figure_metadata={"chart_id": chart_id or "",
+                                         "caption": caption or "",
+                                         "statistics": statistics or {},
+                                         "filters": filters or {},
+                                         "width_mm": size.width_mm,
+                                         "height_mm": size.height_mm,
+                                         "png_dpi": dpi})
+    if code is not None:
+        code_path = Path(code)
+        if code_path.resolve() != out_prefix.with_suffix(".py").resolve():
+            out_prefix.with_suffix(".py").write_text(
+                code_path.read_text(encoding="utf-8"), encoding="utf-8")
     audit = audit_pdf(pdf_path, required_text=required_text)
     manifest = {
-        "output_prefix": str(out_prefix),
+        "chart_id": chart_id,
+        "caption": caption,
+        "statistics": statistics or {},
         "size": {**asdict(size), "width_in": size.width_mm / 25.4,
                  "height_in": size.height_mm / 25.4},
         "png_dpi": dpi,
-        "inputs": [{"path": str(Path(p)), "sha256": sha256(p)} for p in inputs],
+        "source_rows": int(len(source_data)) if source_data is not None else 0,
+        "input_rows": int(len(input_data)) if input_data is not None else None,
+        "inputs": [{"path": portable_path(p), "sha256": sha256(p)} for p in inputs],
         "filters": filters or {},
         "pdf_audit": audit,
+        "panel_alignment": alignment_report,
+        "artifacts": {suffix: out_prefix.with_suffix(suffix).name for suffix in
+                      [".pdf", ".svg", ".png", ".source.tsv", ".xlsx", ".py", ".manifest.json"]},
     }
     out_prefix.with_suffix(".manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+        json.dumps(manifest, ensure_ascii=False, indent=2, default=json_default), encoding="utf-8")
     (qa_dir / f"{out_prefix.name}.pdf-audit.json").write_text(
-        json.dumps(audit, ensure_ascii=False, indent=2), encoding="utf-8")
+        json.dumps(audit, ensure_ascii=False, indent=2, default=json_default), encoding="utf-8")
     if not audit["pass"]:
-        raise RuntimeError(f"PDF text audit failed: {json.dumps(audit, ensure_ascii=False)[:1500]}")
+        raise RuntimeError(f"PDF text audit failed: {json.dumps(audit, ensure_ascii=False, default=json_default)[:1500]}")
     return manifest
 
 

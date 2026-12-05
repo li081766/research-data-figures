@@ -1,0 +1,58 @@
+{
+  "chart_id": "049",
+  "caption": "Strip plot. Raw observations with deterministic jitter.",
+  "statistics": {
+    "demo": true,
+    "rows": 78,
+    "groups": 3,
+    "excluded_missing": 0,
+    "group_n": {
+      "Control": 26,
+      "Low dose": 26,
+      "High dose": 26
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 78,
+  "input_rows": 78,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/049_comparison_strip.pdf",
+    "pages": 1,
+    "text_characters": 87,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "049_comparison_strip.pdf",
+    ".svg": "049_comparison_strip.svg",
+    ".png": "049_comparison_strip.png",
+    ".source.tsv": "049_comparison_strip.source.tsv",
+    ".xlsx": "049_comparison_strip.xlsx",
+    ".py": "049_comparison_strip.py",
+    ".manifest.json": "049_comparison_strip.manifest.json"
+  }
+}

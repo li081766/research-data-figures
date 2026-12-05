@@ -1,0 +1,55 @@
+{
+  "chart_id": "094",
+  "caption": "Covariance matrix. Covariance with meaningful zero center.",
+  "statistics": {
+    "center": 0,
+    "ddof": 1,
+    "variables": 6,
+    "demo": true,
+    "chart_id": "094",
+    "source_rows": 36,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 36,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/094_multivariate_covariance.pdf",
+    "pages": 1,
+    "text_characters": 306,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "094_multivariate_covariance.pdf",
+    ".svg": "094_multivariate_covariance.svg",
+    ".png": "094_multivariate_covariance.png",
+    ".source.tsv": "094_multivariate_covariance.source.tsv",
+    ".xlsx": "094_multivariate_covariance.xlsx",
+    ".py": "094_multivariate_covariance.py",
+    ".manifest.json": "094_multivariate_covariance.manifest.json"
+  }
+}

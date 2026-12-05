@@ -1,0 +1,52 @@
+{
+  "chart_id": "209",
+  "caption": "Mechanism schematic skeleton. Compartments, molecular nodes and supported/unknown links.",
+  "statistics": {
+    "demo": true,
+    "nodes": 6,
+    "stages": 4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 6,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/209_concept_mechanism.pdf",
+    "pages": 1,
+    "text_characters": 232,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "209_concept_mechanism.pdf",
+    ".svg": "209_concept_mechanism.svg",
+    ".png": "209_concept_mechanism.png",
+    ".source.tsv": "209_concept_mechanism.source.tsv",
+    ".xlsx": "209_concept_mechanism.xlsx",
+    ".py": "209_concept_mechanism.py",
+    ".manifest.json": "209_concept_mechanism.manifest.json"
+  }
+}

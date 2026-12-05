@@ -1,0 +1,55 @@
+{
+  "chart_id": "151",
+  "caption": "Set similarity heatmap. Jaccard/overlap coefficients between sets.",
+  "statistics": {
+    "metric": "jaccard",
+    "sets": 3,
+    "diagonal": 1.0,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "151",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 106.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.1732283464566935
+  },
+  "png_dpi": 600,
+  "source_rows": 89,
+  "input_rows": 89,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/151_sets_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 171,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "151_sets_heatmap.pdf",
+    ".svg": "151_sets_heatmap.svg",
+    ".png": "151_sets_heatmap.png",
+    ".source.tsv": "151_sets_heatmap.source.tsv",
+    ".xlsx": "151_sets_heatmap.xlsx",
+    ".py": "151_sets_heatmap.py",
+    ".manifest.json": "151_sets_heatmap.manifest.json"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "chart_id": "074",
+  "caption": "Bump chart. Rank trajectories over ordered stages.",
+  "statistics": {
+    "demo": true,
+    "rows": 40,
+    "excluded_missing": 0,
+    "items": 8,
+    "stages": 5,
+    "rank_range": [
+      1.0,
+      8.0
+    ],
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 99.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.8976377952755907
+  },
+  "png_dpi": 600,
+  "source_rows": 40,
+  "input_rows": 40,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/074_ranking_bump.pdf",
+    "pages": 1,
+    "text_characters": 137,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 23,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "074_ranking_bump.pdf",
+    ".svg": "074_ranking_bump.svg",
+    ".png": "074_ranking_bump.png",
+    ".source.tsv": "074_ranking_bump.source.tsv",
+    ".xlsx": "074_ranking_bump.xlsx",
+    ".py": "074_ranking_bump.py",
+    ".manifest.json": "074_ranking_bump.manifest.json"
+  }
+}

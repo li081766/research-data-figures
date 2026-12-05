@@ -1,0 +1,56 @@
+{
+  "chart_id": "148",
+  "caption": "Set membership matrix. Items by set with compact presence/absence marks.",
+  "statistics": {
+    "items": 14,
+    "sets": 4,
+    "memberships": 29,
+    "duplicate_rule": "maximum after treating nonzero as present",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "148",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 56,
+  "input_rows": 56,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/148_sets_membership_matrix.pdf",
+    "pages": 1,
+    "text_characters": 249,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "148_sets_membership_matrix.pdf",
+    ".svg": "148_sets_membership_matrix.svg",
+    ".png": "148_sets_membership_matrix.png",
+    ".source.tsv": "148_sets_membership_matrix.source.tsv",
+    ".xlsx": "148_sets_membership_matrix.xlsx",
+    ".py": "148_sets_membership_matrix.py",
+    ".manifest.json": "148_sets_membership_matrix.manifest.json"
+  }
+}

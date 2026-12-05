@@ -1,0 +1,55 @@
+{
+  "chart_id": "107",
+  "caption": "Circular histogram. Directional or phase frequency on polar axis.",
+  "statistics": {
+    "bins": 24,
+    "input_angle_unit": "radians",
+    "observations": 215,
+    "demo": true,
+    "chart_id": "107",
+    "source_rows": 24,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 95,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7401574803149606
+  },
+  "png_dpi": 600,
+  "source_rows": 24,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/107_circular_histogram.pdf",
+    "pages": 1,
+    "text_characters": 110,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "107_circular_histogram.pdf",
+    ".svg": "107_circular_histogram.svg",
+    ".png": "107_circular_histogram.png",
+    ".source.tsv": "107_circular_histogram.source.tsv",
+    ".xlsx": "107_circular_histogram.xlsx",
+    ".py": "107_circular_histogram.py",
+    ".manifest.json": "107_circular_histogram.manifest.json"
+  }
+}

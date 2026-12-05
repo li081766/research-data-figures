@@ -1,19 +1,26 @@
 {
-  "output_prefix": "13_ranking_lollipop",
+  "chart_id": "013",
+  "caption": "Ranking lollipop. Horizontal ordered scores.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 81.79,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 3.2200787401574806
   },
   "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "13_ranking_lollipop.pdf",
+    "pdf": "gallery/13_ranking_lollipop.pdf",
     "pages": 1,
     "text_characters": 156,
     "minimum_glyph_pt": 5.8,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "13_ranking_lollipop.pdf",
+    ".svg": "13_ranking_lollipop.svg",
+    ".png": "13_ranking_lollipop.png",
+    ".source.tsv": "13_ranking_lollipop.source.tsv",
+    ".xlsx": "13_ranking_lollipop.xlsx",
+    ".py": "13_ranking_lollipop.py",
+    ".manifest.json": "13_ranking_lollipop.manifest.json"
   }
 }

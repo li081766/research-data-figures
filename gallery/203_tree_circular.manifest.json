@@ -1,0 +1,53 @@
+{
+  "chart_id": "203",
+  "caption": "Circular tree. Radial hierarchy with readable leaf labels.",
+  "statistics": {
+    "demo": true,
+    "leaves": 24,
+    "nodes": 29,
+    "labels": 24,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 175,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 6.889763779527559
+  },
+  "png_dpi": 600,
+  "source_rows": 28,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/203_tree_circular.pdf",
+    "pages": 1,
+    "text_characters": 262,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "203_tree_circular.pdf",
+    ".svg": "203_tree_circular.svg",
+    ".png": "203_tree_circular.png",
+    ".source.tsv": "203_tree_circular.source.tsv",
+    ".xlsx": "203_tree_circular.xlsx",
+    ".py": "203_tree_circular.py",
+    ".manifest.json": "203_tree_circular.manifest.json"
+  }
+}

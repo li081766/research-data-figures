@@ -1,0 +1,54 @@
+{
+  "chart_id": "075",
+  "caption": "Area chart. Magnitude over a continuous axis with zero baseline.",
+  "statistics": {
+    "demo": true,
+    "rows": 120,
+    "excluded_missing": 0,
+    "area_under_curve": 97.88198978170982,
+    "baseline": 0,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 120,
+  "input_rows": 120,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/075_trend_area.pdf",
+    "pages": 1,
+    "text_characters": 86,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "075_trend_area.pdf",
+    ".svg": "075_trend_area.svg",
+    ".png": "075_trend_area.png",
+    ".source.tsv": "075_trend_area.source.tsv",
+    ".xlsx": "075_trend_area.xlsx",
+    ".py": "075_trend_area.py",
+    ".manifest.json": "075_trend_area.manifest.json"
+  }
+}

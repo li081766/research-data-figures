@@ -1,20 +1,26 @@
 {
-  "output_prefix": "40_clinical_swimmer",
+  "chart_id": "040",
+  "caption": "Swimmer plot. Patient follow-up bars and event markers.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 95.76,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 3.770078740157481
   },
   "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "40_clinical_swimmer.pdf",
+    "pdf": "gallery/40_clinical_swimmer.pdf",
     "pages": 1,
     "text_characters": 121,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "40_clinical_swimmer.pdf",
+    ".svg": "40_clinical_swimmer.svg",
+    ".png": "40_clinical_swimmer.png",
+    ".source.tsv": "40_clinical_swimmer.source.tsv",
+    ".xlsx": "40_clinical_swimmer.xlsx",
+    ".py": "40_clinical_swimmer.py",
+    ".manifest.json": "40_clinical_swimmer.manifest.json"
   }
 }

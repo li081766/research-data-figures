@@ -1,0 +1,58 @@
+{
+  "chart_id": "153",
+  "caption": "MA plot. Effect size versus mean abundance with zero line.",
+  "statistics": {
+    "n": 720,
+    "nominal_p_lt_0_05": 524,
+    "thresholds": {
+      "log2FC": 1,
+      "p": 0.05
+    },
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "153",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 94.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 720,
+  "input_rows": 720,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/153_differential_ma.pdf",
+    "pages": 1,
+    "text_characters": 143,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "153_differential_ma.pdf",
+    ".svg": "153_differential_ma.svg",
+    ".png": "153_differential_ma.png",
+    ".source.tsv": "153_differential_ma.source.tsv",
+    ".xlsx": "153_differential_ma.xlsx",
+    ".py": "153_differential_ma.py",
+    ".manifest.json": "153_differential_ma.manifest.json"
+  }
+}

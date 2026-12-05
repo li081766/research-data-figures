@@ -1,0 +1,57 @@
+{
+  "chart_id": "076",
+  "caption": "Stacked area. Absolute component totals over time.",
+  "statistics": {
+    "demo": true,
+    "rows": 44,
+    "excluded_missing": 0,
+    "categories": 4,
+    "times": 11,
+    "peak_total": 19.56320202899204,
+    "baseline": 0,
+    "missing_cells": 0,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 78.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.070866141732284
+  },
+  "png_dpi": 600,
+  "source_rows": 44,
+  "input_rows": 44,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/076_composition_stacked_area.pdf",
+    "pages": 1,
+    "text_characters": 128,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "076_composition_stacked_area.pdf",
+    ".svg": "076_composition_stacked_area.svg",
+    ".png": "076_composition_stacked_area.png",
+    ".source.tsv": "076_composition_stacked_area.source.tsv",
+    ".xlsx": "076_composition_stacked_area.xlsx",
+    ".py": "076_composition_stacked_area.py",
+    ".manifest.json": "076_composition_stacked_area.manifest.json"
+  }
+}

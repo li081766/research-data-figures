@@ -1,0 +1,59 @@
+{
+  "chart_id": "140",
+  "caption": "Swimmer with multiple events. Treatment bars, response and several event types.",
+  "statistics": {
+    "patients": 12,
+    "event_rows": 28,
+    "event_types": [
+      "Response",
+      "Progression",
+      "Adverse event"
+    ],
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "140",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 133.98,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 5.274803149606299
+  },
+  "png_dpi": 600,
+  "source_rows": 28,
+  "input_rows": 28,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/140_clinical_swimmer_events.pdf",
+    "pages": 1,
+    "text_characters": 197,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "140_clinical_swimmer_events.pdf",
+    ".svg": "140_clinical_swimmer_events.svg",
+    ".png": "140_clinical_swimmer_events.png",
+    ".source.tsv": "140_clinical_swimmer_events.source.tsv",
+    ".xlsx": "140_clinical_swimmer_events.xlsx",
+    ".py": "140_clinical_swimmer_events.py",
+    ".manifest.json": "140_clinical_swimmer_events.manifest.json"
+  }
+}

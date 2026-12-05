@@ -1,0 +1,55 @@
+{
+  "chart_id": "157",
+  "caption": "GWAS Q-Q plot. Observed versus expected association P values and inflation note.",
+  "statistics": {
+    "n": 1200,
+    "lambda_median": 1.016300411618179,
+    "band": "pointwise beta order-statistic 95%, not simultaneous",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "157",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 94.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 1200,
+  "input_rows": 1200,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/157_gwas_qq.pdf",
+    "pages": 1,
+    "text_characters": 156,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "157_gwas_qq.pdf",
+    ".svg": "157_gwas_qq.svg",
+    ".png": "157_gwas_qq.png",
+    ".source.tsv": "157_gwas_qq.source.tsv",
+    ".xlsx": "157_gwas_qq.xlsx",
+    ".py": "157_gwas_qq.py",
+    ".manifest.json": "157_gwas_qq.manifest.json"
+  }
+}

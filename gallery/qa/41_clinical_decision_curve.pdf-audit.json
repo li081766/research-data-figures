@@ -1,0 +1,20 @@
+{
+  "pdf": "gallery/41_clinical_decision_curve.pdf",
+  "pages": 1,
+  "text_characters": 127,
+  "minimum_glyph_pt": 8.0,
+  "small_glyph_sizes_pt": [],
+  "required_text_missing": [],
+  "fonts": [
+    {
+      "xref": 15,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+ArialMT",
+      "embedded": true
+    }
+  ],
+  "non_outlined_text": true,
+  "font_embedding_check": true,
+  "pass": true
+}

@@ -1,0 +1,57 @@
+{
+  "chart_id": "086",
+  "caption": "Residuals vs fitted. Nonlinearity and unequal spread diagnostics.",
+  "statistics": {
+    "demo": true,
+    "rows": 105,
+    "excluded_missing": 0,
+    "slope": 0.5405475786499891,
+    "intercept": 2.0762643032889327,
+    "residual_sigma": 0.6890463469462165,
+    "diagnostic": "residual_fitted",
+    "smooth": "LOWESS f=0.55",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 105,
+  "input_rows": 105,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/086_regression_residual_fitted.pdf",
+    "pages": 1,
+    "text_characters": 88,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "086_regression_residual_fitted.pdf",
+    ".svg": "086_regression_residual_fitted.svg",
+    ".png": "086_regression_residual_fitted.png",
+    ".source.tsv": "086_regression_residual_fitted.source.tsv",
+    ".xlsx": "086_regression_residual_fitted.xlsx",
+    ".py": "086_regression_residual_fitted.py",
+    ".manifest.json": "086_regression_residual_fitted.manifest.json"
+  }
+}

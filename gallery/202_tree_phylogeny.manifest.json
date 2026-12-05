@@ -1,0 +1,53 @@
+{
+  "chart_id": "202",
+  "caption": "Phylogenetic tree + scale. Branch lengths, topology and scale bar.",
+  "statistics": {
+    "demo": true,
+    "leaves": 6,
+    "nodes": 10,
+    "scale": "branch length",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 86,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.3858267716535435
+  },
+  "png_dpi": 600,
+  "source_rows": 9,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/202_tree_phylogeny.pdf",
+    "pages": 1,
+    "text_characters": 58,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "202_tree_phylogeny.pdf",
+    ".svg": "202_tree_phylogeny.svg",
+    ".png": "202_tree_phylogeny.png",
+    ".source.tsv": "202_tree_phylogeny.source.tsv",
+    ".xlsx": "202_tree_phylogeny.xlsx",
+    ".py": "202_tree_phylogeny.py",
+    ".manifest.json": "202_tree_phylogeny.manifest.json"
+  }
+}

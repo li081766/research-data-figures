@@ -1,5 +1,9 @@
 {
-  "output_prefix": "36_genomics_oncoprint",
+  "chart_id": "036",
+  "caption": "OncoPrint. Mutation types across samples and genes.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
     "width_mm": 182.88,
     "height_mm": 91.95,
@@ -8,13 +12,15 @@
     "height_in": 3.6200787401574805
   },
   "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "36_genomics_oncoprint.pdf",
+    "pdf": "gallery/36_genomics_oncoprint.pdf",
     "pages": 1,
     "text_characters": 108,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "36_genomics_oncoprint.pdf",
+    ".svg": "36_genomics_oncoprint.svg",
+    ".png": "36_genomics_oncoprint.png",
+    ".source.tsv": "36_genomics_oncoprint.source.tsv",
+    ".xlsx": "36_genomics_oncoprint.xlsx",
+    ".py": "36_genomics_oncoprint.py",
+    ".manifest.json": "36_genomics_oncoprint.manifest.json"
   }
 }

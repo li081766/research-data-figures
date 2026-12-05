@@ -1,0 +1,55 @@
+{
+  "chart_id": "097",
+  "caption": "Scree plot. Variance explained by component number.",
+  "statistics": {
+    "components": 8,
+    "variance_input_total": 100.0,
+    "variance_normalized_to_100": true,
+    "demo": true,
+    "chart_id": "097",
+    "source_rows": 8,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 78,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.070866141732284
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/097_pca_scree.pdf",
+    "pages": 1,
+    "text_characters": 167,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "097_pca_scree.pdf",
+    ".svg": "097_pca_scree.svg",
+    ".png": "097_pca_scree.png",
+    ".source.tsv": "097_pca_scree.source.tsv",
+    ".xlsx": "097_pca_scree.xlsx",
+    ".py": "097_pca_scree.py",
+    ".manifest.json": "097_pca_scree.manifest.json"
+  }
+}

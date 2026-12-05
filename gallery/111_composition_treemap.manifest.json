@@ -1,0 +1,56 @@
+{
+  "chart_id": "111",
+  "caption": "Treemap. Hierarchical part-to-whole values encoded by rectangle area.",
+  "statistics": {
+    "leaves": 11,
+    "parents": 4,
+    "total_value": 604.0,
+    "layout": "weighted slice-and-dice rectangles; no squarify dependency",
+    "demo": true,
+    "chart_id": "111",
+    "source_rows": 15,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 115,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.52755905511811
+  },
+  "png_dpi": 600,
+  "source_rows": 15,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/111_composition_treemap.pdf",
+    "pages": 1,
+    "text_characters": 228,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "111_composition_treemap.pdf",
+    ".svg": "111_composition_treemap.svg",
+    ".png": "111_composition_treemap.png",
+    ".source.tsv": "111_composition_treemap.source.tsv",
+    ".xlsx": "111_composition_treemap.xlsx",
+    ".py": "111_composition_treemap.py",
+    ".manifest.json": "111_composition_treemap.manifest.json"
+  }
+}

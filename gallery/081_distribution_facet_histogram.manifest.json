@@ -1,0 +1,55 @@
+{
+  "chart_id": "081",
+  "caption": "Faceted histograms. Comparable distributions across panels.",
+  "statistics": {
+    "demo": true,
+    "rows": 280,
+    "groups": 4,
+    "excluded_missing": 0,
+    "bins": 21,
+    "scales": "common x bins and shared y scale",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 130.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.118110236220473
+  },
+  "png_dpi": 600,
+  "source_rows": 280,
+  "input_rows": 280,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/081_distribution_facet_histogram.pdf",
+    "pages": 1,
+    "text_characters": 290,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "081_distribution_facet_histogram.pdf",
+    ".svg": "081_distribution_facet_histogram.svg",
+    ".png": "081_distribution_facet_histogram.png",
+    ".source.tsv": "081_distribution_facet_histogram.source.tsv",
+    ".xlsx": "081_distribution_facet_histogram.xlsx",
+    ".py": "081_distribution_facet_histogram.py",
+    ".manifest.json": "081_distribution_facet_histogram.manifest.json"
+  }
+}

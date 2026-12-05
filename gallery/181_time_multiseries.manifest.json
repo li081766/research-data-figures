@@ -1,0 +1,51 @@
+{
+  "chart_id": "181",
+  "caption": "Multi-series time plot. Several measured series with direct labels and legend.",
+  "statistics": {
+    "demo": true,
+    "series": 4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 66,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.598425196850394
+  },
+  "png_dpi": 600,
+  "source_rows": 196,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/181_time_multiseries.pdf",
+    "pages": 1,
+    "text_characters": 170,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "181_time_multiseries.pdf",
+    ".svg": "181_time_multiseries.svg",
+    ".png": "181_time_multiseries.png",
+    ".source.tsv": "181_time_multiseries.source.tsv",
+    ".xlsx": "181_time_multiseries.xlsx",
+    ".py": "181_time_multiseries.py",
+    ".manifest.json": "181_time_multiseries.manifest.json"
+  }
+}

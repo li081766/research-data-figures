@@ -1,0 +1,17 @@
+source	target	value
+CR	Ongoing	11
+CR	Stopped	20
+High	CR	16
+High	PD	7
+High	PR	16
+High	SD	7
+Low	CR	15
+Low	PD	21
+Low	PR	15
+Low	SD	19
+PD	Ongoing	13
+PD	Stopped	15
+PR	Ongoing	20
+PR	Stopped	11
+SD	Ongoing	14
+SD	Stopped	12

@@ -1,0 +1,58 @@
+{
+  "chart_id": "080",
+  "caption": "Normalized change from baseline. Percent/fold change relative to reference with zero line.",
+  "statistics": {
+    "demo": true,
+    "rows": 48,
+    "excluded_missing": 0,
+    "baseline": "same-subject baseline",
+    "group_median_pct": {
+      "Control": 3.262357944894439,
+      "Treatment A": -6.475292930325336,
+      "Treatment B": 19.430707908986363
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 48,
+  "input_rows": 48,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/080_comparison_normalized_change.pdf",
+    "pages": 1,
+    "text_characters": 104,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "080_comparison_normalized_change.pdf",
+    ".svg": "080_comparison_normalized_change.svg",
+    ".png": "080_comparison_normalized_change.png",
+    ".source.tsv": "080_comparison_normalized_change.source.tsv",
+    ".xlsx": "080_comparison_normalized_change.xlsx",
+    ".py": "080_comparison_normalized_change.py",
+    ".manifest.json": "080_comparison_normalized_change.manifest.json"
+  }
+}

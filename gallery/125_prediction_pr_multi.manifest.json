@@ -1,0 +1,63 @@
+{
+  "chart_id": "125",
+  "caption": "Multi-model PR. Compare precision-recall under imbalance.",
+  "statistics": {
+    "average_precision": {
+      "Model A": 0.57606396984319,
+      "Model B": 0.6910715598968067,
+      "Model C": 0.8734105599103101
+    },
+    "prevalence": 0.31153846153846154,
+    "positive_class": "1",
+    "models": 3,
+    "observations": 780,
+    "negative_class": "0",
+    "validation": "internal curves only; confirm independent validation unit",
+    "demo": true,
+    "chart_id": "125",
+    "source_rows": 783,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 95,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7401574803149606
+  },
+  "png_dpi": 600,
+  "source_rows": 783,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/125_prediction_pr_multi.pdf",
+    "pages": 1,
+    "text_characters": 257,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "125_prediction_pr_multi.pdf",
+    ".svg": "125_prediction_pr_multi.svg",
+    ".png": "125_prediction_pr_multi.png",
+    ".source.tsv": "125_prediction_pr_multi.source.tsv",
+    ".xlsx": "125_prediction_pr_multi.xlsx",
+    ".py": "125_prediction_pr_multi.py",
+    ".manifest.json": "125_prediction_pr_multi.manifest.json"
+  }
+}

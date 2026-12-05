@@ -1,0 +1,56 @@
+{
+  "chart_id": "164",
+  "caption": "WGCNA clustering dendrogram. Gene modules from hierarchical clustering.",
+  "statistics": {
+    "genes": 18,
+    "modules": 3,
+    "linkage": "average",
+    "basis": "4 expression columns",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "164",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 18,
+  "input_rows": 18,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/164_wgcna_dendrogram.pdf",
+    "pages": 1,
+    "text_characters": 252,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "164_wgcna_dendrogram.pdf",
+    ".svg": "164_wgcna_dendrogram.svg",
+    ".png": "164_wgcna_dendrogram.png",
+    ".source.tsv": "164_wgcna_dendrogram.source.tsv",
+    ".xlsx": "164_wgcna_dendrogram.xlsx",
+    ".py": "164_wgcna_dendrogram.py",
+    ".manifest.json": "164_wgcna_dendrogram.manifest.json"
+  }
+}

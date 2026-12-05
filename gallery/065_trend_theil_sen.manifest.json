@@ -1,0 +1,57 @@
+{
+  "chart_id": "065",
+  "caption": "Robust Theil-Sen fit. Median-slope robust trend for outliers.",
+  "statistics": {
+    "demo": true,
+    "rows": 85,
+    "excluded_missing": 0,
+    "slope": 0.5605998649701033,
+    "intercept": 1.7964764935199935,
+    "slope_ci_low": 0.5131951972671666,
+    "slope_ci_high": 0.6027590291772721,
+    "method": "robust pairwise median slope",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 85,
+  "input_rows": 85,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/065_trend_theil_sen.pdf",
+    "pages": 1,
+    "text_characters": 105,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "065_trend_theil_sen.pdf",
+    ".svg": "065_trend_theil_sen.svg",
+    ".png": "065_trend_theil_sen.png",
+    ".source.tsv": "065_trend_theil_sen.source.tsv",
+    ".xlsx": "065_trend_theil_sen.xlsx",
+    ".py": "065_trend_theil_sen.py",
+    ".manifest.json": "065_trend_theil_sen.manifest.json"
+  }
+}

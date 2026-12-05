@@ -1,0 +1,51 @@
+{
+  "chart_id": "190",
+  "caption": "qPCR melt curves. Derivative melt peaks and specificity check.",
+  "statistics": {
+    "demo": true,
+    "samples": 3,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 66,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.598425196850394
+  },
+  "png_dpi": 600,
+  "source_rows": 1203,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/190_qpcr_melt.pdf",
+    "pages": 1,
+    "text_characters": 170,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "190_qpcr_melt.pdf",
+    ".svg": "190_qpcr_melt.svg",
+    ".png": "190_qpcr_melt.png",
+    ".source.tsv": "190_qpcr_melt.source.tsv",
+    ".xlsx": "190_qpcr_melt.xlsx",
+    ".py": "190_qpcr_melt.py",
+    ".manifest.json": "190_qpcr_melt.manifest.json"
+  }
+}

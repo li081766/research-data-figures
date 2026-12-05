@@ -1,0 +1,55 @@
+{
+  "chart_id": "102",
+  "caption": "UMAP facets by condition. Separate condition panels on shared coordinates.",
+  "statistics": {
+    "conditions": 4,
+    "shared_coordinates": true,
+    "ordinates": 168,
+    "demo": true,
+    "chart_id": "102",
+    "source_rows": 168,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 168,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/102_singlecell_umap_facets.pdf",
+    "pages": 1,
+    "text_characters": 223,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "102_singlecell_umap_facets.pdf",
+    ".svg": "102_singlecell_umap_facets.svg",
+    ".png": "102_singlecell_umap_facets.png",
+    ".source.tsv": "102_singlecell_umap_facets.source.tsv",
+    ".xlsx": "102_singlecell_umap_facets.xlsx",
+    ".py": "102_singlecell_umap_facets.py",
+    ".manifest.json": "102_singlecell_umap_facets.manifest.json"
+  }
+}

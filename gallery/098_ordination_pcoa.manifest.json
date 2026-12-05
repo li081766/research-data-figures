@@ -1,0 +1,55 @@
+{
+  "chart_id": "098",
+  "caption": "PCoA ordination. Principal coordinates from a distance matrix.",
+  "statistics": {
+    "ordinates": 72,
+    "group_count": 3,
+    "method": "PCOA",
+    "demo": true,
+    "chart_id": "098",
+    "source_rows": 72,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 108,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.251968503937008
+  },
+  "png_dpi": 600,
+  "source_rows": 72,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/098_ordination_pcoa.pdf",
+    "pages": 1,
+    "text_characters": 138,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "098_ordination_pcoa.pdf",
+    ".svg": "098_ordination_pcoa.svg",
+    ".png": "098_ordination_pcoa.png",
+    ".source.tsv": "098_ordination_pcoa.source.tsv",
+    ".xlsx": "098_ordination_pcoa.xlsx",
+    ".py": "098_ordination_pcoa.py",
+    ".manifest.json": "098_ordination_pcoa.manifest.json"
+  }
+}

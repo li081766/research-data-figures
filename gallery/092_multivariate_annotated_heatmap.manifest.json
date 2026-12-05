@@ -1,0 +1,55 @@
+{
+  "chart_id": "092",
+  "caption": "Annotated sample heatmap. Matrix plus group annotation strips.",
+  "statistics": {
+    "rows": 12,
+    "columns": 10,
+    "annotation": "DEMO groups",
+    "demo": true,
+    "chart_id": "092",
+    "source_rows": 120,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 120,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/092_multivariate_annotated_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 300,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "092_multivariate_annotated_heatmap.pdf",
+    ".svg": "092_multivariate_annotated_heatmap.svg",
+    ".png": "092_multivariate_annotated_heatmap.png",
+    ".source.tsv": "092_multivariate_annotated_heatmap.source.tsv",
+    ".xlsx": "092_multivariate_annotated_heatmap.xlsx",
+    ".py": "092_multivariate_annotated_heatmap.py",
+    ".manifest.json": "092_multivariate_annotated_heatmap.manifest.json"
+  }
+}

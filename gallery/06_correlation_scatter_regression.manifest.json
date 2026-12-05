@@ -1,19 +1,26 @@
 {
-  "output_prefix": "06_correlation_scatter_regression",
+  "chart_id": "006",
+  "caption": "Scatter + regression CI. Linear association and mean-response confidence band.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 63.75,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.5098425196850394
   },
   "png_dpi": 600,
+  "source_rows": 90,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "06_correlation_scatter_regression.pdf",
+    "pdf": "gallery/06_correlation_scatter_regression.pdf",
     "pages": 1,
     "text_characters": 99,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "06_correlation_scatter_regression.pdf",
+    ".svg": "06_correlation_scatter_regression.svg",
+    ".png": "06_correlation_scatter_regression.png",
+    ".source.tsv": "06_correlation_scatter_regression.source.tsv",
+    ".xlsx": "06_correlation_scatter_regression.xlsx",
+    ".py": "06_correlation_scatter_regression.py",
+    ".manifest.json": "06_correlation_scatter_regression.manifest.json"
   }
 }

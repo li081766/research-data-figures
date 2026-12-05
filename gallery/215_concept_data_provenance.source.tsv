@@ -1,0 +1,13 @@
+id	x	y	label	stage	parent
+raw	0.1	0.58	"Raw input
+immutable files"	Input	
+qc	0.3	0.58	"QC and exclusions
+logged rules"	Filter	raw
+norm	0.5	0.58	"Derived matrix
+versioned parameters"	Transform	qc
+model	0.7	0.58	"Model results
+seed and environment"	Analysis	norm
+out	0.9	0.58	"Figures and tables
+source + manifest"	Output	model
+audit	0.5	0.2	"Audit trail
+hashes · exclusions · statistics"	Audit	qc

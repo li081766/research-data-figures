@@ -1,0 +1,16 @@
+source	target	value
+Baseline CR	Follow-up CR	12
+Baseline CR	Follow-up PR	4
+Baseline CR	Follow-up SD	2
+Baseline CR	Follow-up PD	1
+Baseline PR	Follow-up CR	3
+Baseline PR	Follow-up PR	18
+Baseline PR	Follow-up SD	7
+Baseline PR	Follow-up PD	3
+Baseline SD	Follow-up CR	1
+Baseline SD	Follow-up PR	5
+Baseline SD	Follow-up SD	16
+Baseline SD	Follow-up PD	8
+Baseline PD	Follow-up PR	2
+Baseline PD	Follow-up SD	6
+Baseline PD	Follow-up PD	15

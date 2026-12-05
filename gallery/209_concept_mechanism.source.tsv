@@ -1,0 +1,7 @@
+id	x	y	label	compartment	parent	link_type
+L	0.16	0.72	Ligand	Extracellular		supported
+R	0.37	0.72	Receptor	Membrane	L	supported
+P	0.58	0.58	Kinase cascade	Cytoplasm	R	supported
+M	0.55	0.28	Metabolic response	Cytoplasm	P	unknown
+T	0.8	0.7	Transcription factor	Nucleus	P	supported
+G	0.84	0.38	Target gene	Nucleus	T	unknown

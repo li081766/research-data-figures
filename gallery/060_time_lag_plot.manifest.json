@@ -1,0 +1,54 @@
+{
+  "chart_id": "060",
+  "caption": "Lag plot. Dependence between consecutive observations.",
+  "statistics": {
+    "demo": true,
+    "rows": 160,
+    "excluded_missing": 0,
+    "lag": 1,
+    "lag1_correlation": 0.6965912797010476,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 159,
+  "input_rows": 160,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/060_time_lag_plot.pdf",
+    "pages": 1,
+    "text_characters": 99,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "060_time_lag_plot.pdf",
+    ".svg": "060_time_lag_plot.svg",
+    ".png": "060_time_lag_plot.png",
+    ".source.tsv": "060_time_lag_plot.source.tsv",
+    ".xlsx": "060_time_lag_plot.xlsx",
+    ".py": "060_time_lag_plot.py",
+    ".manifest.json": "060_time_lag_plot.manifest.json"
+  }
+}

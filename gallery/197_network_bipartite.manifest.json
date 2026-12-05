@@ -1,0 +1,53 @@
+{
+  "chart_id": "197",
+  "caption": "Bipartite network. Two node classes on opposing layouts.",
+  "statistics": {
+    "demo": true,
+    "source_nodes": 6,
+    "target_nodes": 8,
+    "edges": 19,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 106,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.1732283464566935
+  },
+  "png_dpi": 600,
+  "source_rows": 19,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/197_network_bipartite.pdf",
+    "pages": 1,
+    "text_characters": 173,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "197_network_bipartite.pdf",
+    ".svg": "197_network_bipartite.svg",
+    ".png": "197_network_bipartite.png",
+    ".source.tsv": "197_network_bipartite.source.tsv",
+    ".xlsx": "197_network_bipartite.xlsx",
+    ".py": "197_network_bipartite.py",
+    ".manifest.json": "197_network_bipartite.manifest.json"
+  }
+}

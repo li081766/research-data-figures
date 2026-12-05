@@ -1,0 +1,20 @@
+{
+  "pdf": "gallery/18_survival_kaplan_meier.pdf",
+  "pages": 1,
+  "text_characters": 125,
+  "minimum_glyph_pt": 6.0,
+  "small_glyph_sizes_pt": [],
+  "required_text_missing": [],
+  "fonts": [
+    {
+      "xref": 15,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+ArialMT",
+      "embedded": true
+    }
+  ],
+  "non_outlined_text": true,
+  "font_embedding_check": true,
+  "pass": true
+}

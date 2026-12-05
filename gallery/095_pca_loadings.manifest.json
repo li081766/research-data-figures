@@ -1,0 +1,54 @@
+{
+  "chart_id": "095",
+  "caption": "PCA loadings. Variable contributions to principal components.",
+  "statistics": {
+    "order": "PC1 ascending",
+    "variables": 10,
+    "demo": true,
+    "chart_id": "095",
+    "source_rows": 10,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/095_pca_loadings.pdf",
+    "pages": 1,
+    "text_characters": 241,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "095_pca_loadings.pdf",
+    ".svg": "095_pca_loadings.svg",
+    ".png": "095_pca_loadings.png",
+    ".source.tsv": "095_pca_loadings.source.tsv",
+    ".xlsx": "095_pca_loadings.xlsx",
+    ".py": "095_pca_loadings.py",
+    ".manifest.json": "095_pca_loadings.manifest.json"
+  }
+}

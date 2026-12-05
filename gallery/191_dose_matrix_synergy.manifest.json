@@ -1,0 +1,53 @@
+{
+  "chart_id": "191",
+  "caption": "Dose-response combination matrix. Response across two dose axes and zero-centered synergy optional.",
+  "statistics": {
+    "demo": true,
+    "dose_A_levels": 6,
+    "dose_B_levels": 6,
+    "zero_centered": false,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 82,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.2283464566929134
+  },
+  "png_dpi": 600,
+  "source_rows": 36,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/191_dose_matrix_synergy.pdf",
+    "pages": 1,
+    "text_characters": 299,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "191_dose_matrix_synergy.pdf",
+    ".svg": "191_dose_matrix_synergy.svg",
+    ".png": "191_dose_matrix_synergy.png",
+    ".source.tsv": "191_dose_matrix_synergy.source.tsv",
+    ".xlsx": "191_dose_matrix_synergy.xlsx",
+    ".py": "191_dose_matrix_synergy.py",
+    ".manifest.json": "191_dose_matrix_synergy.manifest.json"
+  }
+}

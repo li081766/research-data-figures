@@ -1,0 +1,27 @@
+{
+  "pdf": "gallery/204_image_multichannel.pdf",
+  "pages": 1,
+  "text_characters": 158,
+  "minimum_glyph_pt": 6.0,
+  "small_glyph_sizes_pt": [],
+  "required_text_missing": [],
+  "fonts": [
+    {
+      "xref": 19,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+Arial-BoldMT",
+      "embedded": true
+    },
+    {
+      "xref": 26,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+ArialMT",
+      "embedded": true
+    }
+  ],
+  "non_outlined_text": true,
+  "font_embedding_check": true,
+  "pass": true
+}

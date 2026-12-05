@@ -1,0 +1,52 @@
+{
+  "chart_id": "208",
+  "caption": "Study design schematic. Cohorts, assays, time points and analysis units.",
+  "statistics": {
+    "demo": true,
+    "nodes": 9,
+    "stages": 4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 110,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 9,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/208_concept_study_design.pdf",
+    "pages": 1,
+    "text_characters": 239,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "208_concept_study_design.pdf",
+    ".svg": "208_concept_study_design.svg",
+    ".png": "208_concept_study_design.png",
+    ".source.tsv": "208_concept_study_design.source.tsv",
+    ".xlsx": "208_concept_study_design.xlsx",
+    ".py": "208_concept_study_design.py",
+    ".manifest.json": "208_concept_study_design.manifest.json"
+  }
+}

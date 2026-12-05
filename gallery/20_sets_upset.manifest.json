@@ -1,5 +1,19 @@
 {
-  "output_prefix": "20_sets_upset",
+  "chart_id": "020",
+  "caption": "UpSet. Intersection size, set size and membership matrix.",
+  "statistics": {
+    "demo": true,
+    "set_sizes": {
+      "Immune": 412,
+      "Metabolic": 326,
+      "Neuronal": 248,
+      "Stromal": 213,
+      "Epithelial": 197
+    },
+    "intersections_plotted": 12,
+    "min_count": 1,
+    "sort_sets": "size"
+  },
   "size": {
     "width_mm": 183,
     "height_mm": 105,
@@ -8,6 +22,8 @@
     "height_in": 4.133858267716536
   },
   "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "synthetic": "DEMO only",
@@ -23,7 +39,7 @@
     "sort_sets": "size"
   },
   "pdf_audit": {
-    "pdf": "20_sets_upset.pdf",
+    "pdf": "gallery/20_sets_upset.pdf",
     "pages": 1,
     "text_characters": 205,
     "minimum_glyph_pt": 8.0,
@@ -41,5 +57,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "20_sets_upset.pdf",
+    ".svg": "20_sets_upset.svg",
+    ".png": "20_sets_upset.png",
+    ".source.tsv": "20_sets_upset.source.tsv",
+    ".xlsx": "20_sets_upset.xlsx",
+    ".py": "20_sets_upset.py",
+    ".manifest.json": "20_sets_upset.manifest.json"
   }
 }

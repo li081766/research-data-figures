@@ -4,15 +4,17 @@
 
 `research-data-figures` 是一个可移植的 agent skill + Python 工具集，用于表格数据审查、基础质控，以及可编辑的 PDF/SVG/PNG 科研绘图。它不绑定某个项目或组学方向，适用于生物、医学、化学、环境、物理和多变量数据分析。
 
-> **示例声明：** `gallery/` 中 45 张图全部使用确定性合成数据，只展示图型与排版语法，不代表任何真实实验结果。
+> **示例声明：** `gallery/` 中 **216 张图**全部使用确定性合成数据，只展示图型、数据契约与排版语法，不代表任何真实实验结果。
 
 ## 包含内容
 
 - **数据准备流程**：原始文件校验、分析单位、数据字典、缺失值、重复键、单位与 ID、排除记录、预测划分泄漏检查。
 - **`prep_data.py`**：默认只读审计；输出逐列画像、规则问题、受影响数据行和数据字典骨架；清洗操作必须显式指定。
-- **45 种图型**：分布、组间比较、回归、多元、组成、排名、预测、生存、集合、流向、时间序列、信号、空间、网络、图像、火山图、Manhattan、OncoPrint、三元图、雷达图、Swimmer、决策曲线、UMAP 和富集图等。
+- **216 个可复现图表示例**：分布、组间比较、回归、多元、热图、降维、组成、排名、预测、临床生存、集合、流向、时间序列、信号、空间、网络、图像、组学、富集、环状复合图和多面板图等；包含有明确用途的分面、方向与统计变体，不用纯换色凑数。
 - **统一视觉规范**：刻度 8 pt、轴标题/图例标题 10 pt、图题 12 pt；语义配色；按图型自动选择完整/开放/无坐标轴边框。
-- **可编辑导出**：PDF/SVG 文本保留，字体嵌入，PNG 600 dpi，配套绘图源表和 manifest。
+- **合理尺寸**：普通报告/图册默认单栏 120 mm、双栏 183 mm；Nature 模式为 89/183 mm；高度按行数、分面、标签、颜色条和图例自适应。
+- **完整交付**：处理后 **Excel**（`plotted_data`、必要时的 `input_data`、`data_dictionary`、`figure_metadata`）、可复跑 **Python**、PDF/SVG、600 dpi PNG、实际绘图 TSV 和 manifest。
+- **注册表与命令行**：按编号或名称检索图表，显式映射用户列名；缺列时报错，不静默删行。
 - **标准 UpSet**：交集柱、集合大小柱和成员矩阵，支持 Python API 与命令行。
 - **可选 RNA-seq 绘图配方**：PCA、DEG、上下调数量、富集、GSEA 和 Venn；不依赖旧项目路径。
 
@@ -47,18 +49,34 @@ python scripts/prep_data.py clean examples/measurements.tsv \
 
 浏览器打开 [`gallery/index.html`](gallery/index.html)，或查看[总预览图](gallery/gallery_contact_sheet.jpg)。
 
-每张图包含 PDF、SVG、600 dpi PNG、实际绘图源表和 manifest。部分图还附带独立几何碰撞检查结果。
+每张图包含 PDF、SVG、600 dpi PNG、Excel、独立 Python 入口、实际绘图源表和 manifest。部分图还附带独立几何碰撞检查结果。
 
 完整复现：
 
 ```bash
-python scripts/generate_chart_gallery.py
-python scripts/generate_chart_gallery_extensions.py
-python scripts/generate_chart_gallery_more.py
+python scripts/generate_chart_gallery.py            # 001-032
+python scripts/generate_chart_gallery_extensions.py # 033-042
+python scripts/generate_chart_gallery_more.py       # 043-045
+python scripts/generate_charts_extra.py             # 046-216
 python scripts/build_gallery_index.py
+python scripts/validate_gallery.py
 ```
 
-可用 `GALLERY_OUT=/path/to/output` 修改输出目录；基础生成器支持 `ONLY=chart_histogram` 单独重绘某一函数。
+可用 `GALLERY_OUT=/path/to/output` 修改输出目录；旧图生成器支持 `ONLY=chart_histogram` 或 `ONLY=01`，新图支持 `--start 46 --end 90`、`--only 046,051`。使用 `FIGURE_VENUE=nature` 可让旧图回到 89 mm Nature 单栏宽度。
+
+## 用自己的数据出图
+
+先运行 `prep_data.py` 完成数据审计和数据字典，再从 `python scripts/plot_chart.py --list` 选择图型。例如将 `treatment/response` 映射到分组箱线/均值图所需的 `group/value`：
+
+```bash
+python scripts/plot_chart.py --chart 053 --data my_data.xlsx \
+  --mapping-json '{"group":"treatment","value":"response"}' \
+  --output-dir figures/group_mean_ci
+```
+
+输出前缀包含同名 `.xlsx`、`.py`、`.pdf`、`.svg`、`.png`、`.source.tsv` 和 `.manifest.json`；需要保留绘图前输入时还会生成 `.input.tsv`。`figure_metadata` 记录输入文件、映射、尺寸、统计说明和 DEMO 状态。**046–216 可直接通过该 CLI 接收映射后的真实表格；001–045 是最初的 DEMO 画廊生成器**，用于真实数据时需要围绕其绘图函数编写任务适配器，或改用同类型的新编号（例如用 049 替代 003 的散点/箱线需求）。树、图像、地图、复杂 composite 等特殊输入也应按 `references/chart-gallery.md` 的数据契约编写小型适配器，不要强行塞入两列长表。
+
+交付的 `.py` 优先读取同目录 `.input.tsv`；若只有聚合后的 `.source.tsv`，则进入明确标注的“预计算绘图数据”重放模式。gallery 的 DEMO 入口会重建确定性示例数据；在 skill 仓库内可直接运行，也可通过 `RESEARCH_DATA_FIGURES_SCRIPTS=/path/to/scripts` 指定运行库。
 
 ## 作为 Agent Skill 使用
 

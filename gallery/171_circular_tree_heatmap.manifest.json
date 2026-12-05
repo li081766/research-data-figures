@@ -1,0 +1,59 @@
+{
+  "chart_id": "171",
+  "caption": "Circular tree + heatmap tracks. Circular hierarchy with several concentric metadata tracks.",
+  "statistics": {
+    "leaves": 12,
+    "nodes": 16,
+    "tracks": [
+      "track1",
+      "track2"
+    ],
+    "layout": "radial average leaf-angle hierarchy; lengths set radial depth",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "171",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 180,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 7.086614173228347
+  },
+  "png_dpi": 600,
+  "source_rows": 15,
+  "input_rows": 15,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/171_circular_tree_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 214,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "171_circular_tree_heatmap.pdf",
+    ".svg": "171_circular_tree_heatmap.svg",
+    ".png": "171_circular_tree_heatmap.png",
+    ".source.tsv": "171_circular_tree_heatmap.source.tsv",
+    ".xlsx": "171_circular_tree_heatmap.xlsx",
+    ".py": "171_circular_tree_heatmap.py",
+    ".manifest.json": "171_circular_tree_heatmap.manifest.json"
+  }
+}

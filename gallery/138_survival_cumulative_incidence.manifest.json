@@ -1,0 +1,55 @@
+{
+  "chart_id": "138",
+  "caption": "Cumulative incidence. Event probability with competing-risk distinction.",
+  "statistics": {
+    "method": "Aalen-Johansen-type cause-specific cumulative incidence",
+    "competing_risk": true,
+    "n": 84,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "138",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 115.98,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.566141732283465
+  },
+  "png_dpi": 600,
+  "source_rows": 84,
+  "input_rows": 84,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/138_survival_cumulative_incidence.pdf",
+    "pages": 1,
+    "text_characters": 283,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "138_survival_cumulative_incidence.pdf",
+    ".svg": "138_survival_cumulative_incidence.svg",
+    ".png": "138_survival_cumulative_incidence.png",
+    ".source.tsv": "138_survival_cumulative_incidence.source.tsv",
+    ".xlsx": "138_survival_cumulative_incidence.xlsx",
+    ".py": "138_survival_cumulative_incidence.py",
+    ".manifest.json": "138_survival_cumulative_incidence.manifest.json"
+  }
+}

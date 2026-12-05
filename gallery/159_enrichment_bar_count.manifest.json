@@ -1,0 +1,54 @@
+{
+  "chart_id": "159",
+  "caption": "Enrichment bar + gene count. Ranked significance with count annotation.",
+  "statistics": {
+    "pathways": 10,
+    "count_annotation": true,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "159",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 100,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": 10,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/159_enrichment_bar_count.pdf",
+    "pages": 1,
+    "text_characters": 342,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "159_enrichment_bar_count.pdf",
+    ".svg": "159_enrichment_bar_count.svg",
+    ".png": "159_enrichment_bar_count.png",
+    ".source.tsv": "159_enrichment_bar_count.source.tsv",
+    ".xlsx": "159_enrichment_bar_count.xlsx",
+    ".py": "159_enrichment_bar_count.py",
+    ".manifest.json": "159_enrichment_bar_count.manifest.json"
+  }
+}

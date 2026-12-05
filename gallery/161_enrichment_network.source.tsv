@@ -1,0 +1,18 @@
+source	target	group	weight
+Pathway 1	Pathway 2	Module 1	3
+Pathway 1	Pathway 5	Module 1	7
+Pathway 1	Pathway 6	Module 1	12
+Pathway 1	Pathway 7	Module 1	14
+Pathway 1	Pathway 8	Module 1	3
+Pathway 2	Pathway 4	Module 2	12
+Pathway 2	Pathway 5	Module 2	9
+Pathway 2	Pathway 7	Module 2	4
+Pathway 3	Pathway 5	Module 3	3
+Pathway 3	Pathway 7	Module 3	18
+Pathway 3	Pathway 8	Module 3	12
+Pathway 4	Pathway 5	Module 1	8
+Pathway 4	Pathway 6	Module 1	11
+Pathway 4	Pathway 7	Module 1	14
+Pathway 4	Pathway 8	Module 1	19
+Pathway 5	Pathway 6	Module 2	10
+Pathway 5	Pathway 7	Module 2	12

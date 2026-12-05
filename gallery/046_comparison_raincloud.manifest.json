@@ -1,0 +1,58 @@
+{
+  "chart_id": "046",
+  "caption": "Raincloud plot. Half density, box and raw points together.",
+  "statistics": {
+    "demo": true,
+    "rows": 156,
+    "groups": 3,
+    "excluded_missing": 0,
+    "group_n": {
+      "Control": 52,
+      "Low dose": 52,
+      "High dose": 52
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 156,
+  "input_rows": 156,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/046_comparison_raincloud.pdf",
+    "pages": 1,
+    "text_characters": 87,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "046_comparison_raincloud.pdf",
+    ".svg": "046_comparison_raincloud.svg",
+    ".png": "046_comparison_raincloud.png",
+    ".source.tsv": "046_comparison_raincloud.source.tsv",
+    ".xlsx": "046_comparison_raincloud.xlsx",
+    ".py": "046_comparison_raincloud.py",
+    ".manifest.json": "046_comparison_raincloud.manifest.json"
+  }
+}

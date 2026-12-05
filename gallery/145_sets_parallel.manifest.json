@@ -1,0 +1,56 @@
+{
+  "chart_id": "145",
+  "caption": "Parallel sets. Categorical membership combinations and counts.",
+  "statistics": {
+    "rows": 12,
+    "total_count": 201.0,
+    "stages": 3,
+    "values_aggregated": "sum by adjacent stage pair",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "145",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 110,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": 12,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/145_sets_parallel.pdf",
+    "pages": 1,
+    "text_characters": 136,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "145_sets_parallel.pdf",
+    ".svg": "145_sets_parallel.svg",
+    ".png": "145_sets_parallel.png",
+    ".source.tsv": "145_sets_parallel.source.tsv",
+    ".xlsx": "145_sets_parallel.xlsx",
+    ".py": "145_sets_parallel.py",
+    ".manifest.json": "145_sets_parallel.manifest.json"
+  }
+}

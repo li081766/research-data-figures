@@ -1,0 +1,53 @@
+{
+  "chart_id": "201",
+  "caption": "Hierarchical dendrogram. Agglomerative hierarchy and leaf labels.",
+  "statistics": {
+    "demo": true,
+    "leaves": 6,
+    "nodes": 9,
+    "all_leaf_labels": true,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 115,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.52755905511811
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/201_tree_dendrogram.pdf",
+    "pages": 1,
+    "text_characters": 80,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "201_tree_dendrogram.pdf",
+    ".svg": "201_tree_dendrogram.svg",
+    ".png": "201_tree_dendrogram.png",
+    ".source.tsv": "201_tree_dendrogram.source.tsv",
+    ".xlsx": "201_tree_dendrogram.xlsx",
+    ".py": "201_tree_dendrogram.py",
+    ".manifest.json": "201_tree_dendrogram.manifest.json"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: research-data-figures
-description: Prepare scientific data and create publication figures with editable PDF/SVG/PNG export. Use for data QC, plotting, visualization, manuscript figures and figure optimization; not dashboards or fabricated data.
+description: Prepare scientific data and create 216 reproducible chart examples with Python, Excel and editable PDF/SVG/PNG. Use for data QC, plotting, visualization, manuscript figures and figure optimization; not dashboards or fabricated data.
 ---
 
 # research-data-figures
@@ -53,7 +53,7 @@ One figure should answer one question. Panels must have different inferential ro
 6. **Implement deterministically.** Keep data preparation, computation and plotting separable. Use fixed seeds only for jitter/permutation, never to alter observations. Keep source tables, exclusion lists and plotting code.
 7. **Export once at final physical size.** Use `save_figure()` or the export contract below. Do not use `bbox_inches='tight'` when journal column width matters.
 8. **Audit and inspect.** Run text/font audit, collision audit when optional `nature-figure` scripts are available, panel alignment when applicable, and view every panel at final size. Check overflow, clipped labels, unreadable text, overplotting, color meaning, axis units and caption-data agreement.
-9. **Deliver reproducibly.** Provide PDF and PNG by default, SVG when useful, plotted source data, manifest, code, data-preparation report and a concise caption. State filters, statistics and unresolved limitations.
+9. **Deliver reproducibly.** For every figure or coherent figure set provide **processed `.xlsx`** (sheets `plotted_data`, `data_dictionary`, `figure_metadata`), runnable Python source, **PDF + SVG + 600 dpi PNG**, `.source.tsv`, manifest, data-preparation report and a concise caption. State filters, statistics and unresolved limitations. The Python entry must read the delivered data or document the exact canonical input columns; never hand over an isolated screenshot or an unrun code fragment.
 
 ## Typography and frame contract
 
@@ -69,10 +69,12 @@ Use `style_axis(ax, kind="scatter")` or `apply_frame(ax, "full")`. The default w
 
 ## Size and export contract
 
-Nature defaults unless the user or target journal says otherwise:
+Choose the venue before selecting width:
 
-- single column **89 mm**, double column **183 mm**, full page **183 × 247 mm**;
-- auto: simple/single-panel → 89 mm; multiple sources or two-panel → 183 mm; many rows requiring >170 mm height or explicit full page → 183 × 247 mm;
+- **standard/gallery default**: single panel **120 mm**, double or multi-panel **183 mm**;
+- **Nature submission mode** (`venue="nature"` or `FIGURE_VENUE=nature`): single column **89 mm**, double column **183 mm**, full page **183 × 247 mm**;
+- height is content-driven: `resolve_size()` counts categories/rows, facet rows/columns, long labels, colorbars and legends; tall categorical figures may use up to 247 mm, and dense matrices/supplementary figures may use a full page;
+- explicit user height is an override, not a request to compress labels. Do not silently crop or shrink below the typography contract;
 - for PowerPoint, use the requested slide size; the optional personal dark style is in `references/personal-ppt.md`;
 - PNG **600 dpi** for line art/combination figures; photos may use 300 dpi when journal permits.
 
@@ -98,7 +100,17 @@ Embed fonts, keep text as text, and do not convert labels to paths. Dense points
 
 `scripts/plot_upset.py` draws a standard three-panel UpSet: intersection-size bars, set-size bars and a connected membership matrix. It accepts gene×set memberships, `set,gene` long tables, or disjoint `sets,count` tables. Use `demo=True` only for synthetic gallery data.
 
-The 45-example DEMO gallery is reproducible through `generate_chart_gallery.py` (01–32), `generate_chart_gallery_extensions.py` (33–42), `generate_chart_gallery_more.py` (43–45), then `build_gallery_index.py`.
+`scripts/chart_catalog.py` is the stable registry for **216 chart examples** (001–216), including data contracts and renderer IDs. Use `python scripts/plot_chart.py --list` to discover types. Charts **046–216** accept mapped real tables directly through the CLI; the original **001–045** entries are deterministic DEMO gallery generators and need a small task-specific adapter (or a data-driven equivalent such as 049 instead of 003) for real data. For registry-driven charts 046–216, run:
+
+```bash
+python scripts/plot_chart.py --chart 046 --data my_data.xlsx \
+  --mapping-json '{"group":"treatment","value":"response"}' \
+  --output-dir figures/my_chart
+```
+
+Canonical names shown by `--list` are mapped to the user's columns. Missing required columns raise an explicit error; rows are not dropped implicitly. Chart-specific statistical transformations remain the agent's responsibility: verify units, replicate structure, uncertainty and thresholds before rendering. For special inputs (trees, images, matrices, composite figures), write a small task-specific adapter using the shared helpers rather than forcing an inappropriate flat table.
+
+The 216-example DEMO gallery is reproducible through `generate_chart_gallery.py` (001–032), `generate_chart_gallery_extensions.py` (033–042), `generate_chart_gallery_more.py` (043–045), `generate_charts_extra.py` (046–216), then `build_gallery_index.py`. Use `START=046 END=090` ranges or `ONLY=046,051` for partial runs. Validate all artifacts with `python scripts/validate_gallery.py`.
 
 Load references only when needed:
 
@@ -108,7 +120,7 @@ Load references only when needed:
 - `references/design-system.md` for typography, color, spacing and layout.
 - `references/statistics-in-figures.md` for uncertainty and statistical encoding.
 - `references/export-illustrator.md` for PDF/SVG editability and export troubleshooting.
-- `references/chart-gallery.md` for 45 visual examples with PNG/PDF/SVG and source data.
+- `references/chart-gallery.md` for 216 visual examples with data contracts, PNG/PDF/SVG, XLSX, Python and source data.
 - `references/rna-seq-legacy.md` for optional RNA-seq recipes.
 - `references/personal-ppt.md` only when that personal dark slide style is explicitly requested.
 
@@ -128,14 +140,15 @@ For each new dataset, choose the encoding from its variables and scientific ques
 
 For each figure or coherent figure set, deliver:
 
-- `.pdf` and `.png`; `.svg` when editable vector fallback is useful;
+- `.xlsx` with `plotted_data`, `input_data` (when the pre-plotting input differs), `data_dictionary` and `figure_metadata` sheets; this is the processed data workbook, not a renamed original file;
+- reproducible Python source (`.py`) by default; R may accompany it only when the user explicitly requires R;
+- `.pdf`, `.svg` and **600 dpi `.png`**;
 - `.source.tsv` containing values actually plotted, including group and uncertainty columns;
-- `.manifest.json` with dimensions, input SHA-256, row filters, statistics and font audit;
-- reproducible Python/R source; use Python by default unless the input workflow or user request requires R;
+- `.manifest.json` with dimensions, input SHA-256, row counts, column mapping, filters, statistics and font audit;
 - a short caption: title-like first sentence, panel roles, n and replicate unit, statistics/error definition, thresholds and data availability;
 - data-preparation/exclusion report when source data required nontrivial filtering.
 
-Do not deliver a zip of unexplained files. Link the main PDF/PNG and summarize dimensions, statistical choices and missing source data.
+Verify that the Excel `plotted_data` sheet and `.source.tsv` agree, compile the delivered Python entry, and execute representative entries in a fresh process; for a release gallery, run `python scripts/replay_gallery.py` across all registry entries. Preserve `.input.tsv`/`input_data` when the plotted table is derived. A precomputed-source replay must not be presented as recomputing statistics. Do not deliver a zip of unexplained files. Link the main PDF/PNG, Excel and Python, and summarize dimensions, statistical choices and missing source data.
 
 ## Avoid
 

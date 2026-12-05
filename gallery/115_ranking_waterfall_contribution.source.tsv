@@ -1,0 +1,7 @@
+label	delta	bar_type	bottom	bar_height	cumulative
+Start	100.0	total	0.0	100.0	100.0
+Immune activation	24.0	change	100.0	24.0	124.0
+Cell cycle	-17.0	change	107.0	17.0	107.0
+Metabolism	31.0	change	107.0	31.0	138.0
+Stromal	-12.0	change	126.0	12.0	126.0
+End	126.0	total	0.0	126.0	126.0

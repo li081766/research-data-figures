@@ -1,0 +1,55 @@
+{
+  "chart_id": "120",
+  "caption": "Grouped lollipop. Two series per category with direct comparison.",
+  "statistics": {
+    "labels": 10,
+    "groups": 2,
+    "layout": "grouped stems and dots",
+    "demo": true,
+    "chart_id": "120",
+    "source_rows": 20,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 100,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 20,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/120_comparison_grouped_lollipop.pdf",
+    "pages": 1,
+    "text_characters": 216,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "120_comparison_grouped_lollipop.pdf",
+    ".svg": "120_comparison_grouped_lollipop.svg",
+    ".png": "120_comparison_grouped_lollipop.png",
+    ".source.tsv": "120_comparison_grouped_lollipop.source.tsv",
+    ".xlsx": "120_comparison_grouped_lollipop.xlsx",
+    ".py": "120_comparison_grouped_lollipop.py",
+    ".manifest.json": "120_comparison_grouped_lollipop.manifest.json"
+  }
+}

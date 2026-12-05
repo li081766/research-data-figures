@@ -1,0 +1,56 @@
+{
+  "chart_id": "180",
+  "caption": "Cell communication heatmap. Aggregated ligand-receptor scores between sender/receiver groups.",
+  "statistics": {
+    "senders": 5,
+    "receivers": 5,
+    "duplicate_rule": "mean score",
+    "score_units": "as supplied",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "180",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 106.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.1732283464566935
+  },
+  "png_dpi": 600,
+  "source_rows": 25,
+  "input_rows": 25,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/180_cell_communication_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 356,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "180_cell_communication_heatmap.pdf",
+    ".svg": "180_cell_communication_heatmap.svg",
+    ".png": "180_cell_communication_heatmap.png",
+    ".source.tsv": "180_cell_communication_heatmap.source.tsv",
+    ".xlsx": "180_cell_communication_heatmap.xlsx",
+    ".py": "180_cell_communication_heatmap.py",
+    ".manifest.json": "180_cell_communication_heatmap.manifest.json"
+  }
+}

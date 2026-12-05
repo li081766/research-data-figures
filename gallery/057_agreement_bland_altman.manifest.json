@@ -1,0 +1,57 @@
+{
+  "chart_id": "057",
+  "caption": "Bland-Altman agreement. Mean difference and limits of agreement.",
+  "statistics": {
+    "demo": true,
+    "rows": 76,
+    "excluded_missing": 0,
+    "bias": 0.0807297155734608,
+    "difference_sd": 0.5992966897429266,
+    "lower_loa": -1.0938917963226753,
+    "upper_loa": 1.2553512274695968,
+    "loa": "bias ± 1.96 SD",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 76,
+  "input_rows": 76,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/057_agreement_bland_altman.pdf",
+    "pages": 1,
+    "text_characters": 138,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "057_agreement_bland_altman.pdf",
+    ".svg": "057_agreement_bland_altman.svg",
+    ".png": "057_agreement_bland_altman.png",
+    ".source.tsv": "057_agreement_bland_altman.source.tsv",
+    ".xlsx": "057_agreement_bland_altman.xlsx",
+    ".py": "057_agreement_bland_altman.py",
+    ".manifest.json": "057_agreement_bland_altman.manifest.json"
+  }
+}

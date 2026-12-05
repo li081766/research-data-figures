@@ -1,0 +1,55 @@
+{
+  "chart_id": "073",
+  "caption": "Slope chart. Rank/value change between two ordered conditions.",
+  "statistics": {
+    "demo": true,
+    "rows": 9,
+    "excluded_missing": 0,
+    "median_change": 0.297813133075433,
+    "increased": 6,
+    "decreased": 3,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 110.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 9,
+  "input_rows": 9,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/073_ranking_slope.pdf",
+    "pages": 1,
+    "text_characters": 172,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 24,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "073_ranking_slope.pdf",
+    ".svg": "073_ranking_slope.svg",
+    ".png": "073_ranking_slope.png",
+    ".source.tsv": "073_ranking_slope.source.tsv",
+    ".xlsx": "073_ranking_slope.xlsx",
+    ".py": "073_ranking_slope.py",
+    ".manifest.json": "073_ranking_slope.manifest.json"
+  }
+}

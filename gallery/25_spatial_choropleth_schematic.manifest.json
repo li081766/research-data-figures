@@ -1,19 +1,26 @@
 {
-  "output_prefix": "25_spatial_choropleth_schematic",
+  "chart_id": "025",
+  "caption": "Choropleth schematic. Normalized regional rates on abstract polygons.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 71.88,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.8299212598425196
   },
   "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "25_spatial_choropleth_schematic.pdf",
+    "pdf": "gallery/25_spatial_choropleth_schematic.pdf",
     "pages": 1,
     "text_characters": 150,
     "minimum_glyph_pt": 5.3,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "25_spatial_choropleth_schematic.pdf",
+    ".svg": "25_spatial_choropleth_schematic.svg",
+    ".png": "25_spatial_choropleth_schematic.png",
+    ".source.tsv": "25_spatial_choropleth_schematic.source.tsv",
+    ".xlsx": "25_spatial_choropleth_schematic.xlsx",
+    ".py": "25_spatial_choropleth_schematic.py",
+    ".manifest.json": "25_spatial_choropleth_schematic.manifest.json"
   }
 }

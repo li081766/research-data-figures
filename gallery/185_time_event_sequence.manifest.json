@@ -1,0 +1,53 @@
+{
+  "chart_id": "185",
+  "caption": "Event sequence plot. Ordered event types along each row.",
+  "statistics": {
+    "demo": true,
+    "events": 40,
+    "entities": 8,
+    "event_types": 4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 94,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 40,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/185_time_event_sequence.pdf",
+    "pages": 1,
+    "text_characters": 127,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "185_time_event_sequence.pdf",
+    ".svg": "185_time_event_sequence.svg",
+    ".png": "185_time_event_sequence.png",
+    ".source.tsv": "185_time_event_sequence.source.tsv",
+    ".xlsx": "185_time_event_sequence.xlsx",
+    ".py": "185_time_event_sequence.py",
+    ".manifest.json": "185_time_event_sequence.manifest.json"
+  }
+}

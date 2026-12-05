@@ -1,0 +1,57 @@
+{
+  "chart_id": "129",
+  "caption": "Lift curve. Response ratio versus random baseline by fraction.",
+  "statistics": {
+    "baseline_lift": 1,
+    "maximum_cumulative_lift": 3.2608695652173916,
+    "observations": 300,
+    "prevalence": 0.30666666666666664,
+    "ranking": "descending score; stable ties",
+    "demo": true,
+    "chart_id": "129",
+    "source_rows": 301,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 90,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 301,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/129_prediction_lift.pdf",
+    "pages": 1,
+    "text_characters": 154,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "129_prediction_lift.pdf",
+    ".svg": "129_prediction_lift.svg",
+    ".png": "129_prediction_lift.png",
+    ".source.tsv": "129_prediction_lift.source.tsv",
+    ".xlsx": "129_prediction_lift.xlsx",
+    ".py": "129_prediction_lift.py",
+    ".manifest.json": "129_prediction_lift.manifest.json"
+  }
+}

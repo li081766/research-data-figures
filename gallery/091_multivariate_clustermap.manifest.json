@@ -1,0 +1,56 @@
+{
+  "chart_id": "091",
+  "caption": "Hierarchical clustermap. Matrix reordered by row/column hierarchical trees.",
+  "statistics": {
+    "rows": 12,
+    "columns": 10,
+    "clustering": "average linkage, Euclidean distance",
+    "center": 0,
+    "demo": true,
+    "chart_id": "091",
+    "source_rows": 120,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 155,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 6.10236220472441
+  },
+  "png_dpi": 600,
+  "source_rows": 120,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/091_multivariate_clustermap.pdf",
+    "pages": 1,
+    "text_characters": 354,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "091_multivariate_clustermap.pdf",
+    ".svg": "091_multivariate_clustermap.svg",
+    ".png": "091_multivariate_clustermap.png",
+    ".source.tsv": "091_multivariate_clustermap.source.tsv",
+    ".xlsx": "091_multivariate_clustermap.xlsx",
+    ".py": "091_multivariate_clustermap.py",
+    ".manifest.json": "091_multivariate_clustermap.manifest.json"
+  }
+}

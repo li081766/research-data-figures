@@ -1,19 +1,26 @@
 {
-  "output_prefix": "22_time_series_ci",
+  "chart_id": "022",
+  "caption": "Time series + CI. Mean trajectory and confidence band.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 65.79,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.590157480314961
   },
   "png_dpi": 600,
+  "source_rows": 25,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "22_time_series_ci.pdf",
+    "pdf": "gallery/22_time_series_ci.pdf",
     "pages": 1,
     "text_characters": 115,
     "minimum_glyph_pt": 5.8,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "22_time_series_ci.pdf",
+    ".svg": "22_time_series_ci.svg",
+    ".png": "22_time_series_ci.png",
+    ".source.tsv": "22_time_series_ci.source.tsv",
+    ".xlsx": "22_time_series_ci.xlsx",
+    ".py": "22_time_series_ci.py",
+    ".manifest.json": "22_time_series_ci.manifest.json"
   }
 }

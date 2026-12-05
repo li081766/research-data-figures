@@ -1,0 +1,74 @@
+{
+  "chart_id": "167",
+  "caption": "OncoPrint + clinical tracks. Mutation matrix with sample annotations and frequencies.",
+  "statistics": {
+    "genes": 13,
+    "samples": 24,
+    "clinical_tracks": [
+      "response",
+      "stage"
+    ],
+    "missing_variant_cells": "filled as none only when absent from long table",
+    "frequencies": {
+      "Gene 1": 29.166666666666668,
+      "Gene 2": 33.33333333333333,
+      "Gene 3": 8.333333333333332,
+      "Gene 4": 29.166666666666668,
+      "Gene 5": 37.5,
+      "Gene 6": 20.833333333333336,
+      "Gene 7": 29.166666666666668,
+      "Gene 8": 29.166666666666668,
+      "Gene 9": 20.833333333333336,
+      "Gene 10": 16.666666666666664,
+      "Gene 11": 12.5,
+      "Gene 12": 37.5,
+      "Gene 13": 25.0
+    },
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "167",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 312,
+  "input_rows": 312,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/167_oncoprint_annotated.pdf",
+    "pages": 1,
+    "text_characters": 314,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "167_oncoprint_annotated.pdf",
+    ".svg": "167_oncoprint_annotated.svg",
+    ".png": "167_oncoprint_annotated.png",
+    ".source.tsv": "167_oncoprint_annotated.source.tsv",
+    ".xlsx": "167_oncoprint_annotated.xlsx",
+    ".py": "167_oncoprint_annotated.py",
+    ".manifest.json": "167_oncoprint_annotated.manifest.json"
+  }
+}

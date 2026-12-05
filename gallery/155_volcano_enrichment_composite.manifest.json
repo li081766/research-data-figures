@@ -1,0 +1,56 @@
+{
+  "chart_id": "155",
+  "caption": "Volcano + enrichment composite. Global differential view and selected pathway roles.",
+  "statistics": {
+    "de_rows": 1000,
+    "pathways": 8,
+    "enrichment_source": "df.attrs['enrichment']",
+    "multiple_testing": "FDR used for enrichment; DE threshold as displayed",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "155",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 1000,
+  "input_rows": 1000,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/155_volcano_enrichment_composite.pdf",
+    "pages": 1,
+    "text_characters": 337,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "155_volcano_enrichment_composite.pdf",
+    ".svg": "155_volcano_enrichment_composite.svg",
+    ".png": "155_volcano_enrichment_composite.png",
+    ".source.tsv": "155_volcano_enrichment_composite.source.tsv",
+    ".xlsx": "155_volcano_enrichment_composite.xlsx",
+    ".py": "155_volcano_enrichment_composite.py",
+    ".manifest.json": "155_volcano_enrichment_composite.manifest.json"
+  }
+}

@@ -1,5 +1,10 @@
 {
-  "output_prefix": "32_multipanel_example",
+  "chart_id": "032",
+  "caption": "Multipanel figure. Panels with distinct inferential roles.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
     "width_mm": 182.88,
     "height_mm": 65.79,
@@ -8,12 +13,14 @@
     "height_in": 2.590157480314961
   },
   "png_dpi": 600,
+  "source_rows": 150,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "32_multipanel_example.pdf",
+    "pdf": "gallery/32_multipanel_example.pdf",
     "pages": 1,
     "text_characters": 107,
     "minimum_glyph_pt": 6.0,
@@ -38,5 +45,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "skipped: optional audit_panel_alignment unavailable",
+  "artifacts": {
+    ".pdf": "32_multipanel_example.pdf",
+    ".svg": "32_multipanel_example.svg",
+    ".png": "32_multipanel_example.png",
+    ".source.tsv": "32_multipanel_example.source.tsv",
+    ".xlsx": "32_multipanel_example.xlsx",
+    ".py": "32_multipanel_example.py",
+    ".manifest.json": "32_multipanel_example.manifest.json"
   }
 }

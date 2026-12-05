@@ -1,0 +1,58 @@
+{
+  "chart_id": "189",
+  "caption": "qPCR amplification curves. Fluorescence cycles and threshold line.",
+  "statistics": {
+    "demo": true,
+    "samples": 4,
+    "threshold": 0.17892162447243978,
+    "ct": {
+      "NTC": null,
+      "Sample A": 22.0,
+      "Sample B": 26.0,
+      "Sample C": 30.0
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 68,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.677165354330709
+  },
+  "png_dpi": 600,
+  "source_rows": 160,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/189_qpcr_amplification.pdf",
+    "pages": 1,
+    "text_characters": 143,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "189_qpcr_amplification.pdf",
+    ".svg": "189_qpcr_amplification.svg",
+    ".png": "189_qpcr_amplification.png",
+    ".source.tsv": "189_qpcr_amplification.source.tsv",
+    ".xlsx": "189_qpcr_amplification.xlsx",
+    ".py": "189_qpcr_amplification.py",
+    ".manifest.json": "189_qpcr_amplification.manifest.json"
+  }
+}

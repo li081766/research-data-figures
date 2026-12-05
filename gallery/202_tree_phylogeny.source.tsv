@@ -1,0 +1,10 @@
+parent	child	length
+root	N1	1.1
+root	N2	0.8
+root	E	2.0
+N1	A	0.7
+N1	B	0.9
+N2	N3	0.6
+N2	D	1.4
+N3	C	0.5
+N3	F	0.4

@@ -1,0 +1,52 @@
+{
+  "chart_id": "194",
+  "caption": "Vector field / trajectories. Direction and magnitude at spatial positions.",
+  "statistics": {
+    "demo": true,
+    "vectors": 80,
+    "mean_magnitude": 1.063902975822548,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 82,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.2283464566929134
+  },
+  "png_dpi": 600,
+  "source_rows": 80,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/194_spatial_vector_field.pdf",
+    "pages": 1,
+    "text_characters": 186,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "194_spatial_vector_field.pdf",
+    ".svg": "194_spatial_vector_field.svg",
+    ".png": "194_spatial_vector_field.png",
+    ".source.tsv": "194_spatial_vector_field.source.tsv",
+    ".xlsx": "194_spatial_vector_field.xlsx",
+    ".py": "194_spatial_vector_field.py",
+    ".manifest.json": "194_spatial_vector_field.manifest.json"
+  }
+}

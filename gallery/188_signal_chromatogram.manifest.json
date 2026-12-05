@@ -1,0 +1,52 @@
+{
+  "chart_id": "188",
+  "caption": "Chromatogram. Signal intensity versus retention time.",
+  "statistics": {
+    "demo": true,
+    "points": 1200,
+    "peaks_marked": 5,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 1200,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/188_signal_chromatogram.pdf",
+    "pages": 1,
+    "text_characters": 90,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "188_signal_chromatogram.pdf",
+    ".svg": "188_signal_chromatogram.svg",
+    ".png": "188_signal_chromatogram.png",
+    ".source.tsv": "188_signal_chromatogram.source.tsv",
+    ".xlsx": "188_signal_chromatogram.xlsx",
+    ".py": "188_signal_chromatogram.py",
+    ".manifest.json": "188_signal_chromatogram.manifest.json"
+  }
+}

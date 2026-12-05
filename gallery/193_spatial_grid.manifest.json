@@ -1,0 +1,53 @@
+{
+  "chart_id": "193",
+  "caption": "Spatial grid / raster. Gridded continuous field with physical coordinates.",
+  "statistics": {
+    "demo": true,
+    "rows": 15,
+    "columns": 19,
+    "missing_cells": 0,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 84,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.3070866141732287
+  },
+  "png_dpi": 600,
+  "source_rows": 285,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/193_spatial_grid.pdf",
+    "pages": 1,
+    "text_characters": 168,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "193_spatial_grid.pdf",
+    ".svg": "193_spatial_grid.svg",
+    ".png": "193_spatial_grid.png",
+    ".source.tsv": "193_spatial_grid.source.tsv",
+    ".xlsx": "193_spatial_grid.xlsx",
+    ".py": "193_spatial_grid.py",
+    ".manifest.json": "193_spatial_grid.manifest.json"
+  }
+}

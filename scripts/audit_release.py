@@ -80,16 +80,36 @@ def audit(root: Path, max_file_mb: float = 20):
 
     index = root / "gallery" / "gallery_index.json"
     if index.exists():
+        sys.path.insert(0, str(root / "scripts"))
+        from chart_catalog import TOTAL_CHARTS, charts
         items = json.loads(index.read_text(encoding="utf-8"))
-        if len(items) != 45:
+        expected = charts()
+        if len(items) != TOTAL_CHARTS:
             findings.append({"severity": "ERROR", "path": "gallery/gallery_index.json",
                              "kind": "gallery_count", "detail": str(len(items))})
+        indexed_ids = {str(item.get("num", "")).zfill(3) for item in items}
+        expected_ids = {chart.chart_id for chart in expected}
+        if indexed_ids != expected_ids:
+            findings.append({"severity": "ERROR", "path": "gallery/gallery_index.json",
+                             "kind": "gallery_ids", "detail": str(sorted(expected_ids - indexed_ids))})
         for item in items:
             stem = root / "gallery" / item["name"]
-            for suffix in [".pdf", ".png", ".svg", ".source.tsv", ".manifest.json"]:
+            for suffix in [".pdf", ".png", ".svg", ".source.tsv", ".xlsx", ".py", ".manifest.json"]:
                 if not stem.with_suffix(suffix).exists():
                     findings.append({"severity": "ERROR", "path": item["name"] + suffix,
                                      "kind": "missing_gallery_artifact"})
+            if int(item["num"]) >= 46:
+                replay = root / "gallery" / "qa" / "replay_report.json"
+                if replay.exists():
+                    report = json.loads(replay.read_text(encoding="utf-8"))
+                    failed = {x["id"] for x in report.get("results", []) if not x.get("pass")}
+                    if str(item["num"]).zfill(3) in failed:
+                        findings.append({"severity": "ERROR", "path": item["name"],
+                                         "kind": "failed_code_replay"})
+            html = root / "gallery" / "index.html"
+            if html.exists() and item["png"] not in html.read_text(encoding="utf-8"):
+                findings.append({"severity": "ERROR", "path": item["name"],
+                                 "kind": "missing_index_link"})
     return {"root": root.name, "text_files_scanned": scanned, "findings": findings,
             "pass": not any(f["severity"] == "ERROR" for f in findings)}
 

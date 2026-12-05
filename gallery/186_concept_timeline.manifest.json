@@ -1,0 +1,52 @@
+{
+  "chart_id": "186",
+  "caption": "Milestone timeline. Chronological stages and decision points.",
+  "statistics": {
+    "demo": true,
+    "milestones": 7,
+    "layout": "horizontal",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 85,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.346456692913386
+  },
+  "png_dpi": 600,
+  "source_rows": 7,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/186_concept_timeline.pdf",
+    "pages": 1,
+    "text_characters": 275,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "186_concept_timeline.pdf",
+    ".svg": "186_concept_timeline.svg",
+    ".png": "186_concept_timeline.png",
+    ".source.tsv": "186_concept_timeline.source.tsv",
+    ".xlsx": "186_concept_timeline.xlsx",
+    ".py": "186_concept_timeline.py",
+    ".manifest.json": "186_concept_timeline.manifest.json"
+  }
+}

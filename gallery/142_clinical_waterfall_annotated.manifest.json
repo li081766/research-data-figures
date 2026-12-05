@@ -1,0 +1,63 @@
+{
+  "chart_id": "142",
+  "caption": "Clinical waterfall + response. Sorted change with response categories and thresholds.",
+  "statistics": {
+    "patients": 18,
+    "responses": {
+      "SD": 10,
+      "PD": 5,
+      "CR/PR": 3
+    },
+    "thresholds": [
+      -30,
+      20
+    ],
+    "threshold_status": "illustrative only",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "142",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 127.47,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 5.018503937007874
+  },
+  "png_dpi": 600,
+  "source_rows": 18,
+  "input_rows": 18,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/142_clinical_waterfall_annotated.pdf",
+    "pages": 1,
+    "text_characters": 241,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "142_clinical_waterfall_annotated.pdf",
+    ".svg": "142_clinical_waterfall_annotated.svg",
+    ".png": "142_clinical_waterfall_annotated.png",
+    ".source.tsv": "142_clinical_waterfall_annotated.source.tsv",
+    ".xlsx": "142_clinical_waterfall_annotated.xlsx",
+    ".py": "142_clinical_waterfall_annotated.py",
+    ".manifest.json": "142_clinical_waterfall_annotated.manifest.json"
+  }
+}

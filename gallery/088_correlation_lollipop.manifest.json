@@ -1,0 +1,54 @@
+{
+  "chart_id": "088",
+  "caption": "Correlation coefficients. Ranked associations and zero reference.",
+  "statistics": {
+    "demo": true,
+    "rows": 11,
+    "excluded_missing": 0,
+    "sorted": "ascending coefficient",
+    "max_abs": 0.72,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 116.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.566929133858268
+  },
+  "png_dpi": 600,
+  "source_rows": 11,
+  "input_rows": 11,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/088_correlation_lollipop.pdf",
+    "pages": 1,
+    "text_characters": 215,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "088_correlation_lollipop.pdf",
+    ".svg": "088_correlation_lollipop.svg",
+    ".png": "088_correlation_lollipop.png",
+    ".source.tsv": "088_correlation_lollipop.source.tsv",
+    ".xlsx": "088_correlation_lollipop.xlsx",
+    ".py": "088_correlation_lollipop.py",
+    ".manifest.json": "088_correlation_lollipop.manifest.json"
+  }
+}

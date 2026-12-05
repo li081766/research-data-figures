@@ -1,19 +1,26 @@
 {
-  "output_prefix": "23_signal_spectra",
+  "chart_id": "023",
+  "caption": "Offset spectra. Aligned traces with explicit offsets and scale.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 67.82,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.6700787401574804
   },
   "png_dpi": 600,
+  "source_rows": 800,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "23_signal_spectra.pdf",
+    "pdf": "gallery/23_signal_spectra.pdf",
     "pages": 1,
     "text_characters": 132,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "23_signal_spectra.pdf",
+    ".svg": "23_signal_spectra.svg",
+    ".png": "23_signal_spectra.png",
+    ".source.tsv": "23_signal_spectra.source.tsv",
+    ".xlsx": "23_signal_spectra.xlsx",
+    ".py": "23_signal_spectra.py",
+    ".manifest.json": "23_signal_spectra.manifest.json"
   }
 }

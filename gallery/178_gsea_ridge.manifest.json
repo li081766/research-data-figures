@@ -1,0 +1,55 @@
+{
+  "chart_id": "178",
+  "caption": "Pathway enrichment ridge. Distribution of ranked genes across pathways.",
+  "statistics": {
+    "pathways": 6,
+    "density": "Gaussian KDE, histogram fallback",
+    "median_lines": true,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "178",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 110,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.330708661417323
+  },
+  "png_dpi": 600,
+  "source_rows": 1440,
+  "input_rows": 1440,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/178_gsea_ridge.pdf",
+    "pages": 1,
+    "text_characters": 177,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "178_gsea_ridge.pdf",
+    ".svg": "178_gsea_ridge.svg",
+    ".png": "178_gsea_ridge.png",
+    ".source.tsv": "178_gsea_ridge.source.tsv",
+    ".xlsx": "178_gsea_ridge.xlsx",
+    ".py": "178_gsea_ridge.py",
+    ".manifest.json": "178_gsea_ridge.manifest.json"
+  }
+}

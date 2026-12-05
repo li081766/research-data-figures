@@ -1,0 +1,53 @@
+{
+  "chart_id": "079",
+  "caption": "Horizontal error bars. Uncertainty on a continuous x quantity.",
+  "statistics": {
+    "demo": true,
+    "rows": 12,
+    "excluded_missing": 0,
+    "interval": "xlow/xhigh plotted as asymmetric x limits",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": 12,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/079_uncertainty_horizontal_errorbar.pdf",
+    "pages": 1,
+    "text_characters": 98,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "079_uncertainty_horizontal_errorbar.pdf",
+    ".svg": "079_uncertainty_horizontal_errorbar.svg",
+    ".png": "079_uncertainty_horizontal_errorbar.png",
+    ".source.tsv": "079_uncertainty_horizontal_errorbar.source.tsv",
+    ".xlsx": "079_uncertainty_horizontal_errorbar.xlsx",
+    ".py": "079_uncertainty_horizontal_errorbar.py",
+    ".manifest.json": "079_uncertainty_horizontal_errorbar.manifest.json"
+  }
+}

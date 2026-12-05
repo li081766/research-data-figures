@@ -1,0 +1,56 @@
+{
+  "chart_id": "134",
+  "caption": "Threshold metric trade-off. Sensitivity, specificity, precision and F1 versus threshold.",
+  "statistics": {
+    "maximum_f1_threshold": 0.35,
+    "maximum_f1": 0.5712962759521745,
+    "f1": "computed from supplied sensitivity and precision",
+    "threshold_caveat": "selected threshold requires independent validation",
+    "demo": true,
+    "chart_id": "134",
+    "source_rows": 19,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 90,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.5433070866141736
+  },
+  "png_dpi": 600,
+  "source_rows": 19,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/134_prediction_threshold_metrics.pdf",
+    "pages": 1,
+    "text_characters": 146,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 19,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "134_prediction_threshold_metrics.pdf",
+    ".svg": "134_prediction_threshold_metrics.svg",
+    ".png": "134_prediction_threshold_metrics.png",
+    ".source.tsv": "134_prediction_threshold_metrics.source.tsv",
+    ".xlsx": "134_prediction_threshold_metrics.xlsx",
+    ".py": "134_prediction_threshold_metrics.py",
+    ".manifest.json": "134_prediction_threshold_metrics.manifest.json"
+  }
+}

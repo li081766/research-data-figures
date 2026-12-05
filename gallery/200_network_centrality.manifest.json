@@ -1,0 +1,53 @@
+{
+  "chart_id": "200",
+  "caption": "Centrality ranking. Ranked node centrality with direct labels.",
+  "statistics": {
+    "demo": true,
+    "nodes": 16,
+    "labeled": 16,
+    "top_node": "Hub 01",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 131,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 5.1574803149606305
+  },
+  "png_dpi": 600,
+  "source_rows": 16,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/200_network_centrality.pdf",
+    "pages": 1,
+    "text_characters": 278,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "200_network_centrality.pdf",
+    ".svg": "200_network_centrality.svg",
+    ".png": "200_network_centrality.png",
+    ".source.tsv": "200_network_centrality.source.tsv",
+    ".xlsx": "200_network_centrality.xlsx",
+    ".py": "200_network_centrality.py",
+    ".manifest.json": "200_network_centrality.manifest.json"
+  }
+}

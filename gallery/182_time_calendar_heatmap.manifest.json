@@ -1,0 +1,52 @@
+{
+  "chart_id": "182",
+  "caption": "Calendar heatmap. Daily values across weeks and months.",
+  "statistics": {
+    "demo": true,
+    "days": 365,
+    "missing_days": 0,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 100,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 365,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/182_time_calendar_heatmap.pdf",
+    "pages": 1,
+    "text_characters": 138,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "182_time_calendar_heatmap.pdf",
+    ".svg": "182_time_calendar_heatmap.svg",
+    ".png": "182_time_calendar_heatmap.png",
+    ".source.tsv": "182_time_calendar_heatmap.source.tsv",
+    ".xlsx": "182_time_calendar_heatmap.xlsx",
+    ".py": "182_time_calendar_heatmap.py",
+    ".manifest.json": "182_time_calendar_heatmap.manifest.json"
+  }
+}

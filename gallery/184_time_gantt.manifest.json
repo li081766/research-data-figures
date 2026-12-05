@@ -1,0 +1,51 @@
+{
+  "chart_id": "184",
+  "caption": "Gantt / task intervals. Start/end intervals for tasks or samples.",
+  "statistics": {
+    "demo": true,
+    "tasks": 8,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 94,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 8,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/184_time_gantt.pdf",
+    "pages": 1,
+    "text_characters": 207,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "184_time_gantt.pdf",
+    ".svg": "184_time_gantt.svg",
+    ".png": "184_time_gantt.png",
+    ".source.tsv": "184_time_gantt.source.tsv",
+    ".xlsx": "184_time_gantt.xlsx",
+    ".py": "184_time_gantt.py",
+    ".manifest.json": "184_time_gantt.manifest.json"
+  }
+}

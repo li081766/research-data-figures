@@ -1,19 +1,26 @@
 {
-  "output_prefix": "19_sets_venn",
+  "chart_id": "019",
+  "caption": "Three-set Venn. Intersections among two or three sets.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 67.82,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.6700787401574804
   },
   "png_dpi": 600,
+  "source_rows": 7,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "19_sets_venn.pdf",
+    "pdf": "gallery/19_sets_venn.pdf",
     "pages": 1,
     "text_characters": 62,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "19_sets_venn.pdf",
+    ".svg": "19_sets_venn.svg",
+    ".png": "19_sets_venn.png",
+    ".source.tsv": "19_sets_venn.source.tsv",
+    ".xlsx": "19_sets_venn.xlsx",
+    ".py": "19_sets_venn.py",
+    ".manifest.json": "19_sets_venn.manifest.json"
   }
 }

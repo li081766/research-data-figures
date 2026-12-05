@@ -1,0 +1,20 @@
+source	target	weight
+Pathway 1	Gene 1	1.51
+Pathway 1	Gene 10	1.2
+Pathway 2	Gene 1	1.45
+Pathway 2	Gene 4	1.7
+Pathway 2	Gene 10	0.95
+Pathway 3	Gene 3	0.44
+Pathway 3	Gene 6	1.61
+Pathway 4	Gene 1	1.53
+Pathway 4	Gene 2	0.6
+Pathway 4	Gene 4	1.79
+Pathway 4	Gene 6	1.14
+Pathway 4	Gene 8	1.45
+Pathway 4	Gene 10	1.77
+Pathway 5	Gene 3	0.71
+Pathway 5	Gene 5	1.92
+Pathway 6	Gene 1	1.59
+Pathway 6	Gene 2	0.57
+Pathway 6	Gene 5	1.64
+Pathway 6	Gene 10	0.4

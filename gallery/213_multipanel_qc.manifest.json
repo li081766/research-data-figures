@@ -1,0 +1,59 @@
+{
+  "chart_id": "213",
+  "caption": "Data QC multipanel. Library complexity, missingness and sample correlation roles.",
+  "statistics": {
+    "demo": true,
+    "panels": 3,
+    "samples": 16,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 165,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 6.496062992125984
+  },
+  "png_dpi": 600,
+  "source_rows": 288,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/213_multipanel_qc.pdf",
+    "pages": 1,
+    "text_characters": 401,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+Arial-BoldMT",
+        "embedded": true
+      },
+      {
+        "xref": 25,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "213_multipanel_qc.pdf",
+    ".svg": "213_multipanel_qc.svg",
+    ".png": "213_multipanel_qc.png",
+    ".source.tsv": "213_multipanel_qc.source.tsv",
+    ".xlsx": "213_multipanel_qc.xlsx",
+    ".py": "213_multipanel_qc.py",
+    ".manifest.json": "213_multipanel_qc.manifest.json"
+  }
+}

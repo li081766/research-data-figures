@@ -1,20 +1,26 @@
 {
-  "output_prefix": "44_differential_effect_comparison",
+  "chart_id": "044",
+  "caption": "Dual-condition effect comparison. Agreement and condition-specific effects.",
+  "statistics": {
+    "demo": true
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 71.88,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.8299212598425196
   },
   "png_dpi": 600,
+  "source_rows": 350,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY",
     "reference": "BioFigure visual catalog"
   },
   "pdf_audit": {
-    "pdf": "44_differential_effect_comparison.pdf",
+    "pdf": "gallery/44_differential_effect_comparison.pdf",
     "pages": 1,
     "text_characters": 139,
     "minimum_glyph_pt": 8.0,
@@ -32,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "44_differential_effect_comparison.pdf",
+    ".svg": "44_differential_effect_comparison.svg",
+    ".png": "44_differential_effect_comparison.png",
+    ".source.tsv": "44_differential_effect_comparison.source.tsv",
+    ".xlsx": "44_differential_effect_comparison.xlsx",
+    ".py": "44_differential_effect_comparison.py",
+    ".manifest.json": "44_differential_effect_comparison.manifest.json"
   }
 }

@@ -22,7 +22,31 @@ save_figure(
 )
 ```
 
-For a non-Nature journal or slide, construct `SizeSpec(width_mm, height_mm, "custom")` explicitly.
+For a non-Nature journal or slide, use `resolve_size(venue="standard")` (120/183 mm) or construct `SizeSpec(width_mm, height_mm, "custom")` explicitly. Use `venue="nature"` for 89/183 mm columns. `save_figure(..., source_data=df, code=Path(__file__), data_dictionary=...)` now writes XLSX in addition to PDF/SVG/PNG/TSV/manifest; pass `excel=False` only for legacy automation that deliberately does not need a workbook.
+
+## Registry CLI and complete delivery
+
+```bash
+python scripts/plot_chart.py --chart 053 --data measurements.xlsx \
+  --mapping-json '{"group":"treatment","value":"response"}' \
+  --output-dir figures/mean_ci
+```
+
+For Python:
+
+```python
+from chart_runtime import render_chart
+
+result = render_chart(
+    "053", df,
+    mapping={"group": "treatment", "value": "response"},
+    output_dir="figures/mean_ci",
+    caption="Treatment response; points show independent replicates.",
+)
+print(result["prefix"])
+```
+
+The renderer validates required columns and returns the exact plotted table. The output prefix includes `.xlsx`, `.py`, `.pdf`, `.svg`, `.png`, `.source.tsv` and `.manifest.json`. For custom analyses, preserve the analysis script and pass it as `code`; do not replace it with a generated wrapper that cannot reproduce the statistical transformation.
 
 ## Scatter with group colors
 

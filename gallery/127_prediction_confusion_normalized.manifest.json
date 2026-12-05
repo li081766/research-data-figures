@@ -1,0 +1,56 @@
+{
+  "chart_id": "127",
+  "caption": "Normalized confusion matrix. Within-true-class recall fractions.",
+  "statistics": {
+    "normalized": true,
+    "accuracy": 0.7586206896551724,
+    "normalization": "each true-class row sums to 1",
+    "total_count": 145.0,
+    "demo": true,
+    "chart_id": "127",
+    "source_rows": 9,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 85,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.346456692913386
+  },
+  "png_dpi": 600,
+  "source_rows": 9,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/127_prediction_confusion_normalized.pdf",
+    "pages": 1,
+    "text_characters": 184,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "127_prediction_confusion_normalized.pdf",
+    ".svg": "127_prediction_confusion_normalized.svg",
+    ".png": "127_prediction_confusion_normalized.png",
+    ".source.tsv": "127_prediction_confusion_normalized.source.tsv",
+    ".xlsx": "127_prediction_confusion_normalized.xlsx",
+    ".py": "127_prediction_confusion_normalized.py",
+    ".manifest.json": "127_prediction_confusion_normalized.manifest.json"
+  }
+}

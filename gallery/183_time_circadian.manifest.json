@@ -1,0 +1,52 @@
+{
+  "chart_id": "183",
+  "caption": "Circadian phase profiles. Repeated 24 h profiles and phase reference.",
+  "statistics": {
+    "demo": true,
+    "profiles": 3,
+    "period_h": 24,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 66,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.598425196850394
+  },
+  "png_dpi": 600,
+  "source_rows": 579,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/183_time_circadian.pdf",
+    "pages": 1,
+    "text_characters": 151,
+    "minimum_glyph_pt": 6.0,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "183_time_circadian.pdf",
+    ".svg": "183_time_circadian.svg",
+    ".png": "183_time_circadian.png",
+    ".source.tsv": "183_time_circadian.source.tsv",
+    ".xlsx": "183_time_circadian.xlsx",
+    ".py": "183_time_circadian.py",
+    ".manifest.json": "183_time_circadian.manifest.json"
+  }
+}

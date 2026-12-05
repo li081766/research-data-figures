@@ -1,0 +1,53 @@
+{
+  "chart_id": "196",
+  "caption": "Module network. Dense communities summarized by colour and layout.",
+  "statistics": {
+    "demo": true,
+    "nodes": 18,
+    "edges": 28,
+    "modules": 3,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 96,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.7795275590551185
+  },
+  "png_dpi": 600,
+  "source_rows": 28,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/196_network_modules.pdf",
+    "pages": 1,
+    "text_characters": 110,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "196_network_modules.pdf",
+    ".svg": "196_network_modules.svg",
+    ".png": "196_network_modules.png",
+    ".source.tsv": "196_network_modules.source.tsv",
+    ".xlsx": "196_network_modules.xlsx",
+    ".py": "196_network_modules.py",
+    ".manifest.json": "196_network_modules.manifest.json"
+  }
+}

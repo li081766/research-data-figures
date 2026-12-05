@@ -1,0 +1,55 @@
+{
+  "chart_id": "166",
+  "caption": "Module eigengene trajectories. First module profile across samples or conditions.",
+  "statistics": {
+    "samples": 10,
+    "conditions": 2,
+    "unit": "first principal component as supplied",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "166",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 84.0,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.3070866141732287
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": 10,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/166_wgcna_eigengene.pdf",
+    "pages": 1,
+    "text_characters": 174,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "166_wgcna_eigengene.pdf",
+    ".svg": "166_wgcna_eigengene.svg",
+    ".png": "166_wgcna_eigengene.png",
+    ".source.tsv": "166_wgcna_eigengene.source.tsv",
+    ".xlsx": "166_wgcna_eigengene.xlsx",
+    ".py": "166_wgcna_eigengene.py",
+    ".manifest.json": "166_wgcna_eigengene.manifest.json"
+  }
+}

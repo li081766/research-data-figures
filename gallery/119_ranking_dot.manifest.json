@@ -1,0 +1,55 @@
+{
+  "chart_id": "119",
+  "caption": "Ranked dot plot. Lightweight alternative to bars for many labels.",
+  "statistics": {
+    "labels": 14,
+    "order": "ascending value",
+    "aggregation": "mean duplicate labels",
+    "demo": true,
+    "chart_id": "119",
+    "source_rows": 14,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 100,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 14,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/119_ranking_dot.pdf",
+    "pages": 1,
+    "text_characters": 235,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "119_ranking_dot.pdf",
+    ".svg": "119_ranking_dot.svg",
+    ".png": "119_ranking_dot.png",
+    ".source.tsv": "119_ranking_dot.source.tsv",
+    ".xlsx": "119_ranking_dot.xlsx",
+    ".py": "119_ranking_dot.py",
+    ".manifest.json": "119_ranking_dot.manifest.json"
+  }
+}

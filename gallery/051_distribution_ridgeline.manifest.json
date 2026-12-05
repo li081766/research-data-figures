@@ -1,0 +1,63 @@
+{
+  "chart_id": "051",
+  "caption": "Ridgeline densities. Aligned densities across many groups.",
+  "statistics": {
+    "demo": true,
+    "rows": 910,
+    "groups": 7,
+    "excluded_missing": 0,
+    "group_n": {
+      "Cluster A": 130,
+      "Cluster B": 130,
+      "Cluster C": 130,
+      "Cluster D": 130,
+      "Cluster E": 130,
+      "Cluster F": 130,
+      "Cluster G": 130
+    },
+    "layout": "vertically offset kernel densities",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 910,
+  "input_rows": 910,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/051_distribution_ridgeline.pdf",
+    "pages": 1,
+    "text_characters": 145,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "051_distribution_ridgeline.pdf",
+    ".svg": "051_distribution_ridgeline.svg",
+    ".png": "051_distribution_ridgeline.png",
+    ".source.tsv": "051_distribution_ridgeline.source.tsv",
+    ".xlsx": "051_distribution_ridgeline.xlsx",
+    ".py": "051_distribution_ridgeline.py",
+    ".manifest.json": "051_distribution_ridgeline.manifest.json"
+  }
+}

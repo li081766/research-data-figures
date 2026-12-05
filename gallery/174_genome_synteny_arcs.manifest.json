@@ -1,0 +1,56 @@
+{
+  "chart_id": "174",
+  "caption": "Synteny / genomic arcs. Corresponding intervals connected between two genomes.",
+  "statistics": {
+    "links": 12,
+    "source_chromosomes": 2,
+    "target_chromosomes": 2,
+    "coordinate_scaling": "each genome independently normalized to [0,1]",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "174",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 120,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.724409448818898
+  },
+  "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": 12,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/174_genome_synteny_arcs.pdf",
+    "pages": 1,
+    "text_characters": 94,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "174_genome_synteny_arcs.pdf",
+    ".svg": "174_genome_synteny_arcs.svg",
+    ".png": "174_genome_synteny_arcs.png",
+    ".source.tsv": "174_genome_synteny_arcs.source.tsv",
+    ".xlsx": "174_genome_synteny_arcs.xlsx",
+    ".py": "174_genome_synteny_arcs.py",
+    ".manifest.json": "174_genome_synteny_arcs.manifest.json"
+  }
+}

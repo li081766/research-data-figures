@@ -1,0 +1,56 @@
+{
+  "chart_id": "146",
+  "caption": "Chord relationship diagram. Directed/bidirectional aggregate flows among groups.",
+  "statistics": {
+    "nodes": 4,
+    "edges": 11,
+    "total_flow": 146.0,
+    "encoding": "arc length proportional to summed incident flow",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "146",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 100,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 11,
+  "input_rows": 11,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/146_network_chord.pdf",
+    "pages": 1,
+    "text_characters": 103,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "146_network_chord.pdf",
+    ".svg": "146_network_chord.svg",
+    ".png": "146_network_chord.png",
+    ".source.tsv": "146_network_chord.source.tsv",
+    ".xlsx": "146_network_chord.xlsx",
+    ".py": "146_network_chord.py",
+    ".manifest.json": "146_network_chord.manifest.json"
+  }
+}

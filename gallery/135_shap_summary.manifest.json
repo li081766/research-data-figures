@@ -1,0 +1,57 @@
+{
+  "chart_id": "135",
+  "caption": "SHAP summary beeswarm. Feature effects and direction for model explanations.",
+  "statistics": {
+    "features": 9,
+    "points": 432,
+    "order": "mean absolute SHAP",
+    "jitter": "deterministic symmetric beeswarm stacking",
+    "caveat": "association with model output, not causal effect",
+    "demo": true,
+    "chart_id": "135",
+    "source_rows": 432,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 432,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/135_shap_summary.pdf",
+    "pages": 1,
+    "text_characters": 246,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "135_shap_summary.pdf",
+    ".svg": "135_shap_summary.svg",
+    ".png": "135_shap_summary.png",
+    ".source.tsv": "135_shap_summary.source.tsv",
+    ".xlsx": "135_shap_summary.xlsx",
+    ".py": "135_shap_summary.py",
+    ".manifest.json": "135_shap_summary.manifest.json"
+  }
+}

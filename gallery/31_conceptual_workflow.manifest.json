@@ -1,5 +1,10 @@
 {
-  "output_prefix": "31_conceptual_workflow",
+  "chart_id": "031",
+  "caption": "Conceptual workflow. Input, analysis and validation stages.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
     "width_mm": 182.88,
     "height_mm": 65.79,
@@ -8,12 +13,14 @@
     "height_in": 2.590157480314961
   },
   "png_dpi": 600,
+  "source_rows": 3,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "31_conceptual_workflow.pdf",
+    "pdf": "gallery/31_conceptual_workflow.pdf",
     "pages": 1,
     "text_characters": 114,
     "minimum_glyph_pt": 5.5,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "31_conceptual_workflow.pdf",
+    ".svg": "31_conceptual_workflow.svg",
+    ".png": "31_conceptual_workflow.png",
+    ".source.tsv": "31_conceptual_workflow.source.tsv",
+    ".xlsx": "31_conceptual_workflow.xlsx",
+    ".py": "31_conceptual_workflow.py",
+    ".manifest.json": "31_conceptual_workflow.manifest.json"
   }
 }

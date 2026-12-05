@@ -1,0 +1,57 @@
+{
+  "chart_id": "085",
+  "caption": "Quantile comparison. Matched quantiles of two groups against identity.",
+  "statistics": {
+    "demo": true,
+    "rows": 235,
+    "groups": 2,
+    "excluded_missing": 0,
+    "quantiles": 110,
+    "n_first": 110,
+    "n_second": 125,
+    "interpolation": "linear numpy quantiles at common probabilities",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 110,
+  "input_rows": 235,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/085_quantile_comparison.pdf",
+    "pages": 1,
+    "text_characters": 97,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "085_quantile_comparison.pdf",
+    ".svg": "085_quantile_comparison.svg",
+    ".png": "085_quantile_comparison.png",
+    ".source.tsv": "085_quantile_comparison.source.tsv",
+    ".xlsx": "085_quantile_comparison.xlsx",
+    ".py": "085_quantile_comparison.py",
+    ".manifest.json": "085_quantile_comparison.manifest.json"
+  }
+}

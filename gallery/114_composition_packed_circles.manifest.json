@@ -1,0 +1,55 @@
+{
+  "chart_id": "114",
+  "caption": "Packed circles. Approximate area encoding for hierarchical contributions.",
+  "statistics": {
+    "circles": 15,
+    "packing": "deterministic spiral search; approximate non-overlap",
+    "area_scale": "radius = sqrt(value)",
+    "demo": true,
+    "chart_id": "114",
+    "source_rows": 15,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 115,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 4.52755905511811
+  },
+  "png_dpi": 600,
+  "source_rows": 15,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/114_composition_packed_circles.pdf",
+    "pages": 1,
+    "text_characters": 146,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "114_composition_packed_circles.pdf",
+    ".svg": "114_composition_packed_circles.svg",
+    ".png": "114_composition_packed_circles.png",
+    ".source.tsv": "114_composition_packed_circles.source.tsv",
+    ".xlsx": "114_composition_packed_circles.xlsx",
+    ".py": "114_composition_packed_circles.py",
+    ".manifest.json": "114_composition_packed_circles.manifest.json"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "catalog_count": 216,
+  "complete_delivery_packages": 216,
+  "pdf_audit_pass": 216,
+  "source_rows_total": 64302,
+  "standard_widths_mm": [
+    88.9,
+    119.89,
+    120.0
+  ],
+  "double_width_count": 75,
+  "max_height_mm": 180,
+  "tests": "21 passed",
+  "release_audit": "pass; 0 findings across 1316 text files",
+  "geometry_scan": "all identified overlaps fixed and re-exported; final 212 three-panel rendering visually confirmed clean.",
+  "visual_review": {
+    "score": 4,
+    "scale": "1-5",
+    "threshold": 4,
+    "evidence": "Reviewed all 11 group contact sheets and >30 full-size high-risk figures, including 020,035,040,091,092,096,102,111,113,123,136,138,140,143,146,147,154,156,160,167,171,173,177,180,187,194,201,203,204,205,210,211,212,213,216.",
+    "rationale": "Shared palette/typography/frame and DEMO labeling are consistent; major collisions and a tree-height bug were fixed. Some conceptual and packed-layout graphics remain schematic and may require task-specific refinement for publication."
+  },
+  "known_boundaries": [
+    "Gallery data are synthetic DEMO only.",
+    "Euler diagrams are qualitative approximations; exact region counts are supplied.",
+    "GSEA/ridge and deconvolution entries demonstrate encoding, not new statistical inference.",
+    "Maps/images/mechanism diagrams are abstract schematics, not real geographic, microscopy or mechanistic evidence."
+  ],
+  "review_r1": {
+    "result": "fail",
+    "fixed": [
+      "25 replay failures",
+      "mapping 096/167/216",
+      "212 occlusion",
+      "140 event chronology"
+    ]
+  },
+  "review_r2": {
+    "result": "fail",
+    "fixed": ["096/167 mapping", "212 occlusion", "per-value Excel/TSV validation"]
+  },
+  "review_r3": {
+    "result": "fail (212 only)",
+    "fixed": "DEMO annotation moved inside panel a; 212 re-exported"
+  },
+  "review_r4": {
+    "result": "pass",
+    "evidence": "216/216 fresh-subprocess replay, 216/216 artifact validation, 21 tests, audit 0 findings, index 216, final visual check"
+  },
+  "delivery": {
+    "excel_sheets": [
+      "plotted_data",
+      "input_data where distinct/available",
+      "data_dictionary",
+      "figure_metadata"
+    ],
+    "replay_entry": "python scripts/replay_gallery.py --start 46 --end 216"
+  },
+  "delivery_contract_version": 2,
+  "excel": {
+    "plotted_data": "all 216",
+    "input_data": "all 216 (duplicate for legacy/simple; distinct when preserved)",
+    "data_dictionary": "all",
+    "figure_metadata": "all"
+  },
+  "replay": {
+    "scope": "001-216 fresh subprocess",
+    "first_pass": "174/175 registry; 186 failed due no numeric/date support",
+    "fix": "date and qualitative-order replay support; 186 passed",
+    "final": "216/216 passed, 0 failed (45 legacy + 171 registry)"
+  },
+  "real_data_cli": {
+    "directly_data_driven": "046-216",
+    "legacy_001_045": "DEMO generators; task-specific adapter or newer equivalent required",
+    "smoke_test": "049 with mapped TSV produced xlsx/py/pdf/svg/png/source/input/manifest and passed PDF audit"
+  }
+}

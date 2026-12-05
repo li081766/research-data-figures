@@ -1,0 +1,55 @@
+{
+  "chart_id": "105",
+  "caption": "Radar small multiples. Metric profiles separated by group to avoid overlap.",
+  "statistics": {
+    "groups": 4,
+    "metrics": 6,
+    "aggregation": "mean if duplicate group/metric rows",
+    "demo": true,
+    "chart_id": "105",
+    "source_rows": 4,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 135,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.31496062992126
+  },
+  "png_dpi": 600,
+  "source_rows": 4,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/105_radar_small_multiples.pdf",
+    "pages": 1,
+    "text_characters": 330,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "105_radar_small_multiples.pdf",
+    ".svg": "105_radar_small_multiples.svg",
+    ".png": "105_radar_small_multiples.png",
+    ".source.tsv": "105_radar_small_multiples.source.tsv",
+    ".xlsx": "105_radar_small_multiples.xlsx",
+    ".py": "105_radar_small_multiples.py",
+    ".manifest.json": "105_radar_small_multiples.manifest.json"
+  }
+}

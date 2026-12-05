@@ -1,0 +1,58 @@
+{
+  "chart_id": "050",
+  "caption": "Beeswarm plot. Non-overlapping points for smaller groups.",
+  "statistics": {
+    "demo": true,
+    "rows": 60,
+    "groups": 3,
+    "excluded_missing": 0,
+    "group_n": {
+      "Control": 20,
+      "Low dose": 20,
+      "High dose": 20
+    },
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 60,
+  "input_rows": 60,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/050_comparison_swarm.pdf",
+    "pages": 1,
+    "text_characters": 87,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 18,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "050_comparison_swarm.pdf",
+    ".svg": "050_comparison_swarm.svg",
+    ".png": "050_comparison_swarm.png",
+    ".source.tsv": "050_comparison_swarm.source.tsv",
+    ".xlsx": "050_comparison_swarm.xlsx",
+    ".py": "050_comparison_swarm.py",
+    ".manifest.json": "050_comparison_swarm.manifest.json"
+  }
+}

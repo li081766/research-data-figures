@@ -1,0 +1,56 @@
+{
+  "chart_id": "101",
+  "caption": "t-SNE embedding. Local neighborhood embedding and settings.",
+  "statistics": {
+    "ordinates": 72,
+    "group_count": 3,
+    "settings": "perplexity not supplied",
+    "method": "TSNE",
+    "demo": true,
+    "chart_id": "101",
+    "source_rows": 72,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 118,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.645669291338583
+  },
+  "png_dpi": 600,
+  "source_rows": 72,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/101_singlecell_tsne.pdf",
+    "pages": 1,
+    "text_characters": 133,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "101_singlecell_tsne.pdf",
+    ".svg": "101_singlecell_tsne.svg",
+    ".png": "101_singlecell_tsne.png",
+    ".source.tsv": "101_singlecell_tsne.source.tsv",
+    ".xlsx": "101_singlecell_tsne.xlsx",
+    ".py": "101_singlecell_tsne.py",
+    ".manifest.json": "101_singlecell_tsne.manifest.json"
+  }
+}

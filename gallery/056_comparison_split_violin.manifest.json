@@ -1,0 +1,57 @@
+{
+  "chart_id": "056",
+  "caption": "Split violin. Two conditions within each category.",
+  "statistics": {
+    "demo": true,
+    "rows": 288,
+    "excluded_missing": 0,
+    "categories": 3,
+    "conditions": [
+      "Before",
+      "After"
+    ],
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 64,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.5196850393700787
+  },
+  "png_dpi": 600,
+  "source_rows": 288,
+  "input_rows": 288,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/056_comparison_split_violin.pdf",
+    "pages": 1,
+    "text_characters": 106,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "056_comparison_split_violin.pdf",
+    ".svg": "056_comparison_split_violin.svg",
+    ".png": "056_comparison_split_violin.png",
+    ".source.tsv": "056_comparison_split_violin.source.tsv",
+    ".xlsx": "056_comparison_split_violin.xlsx",
+    ".py": "056_comparison_split_violin.py",
+    ".manifest.json": "056_comparison_split_violin.manifest.json"
+  }
+}

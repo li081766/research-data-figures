@@ -1,0 +1,55 @@
+{
+  "chart_id": "170",
+  "caption": "Coverage + annotation. Aligned coverage tracks and gene model.",
+  "statistics": {
+    "samples": 3,
+    "positions": 303,
+    "gene_model": true,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "170",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 101,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.9763779527559056
+  },
+  "png_dpi": 600,
+  "source_rows": 303,
+  "input_rows": 303,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/170_genomics_coverage.pdf",
+    "pages": 1,
+    "text_characters": 144,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "170_genomics_coverage.pdf",
+    ".svg": "170_genomics_coverage.svg",
+    ".png": "170_genomics_coverage.png",
+    ".source.tsv": "170_genomics_coverage.source.tsv",
+    ".xlsx": "170_genomics_coverage.xlsx",
+    ".py": "170_genomics_coverage.py",
+    ".manifest.json": "170_genomics_coverage.manifest.json"
+  }
+}

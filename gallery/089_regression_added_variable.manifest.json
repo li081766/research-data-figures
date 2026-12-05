@@ -1,0 +1,55 @@
+{
+  "chart_id": "089",
+  "caption": "Added-variable plot. Partial association after adjusting another predictor.",
+  "statistics": {
+    "demo": true,
+    "rows": 100,
+    "excluded_missing": 0,
+    "covariate": "covariate",
+    "adjusted_slope": 0.431224402276449,
+    "method": "OLS residualization of x and y on intercept + covariate",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 100,
+  "input_rows": 100,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/089_regression_added_variable.pdf",
+    "pages": 1,
+    "text_characters": 164,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "089_regression_added_variable.pdf",
+    ".svg": "089_regression_added_variable.svg",
+    ".png": "089_regression_added_variable.png",
+    ".source.tsv": "089_regression_added_variable.source.tsv",
+    ".xlsx": "089_regression_added_variable.xlsx",
+    ".py": "089_regression_added_variable.py",
+    ".manifest.json": "089_regression_added_variable.manifest.json"
+  }
+}

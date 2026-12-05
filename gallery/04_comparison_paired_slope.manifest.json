@@ -1,19 +1,26 @@
 {
-  "output_prefix": "04_comparison_paired_slope",
+  "chart_id": "004",
+  "caption": "Paired slope. Within-subject before/after changes.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 61.98,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.440157480314961
   },
   "png_dpi": 600,
+  "source_rows": 16,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "04_comparison_paired_slope.pdf",
+    "pdf": "gallery/04_comparison_paired_slope.pdf",
     "pages": 1,
     "text_characters": 93,
     "minimum_glyph_pt": 6.0,
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "04_comparison_paired_slope.pdf",
+    ".svg": "04_comparison_paired_slope.svg",
+    ".png": "04_comparison_paired_slope.png",
+    ".source.tsv": "04_comparison_paired_slope.source.tsv",
+    ".xlsx": "04_comparison_paired_slope.xlsx",
+    ".py": "04_comparison_paired_slope.py",
+    ".manifest.json": "04_comparison_paired_slope.manifest.json"
   }
 }

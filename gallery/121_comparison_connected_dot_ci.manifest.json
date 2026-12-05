@@ -1,0 +1,56 @@
+{
+  "chart_id": "121",
+  "caption": "Connected-dot change + CI. Paired estimates and uncertainty by item.",
+  "statistics": {
+    "items": 10,
+    "paired_raw_values": true,
+    "reference": "before/after panel",
+    "interval": "low/high columns as supplied",
+    "demo": true,
+    "chart_id": "121",
+    "source_rows": 10,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 100,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 10,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/121_comparison_connected_dot_ci.pdf",
+    "pages": 1,
+    "text_characters": 270,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 25,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "121_comparison_connected_dot_ci.pdf",
+    ".svg": "121_comparison_connected_dot_ci.svg",
+    ".png": "121_comparison_connected_dot_ci.png",
+    ".source.tsv": "121_comparison_connected_dot_ci.source.tsv",
+    ".xlsx": "121_comparison_connected_dot_ci.xlsx",
+    ".py": "121_comparison_connected_dot_ci.py",
+    ".manifest.json": "121_comparison_connected_dot_ci.manifest.json"
+  }
+}

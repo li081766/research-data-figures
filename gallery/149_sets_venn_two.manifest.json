@@ -1,0 +1,62 @@
+{
+  "chart_id": "149",
+  "caption": "Two-set Venn. Exact overlap of two sets.",
+  "statistics": {
+    "set_sizes": {
+      "Set A": 34,
+      "Set B": 29
+    },
+    "intersections": {
+      "10": 13,
+      "01": 8,
+      "11": 21
+    },
+    "geometry": "Exact intersection counts; circle areas are schematic",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "149",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 94.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.7007874015748032
+  },
+  "png_dpi": 600,
+  "source_rows": 63,
+  "input_rows": 63,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/149_sets_venn_two.pdf",
+    "pages": 1,
+    "text_characters": 109,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "149_sets_venn_two.pdf",
+    ".svg": "149_sets_venn_two.svg",
+    ".png": "149_sets_venn_two.png",
+    ".source.tsv": "149_sets_venn_two.source.tsv",
+    ".xlsx": "149_sets_venn_two.xlsx",
+    ".py": "149_sets_venn_two.py",
+    ".manifest.json": "149_sets_venn_two.manifest.json"
+  }
+}

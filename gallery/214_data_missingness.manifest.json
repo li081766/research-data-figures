@@ -1,0 +1,53 @@
+{
+  "chart_id": "214",
+  "caption": "Missingness pattern heatmap. Missing/observed indicators by sample and variable.",
+  "statistics": {
+    "demo": true,
+    "samples": 24,
+    "variables": 10,
+    "missing_fraction": 0.15,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 142,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 5.590551181102363
+  },
+  "png_dpi": 600,
+  "source_rows": 240,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/214_data_missingness.pdf",
+    "pages": 1,
+    "text_characters": 287,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "214_data_missingness.pdf",
+    ".svg": "214_data_missingness.svg",
+    ".png": "214_data_missingness.png",
+    ".source.tsv": "214_data_missingness.source.tsv",
+    ".xlsx": "214_data_missingness.xlsx",
+    ".py": "214_data_missingness.py",
+    ".manifest.json": "214_data_missingness.manifest.json"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pdf": "gallery/199_network_degree_distribution.pdf",
+  "pages": 1,
+  "text_characters": 145,
+  "minimum_glyph_pt": 5.6,
+  "small_glyph_sizes_pt": [],
+  "required_text_missing": [],
+  "fonts": [
+    {
+      "xref": 16,
+      "ext": "ttf",
+      "type": "Type0",
+      "basefont": "GOFYPY+ArialMT",
+      "embedded": true
+    }
+  ],
+  "non_outlined_text": true,
+  "font_embedding_check": true,
+  "pass": true
+}

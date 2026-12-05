@@ -20,7 +20,8 @@ def umap():
         ax.scatter(xy[:,0],xy[:,1],s=8,alpha=.7,c=g.group_color(i),edgecolors='none',label=name,rasterized=True)
     ax.set(xlabel='UMAP 1',ylabel='UMAP 2'); ax.legend(ncol=2,title='Cell state',loc='lower center',bbox_to_anchor=(.5,1.02))
     g.demo(ax)
-    g.finish('43','singlecell_umap',fig,pd.concat(frames),'scatter',('UMAP 1',))
+    g.finish('43','singlecell_umap',fig,pd.concat(frames),'scatter',('UMAP 1',),
+             code_module='generate_chart_gallery_more', code_function='umap')
 
 
 def dual_logfc():
@@ -35,7 +36,7 @@ def dual_logfc():
     ax.legend(ncol=3,loc='upper center',bbox_to_anchor=(.5,1.18))
     g.demo(ax)
     g.finish('44','differential_effect_comparison',fig,pd.DataFrame({'log2FC_A':a,'log2FC_B':b,'category':category}),
-             'scatter',('Condition A',))
+             'scatter',('Condition A',), code_module='generate_chart_gallery_more', code_function='dual_logfc')
 
 
 def grouped_bubble():
@@ -49,7 +50,8 @@ def grouped_bubble():
     cb=fig.colorbar(sc,ax=ax,fraction=.04,pad=.03); cb.set_label('-log10(FDR)',fontsize=10); cb.ax.tick_params(labelsize=8)
     g.demo(ax)
     g.finish('45','enrichment_grouped_bubble',fig,pd.DataFrame({'group':np.array(groups)[x],'pathway':np.array(pathways)[y],
-           'neglog10FDR':score,'count':count}),'heatmap',('Pathway',))
+           'neglog10FDR':score,'count':count}),'heatmap',('Pathway',),
+           code_module='generate_chart_gallery_more', code_function='grouped_bubble')
 
 
 if __name__=='__main__':

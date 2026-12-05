@@ -1,0 +1,56 @@
+{
+  "chart_id": "147",
+  "caption": "Circular genomic links. Links and tracks in a circular coordinate layout.",
+  "statistics": {
+    "nodes": 8,
+    "edges": 9,
+    "total_flow": 71.0,
+    "encoding": "arc length proportional to summed incident flow",
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "147",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 170,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 6.692913385826772
+  },
+  "png_dpi": 600,
+  "source_rows": 9,
+  "input_rows": 10,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/147_genomics_circos_links.pdf",
+    "pages": 1,
+    "text_characters": 184,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "147_genomics_circos_links.pdf",
+    ".svg": "147_genomics_circos_links.svg",
+    ".png": "147_genomics_circos_links.png",
+    ".source.tsv": "147_genomics_circos_links.source.tsv",
+    ".xlsx": "147_genomics_circos_links.xlsx",
+    ".py": "147_genomics_circos_links.py",
+    ".manifest.json": "147_genomics_circos_links.manifest.json"
+  }
+}

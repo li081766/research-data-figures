@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="282.96pt" viewBox="0 0 518.4 282.96" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T19:26:21.488797</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 282.96 
+L 518.4 282.96 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.81274 258.48201 
+L 452.082732 258.48201 
+L 452.082732 5.863365 
+L 19.81274 5.863365 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pe748957885)">
+    <image xlink:href="data:image/png;base64,
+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AyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADIE7EAAAAAyBOxAAAAAMgTsQAAAADYVPcXLDtLWBolGAcAAAAASUVORK5CYII=" id="imageb0e6da6990" transform="scale(1 -1) translate(0 -252.72)" x="19.81274" y="-5.76201" width="432.36" height="252.72"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m261cf8e3c9" d="M 0 0 
+L 0 2.2 
+" style="stroke: #33383f; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="55.835239" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="55.835239" y="269.90826" transform="rotate(-0 55.835239 269.90826)">Tumor size</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="127.880238" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="127.880238" y="269.90826" transform="rotate(-0 127.880238 269.90826)">Immune score</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="199.925237" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="199.925237" y="269.90826" transform="rotate(-0 199.925237 269.90826)">Age</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="271.970235" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #33383f" transform="translate(253.89336 269.90826)">Treatment</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #33383f" transform="translate(255.516485 278.36976)">response</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="344.015234" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="344.015234" y="269.90826" transform="rotate(-0 344.015234 269.90826)">Survival</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m261cf8e3c9" x="416.060233" y="258.48201" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="416.060233" y="269.90826" transform="rotate(-0 416.060233 269.90826)">BMI</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="md0d26669d8" d="M 0 0 
+L -2.2 0 
+" style="stroke: #33383f; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="26.914919" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="29.778044" transform="rotate(-0 14.11274 29.778044)">M1</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="69.018026" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="71.881151" transform="rotate(-0 14.11274 71.881151)">M2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="111.121134" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="113.984259" transform="rotate(-0 14.11274 113.984259)">M3</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="153.224241" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="156.087366" transform="rotate(-0 14.11274 156.087366)">M4</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="195.327349" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="198.190474" transform="rotate(-0 14.11274 198.190474)">M5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#md0d26669d8" x="19.81274" y="237.430456" style="fill: #33383f; stroke: #33383f; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #33383f" x="14.11274" y="240.293581" transform="rotate(-0 14.11274 240.293581)">M6</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 19.81274 258.48201 
+L 19.81274 5.863365 
+" style="fill: none; stroke: #33383f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 19.81274 258.48201 
+L 452.082732 258.48201 
+" style="fill: none; stroke: #33383f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(48.428286 25.146208)">-0.62</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(41.108169 32.044333)">p=9.3e-04</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(120.473285 25.146208)">-0.19</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(113.153168 32.044333)">p=1.6e-03</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(193.600432 25.146208)">0.36</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(185.198166 32.044333)">p=3.7e-03</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(265.645431 25.146208)">0.12</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(257.243165 32.044333)">p=6.7e-02</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(337.690429 25.146208)">0.18</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(329.288164 32.044333)">p=1.4e-03</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(408.65328 25.146208)">-0.36</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(401.333163 32.044333)">p=4.4e-04</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(49.510435 67.249315)">0.20</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(41.108169 74.14744)">p=6.9e-04</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(120.473285 67.249315)">-0.18</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(113.153168 74.14744)">p=5.4e-01</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(193.600432 67.249315)">0.03</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(185.198166 74.14744)">p=1.3e-01</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(264.563282 67.249315)">-0.36</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(257.243165 74.14744)">p=2.0e-01</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(337.690429 67.249315)">0.69</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(329.288164 74.14744)">p=1.3e-01</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(408.65328 67.249315)">-0.31</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(401.333163 74.14744)">p=1.5e-04</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(48.428286 109.352423)">-0.70</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(41.108169 116.250548)">p=1.6e-02</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(121.555433 109.352423)">0.72</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(113.153168 116.250548)">p=3.4e-01</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(193.600432 109.352423)">0.32</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(185.198166 116.250548)">p=2.2e-03</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(264.563282 109.352423)">-0.58</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(257.243165 116.250548)">p=1.3e-02</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(336.608281 109.352423)">-0.78</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(329.288164 116.250548)">p=3.7e-04</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(408.65328 109.352423)">-0.43</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(401.333163 116.250548)">p=7.1e-02</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(48.428286 151.45553)">-0.69</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(41.108169 158.353655)">p=1.1e-02</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(121.555433 151.45553)">0.31</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(113.153168 158.353655)">p=2.5e-02</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(193.600432 151.45553)">0.50</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(185.198166 158.353655)">p=3.0e-04</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(265.645431 151.45553)">0.62</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(257.243165 158.353655)">p=1.4e-03</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(336.608281 151.45553)">-0.74</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(329.288164 158.353655)">p=7.8e-01</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(409.735428 151.45553)">0.48</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(401.333163 158.353655)">p=4.2e-04</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(48.428286 193.558638)">-0.56</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(41.108169 200.456763)">p=1.2e-02</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(120.473285 193.558638)">-0.58</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(113.153168 200.456763)">p=6.7e-03</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(193.600432 193.558638)">0.72</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(185.198166 200.456763)">p=6.4e-01</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(265.645431 193.558638)">0.10</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(257.243165 200.456763)">p=6.8e-01</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(336.608281 193.558638)">-0.07</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(329.288164 200.456763)">p=2.9e-01</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(408.65328 193.558638)">-0.03</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(401.333163 200.456763)">p=1.4e-02</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(49.510435 235.661745)">0.24</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(41.108169 242.55987)">p=2.4e-01</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(121.555433 235.661745)">0.73</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(113.153168 242.55987)">p=2.7e-01</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(193.600432 235.661745)">0.53</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #20242a" transform="translate(185.198166 242.55987)">p=6.7e-02</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(265.645431 235.661745)">0.64</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(257.243165 242.55987)">p=1.3e-04</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(336.608281 235.661745)">-0.73</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(329.288164 242.55987)">p=1.0e-03</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(409.735428 235.661745)">0.78</text>
+    <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; fill: #ffffff" transform="translate(401.333163 242.55987)">p=2.7e-04</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 465.050832 258.48201 
+L 477.681764 258.48201 
+L 477.681764 5.863365 
+L 465.050832 5.863365 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAACMAAAK+CAYAAAAovqftAAAE5klEQVR4nO2d27FbMQwDIZiNpLlUlxaPlAakf2BmtwIPFyL18L1ef/7+OwrBCsIKYpaXUrCCmLWoTIEmB30cKwgriGE1dWgyTe8KlSkJ8CLABZoc9HGsIKwghtX0gHHwggBXVMYKYth2Vmgyp4M7E7TrVFRmrCCGPtOhaeUsJysIK4hhNT1gUJYEeCkGKwgriKHPdGhaOcvJCmIIcIUmc7xt0LRy2oyiKmMFMTS9BwzKFwS4ojJWEOOgeWAFMexnKjT92HY2aDKaGjT9cqaBwirjnNJYQVhBDJoeoKmiMlYQw9R+MD/OTQ0B/jG176CpojJWEMNqesA12gsCXFEZK4ihzzxAU0dlzOmgQdOP08EdNFVUxgpiWE0PuCzqCLAZBw2afmi6g6YXVKaiMlYQw3chKjSZcXCHQdkR4B+XRQ2aTJ+p0LQUgxXEcCldoenHOGjQZPpMh6alFKwghspUaPrl5FdRlbGCGE4HHZpWznKyghj2MyWallKwgrCCGKZ2hSazmu5QmZYAKwYrCCuI4SsrFZrMOLhDn3lBgCsqYwUx9JkKTT82V3cIcEeATYArNDnHkxWEFcTwxYwH9JmOAJvjbYOmlTMNlFUZKwcrCCuI4adMSjQpBisIK4hJ+jRWEEOAOzQpp9FYQVhBTNAlhKIqYwUxNL0HE5RfRWXGCmK4hajQtIKWkxWEFcQEWVJWZRxUGisIK4jhsqhDk3KwgrCCGJreAwLcEeAVtO+0grCCGPpMhaalHKwghgBXaFqMgwpNysEKwgpiaHoPuO3sCPDiKblBk4PmgRXE6BylYAVhBTE6WylYQVhBzEJTgybR9O7QZ1oCvJWCFYQVxNBnKjQtVtMd+kxHgMV+pkPTVgpWEFYQg6YHs+gzdwhwRWWsIEZiHDRoOmi6wjh4QYArKmMFMfSZEk1HKVhBDAGu0LTYzzRoEn2mQ9NWClYQQ2VKNB2lYAVhBTFM7Qf0mY4AazMor6CpojJWEHPOpxSsIIY+U6LpUwpWEFYQc5jaDZqEpjv0mY4AHwLcoElM7Q5NWylYQcwhwA2aRIArNB36TIGmQ9O7Q5/pCLAIcIOmw9Ru0CRW0x3GwQsCXFEZK4hhHFRoElP7zohH9oYAHwLcoElsO+/QgTsCzDVahSYxDho0HTTdmfPxqnKFAFdUxgpizsffNzVo2jS9K4yDFwS4ojJWEEOfqdC02QPfIcAdAT4EuELT5nTQoOnjdHCFcfCCAFdUxgpiOB08QFNJZT4GZYOmjaYGTR+ngwZNm9V0hXHwggBXVMYKYugzHZo+xsGV2QzKOwS4ojJWEMPbwQM68AsCXFEZK4jhFqJC0+Yp+Q7joCPAhwBXaPq4lC7QtFlNdwhwR4AP12gNmjZ9pkHTYWrfYdv5ggBXVMYKYnjiqdB0GAd3GAcvCHBFZawghtNBhabDWfsOg7IjwJtbiAZNh21nhabNE88VBmVHgDcBbtB0GAd36MAdAd70mQZN32E/U6Bp51hSVmU+KtOgadNnGjR9rKYKTcrxZAUxDMoKTR/joEOTYrCCsIIYmt4D+kxHgD/lYAVhBTEc4io0fUztO1SmI8Cb00GDpo8+06HpKAUriMn5Z2TKqowVxBDgCk07p80oqjJWEMPUfkCf6Qjwps80aPp4o7xDB+4IMLcQFZo+xsGdKE3/AcH2bg7ZrIiSAAAAAElFTkSuQmCC" id="image949f1a226c" transform="scale(1 -1) translate(0 -252.72)" x="465.12" y="-5.76" width="12.6" height="252.72"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_13">
+      <defs>
+       <path id="me3093f8b63" d="M 0 0 
+L 2.2 0 
+" style="stroke: #000000; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="258.48201" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="261.345135" transform="rotate(-0 483.381764 261.345135)">-1.00</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="226.904679" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="229.767804" transform="rotate(-0 483.381764 229.767804)">-0.75</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="195.327349" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="198.190474" transform="rotate(-0 483.381764 198.190474)">-0.50</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="163.750018" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="166.613143" transform="rotate(-0 483.381764 166.613143)">-0.25</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="132.172688" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="135.035813" transform="rotate(-0 483.381764 135.035813)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="100.595357" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="103.458482" transform="rotate(-0 483.381764 103.458482)">0.25</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="69.018026" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="71.881151" transform="rotate(-0 483.381764 71.881151)">0.50</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="37.440696" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="40.303821" transform="rotate(-0 483.381764 40.303821)">0.75</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#me3093f8b63" x="477.681764" y="5.863365" style="stroke: #000000; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start" x="483.381764" y="8.72649" transform="rotate(-0 483.381764 8.72649)">1.00</text>
+     </g>
+    </g>
+    <g id="text_58">
+     <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="512.893952" y="132.172688" transform="rotate(-90 512.893952 132.172688)">Module–trait correlation (r)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 465.050832 258.48201 
+L 471.366298 258.48201 
+L 477.681764 258.48201 
+L 477.681764 5.863365 
+L 471.366298 5.863365 
+L 465.050832 5.863365 
+L 465.050832 258.48201 
+z
+" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 6.5px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #556677" x="7.776" y="8.980259" transform="rotate(-0 7.776 8.980259)">DEMO · synthetic data · not clinical evidence</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe748957885">
+   <rect x="19.81274" y="5.863365" width="432.269992" height="252.618645"/>
+  </clipPath>
+ </defs>
+</svg>

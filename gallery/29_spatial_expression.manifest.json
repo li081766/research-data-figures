@@ -1,21 +1,28 @@
 {
-  "output_prefix": "29_spatial_expression",
+  "chart_id": "029",
+  "caption": "Spatial expression. Continuous values at spatial coordinates.",
+  "statistics": {
+    "demo": true,
+    "purpose": "Synthetic gallery data"
+  },
   "size": {
-    "width_mm": 88.9,
+    "width_mm": 119.89,
     "height_mm": 67.82,
     "mode": "gallery",
-    "width_in": 3.5000000000000004,
+    "width_in": 4.72007874015748,
     "height_in": 2.6700787401574804
   },
   "png_dpi": 600,
+  "source_rows": 500,
+  "input_rows": null,
   "inputs": [],
   "filters": {
     "purpose": "SYNTHETIC DEMO ONLY; not a scientific result"
   },
   "pdf_audit": {
-    "pdf": "29_spatial_expression.pdf",
+    "pdf": "gallery/29_spatial_expression.pdf",
     "pages": 1,
-    "text_characters": 133,
+    "text_characters": 145,
     "minimum_glyph_pt": 6.0,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],
@@ -31,5 +38,15 @@
     "non_outlined_text": true,
     "font_embedding_check": true,
     "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "29_spatial_expression.pdf",
+    ".svg": "29_spatial_expression.svg",
+    ".png": "29_spatial_expression.png",
+    ".source.tsv": "29_spatial_expression.source.tsv",
+    ".xlsx": "29_spatial_expression.xlsx",
+    ".py": "29_spatial_expression.py",
+    ".manifest.json": "29_spatial_expression.manifest.json"
   }
 }

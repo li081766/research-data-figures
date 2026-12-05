@@ -1,149 +1,1543 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scientific chart gallery · DEMO</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientific chart gallery · 216 DEMO</title><style>
 body{margin:0;background:#f4f6f8;color:#20242a;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif}
-header{padding:34px 5vw 20px;background:#333e50;color:white}header h1{margin:0 0 8px;font-size:26px}header p{margin:4px 0;color:#d5dde7;max-width:980px}
-main{padding:24px 4vw 50px}.note{background:#fff3df;border-left:4px solid #d97925;padding:12px 16px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}figure{margin:0;background:white;border:1px solid #dde3e9;border-radius:6px;overflow:hidden}
+header{padding:34px 5vw 20px;background:#333e50;color:white}header h1{margin:0 0 8px;font-size:26px}
+header p{margin:4px 0;color:#d5dde7;max-width:1000px}main{padding:24px 4vw 50px}
+.note{background:#fff3df;border-left:4px solid #d97925;padding:12px 16px;margin-bottom:18px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}input,select{font:inherit;padding:8px 10px;border:1px solid #ccd4dc;border-radius:4px;background:white}
+input{min-width:280px}.count{align-self:center;color:#556170}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+figure{margin:0;background:white;border:1px solid #dde3e9;border-radius:6px;overflow:hidden}
 figure>a{display:block;background:white;padding:10px;text-align:center}figure img{max-width:100%;height:250px;object-fit:contain}
-figcaption{padding:0 14px 14px}figcaption b{display:block;font-size:14px}figcaption span{display:block;color:#566170;margin-top:4px}figcaption small{display:block;color:#7a8491;margin-top:8px;word-break:break-all}
-.links{display:flex;gap:12px;margin-top:8px}.links a{color:#3b6fb6;text-decoration:none;font-weight:600}
-</style></head><body><header><h1>Scientific chart gallery</h1><p>45 chart examples · Nature single/double-column sizes · editable PDF/SVG · 600 dpi PNG · source data</p>
+figcaption{padding:0 14px 14px}figcaption b{display:block;font-size:14px}figcaption span{display:block;color:#566170;margin-top:4px}
+figcaption small{display:block;color:#7a8491;margin-top:8px;word-break:break-word}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.links a{color:#3b6fb6;text-decoration:none;font-weight:600}
+</style></head><body><header><h1>Scientific chart gallery</h1>
+<p>216 chart examples · standard 120/183 mm or Nature 89/183 mm · editable PDF/SVG · 600 dpi PNG · Excel + Python + plotted TSV</p>
 <p>All examples use deterministic synthetic data solely to demonstrate chart grammar and layout.</p></header><main>
-<div class="note"><b>DEMO only.</b> 数值、分组、地图区域、图像与流程均为示意，不是真实实验结果。点击图片查看原图；PDF 文本保留为可编辑对象。</div>
+<div class="note"><b>DEMO only.</b> 数值、分组、地图区域、图像与流程均为示意，不是真实实验结果。真实任务请提供自己的数据并先完成数据审计。</div>
 <p><a href="gallery_contact_sheet.jpg"><img src="gallery_contact_sheet.jpg" alt="All chart contact sheet" style="width:100%;height:auto;border:1px solid #dde3e9;background:white"></a></p>
-<div class="grid"><figure><a href="01_distribution_histogram.png"><img src="01_distribution_histogram.png" alt="Histogram + KDE + rug" loading="lazy"></a>
-<figcaption><b>01 · Histogram + KDE + rug</b><span>查看单变量分布、偏态和离群值。</span>
-<small>01_distribution_histogram · QA PASS</small>
-<span class="links"><a href="01_distribution_histogram.pdf">PDF</a><a href="01_distribution_histogram.png">PNG</a><a href="01_distribution_histogram.svg">SVG</a><a href="01_distribution_histogram.source.tsv">data</a></span></figcaption></figure><figure><a href="02_distribution_ecdf.png"><img src="02_distribution_ecdf.png" alt="ECDF 累积分布" loading="lazy"></a>
-<figcaption><b>02 · ECDF 累积分布</b><span>比较两组完整分布，不依赖直方图分箱。</span>
-<small>02_distribution_ecdf · QA PASS</small>
-<span class="links"><a href="02_distribution_ecdf.pdf">PDF</a><a href="02_distribution_ecdf.png">PNG</a><a href="02_distribution_ecdf.svg">SVG</a><a href="02_distribution_ecdf.source.tsv">data</a></span></figcaption></figure><figure><a href="03_comparison_jitter_box.png"><img src="03_comparison_jitter_box.png" alt="Jitter + boxplot" loading="lazy"></a>
-<figcaption><b>03 · Jitter + boxplot</b><span>同时展示原始点、中位数、IQR 与离群趋势。</span>
-<small>03_comparison_jitter_box · QA PASS</small>
-<span class="links"><a href="03_comparison_jitter_box.pdf">PDF</a><a href="03_comparison_jitter_box.png">PNG</a><a href="03_comparison_jitter_box.svg">SVG</a><a href="03_comparison_jitter_box.source.tsv">data</a></span></figcaption></figure><figure><a href="04_comparison_paired_slope.png"><img src="04_comparison_paired_slope.png" alt="Paired slope" loading="lazy"></a>
-<figcaption><b>04 · Paired slope</b><span>展示同一对象干预前后的配对变化。</span>
-<small>04_comparison_paired_slope · QA PASS</small>
-<span class="links"><a href="04_comparison_paired_slope.pdf">PDF</a><a href="04_comparison_paired_slope.png">PNG</a><a href="04_comparison_paired_slope.svg">SVG</a><a href="04_comparison_paired_slope.source.tsv">data</a></span></figcaption></figure><figure><a href="05_trend_dose_response.png"><img src="05_trend_dose_response.png" alt="Dose response" loading="lazy"></a>
-<figcaption><b>05 · Dose response</b><span>剂量或有序梯度上的均值与 SD。</span>
-<small>05_trend_dose_response · QA PASS</small>
-<span class="links"><a href="05_trend_dose_response.pdf">PDF</a><a href="05_trend_dose_response.png">PNG</a><a href="05_trend_dose_response.svg">SVG</a><a href="05_trend_dose_response.source.tsv">data</a></span></figcaption></figure><figure><a href="06_correlation_scatter_regression.png"><img src="06_correlation_scatter_regression.png" alt="Scatter + regression CI" loading="lazy"></a>
-<figcaption><b>06 · Scatter + regression CI</b><span>连续变量关系、线性拟合与均值置信区间。</span>
-<small>06_correlation_scatter_regression · QA PASS</small>
-<span class="links"><a href="06_correlation_scatter_regression.pdf">PDF</a><a href="06_correlation_scatter_regression.png">PNG</a><a href="06_correlation_scatter_regression.svg">SVG</a><a href="06_correlation_scatter_regression.source.tsv">data</a></span></figcaption></figure><figure><a href="07_multivariate_correlation_heatmap.png"><img src="07_multivariate_correlation_heatmap.png" alt="Correlation heatmap" loading="lazy"></a>
-<figcaption><b>07 · Correlation heatmap</b><span>多变量 Spearman 相关矩阵与数值。</span>
-<small>07_multivariate_correlation_heatmap · QA PASS</small>
-<span class="links"><a href="07_multivariate_correlation_heatmap.pdf">PDF</a><a href="07_multivariate_correlation_heatmap.png">PNG</a><a href="07_multivariate_correlation_heatmap.svg">SVG</a><a href="07_multivariate_correlation_heatmap.source.tsv">data</a></span></figcaption></figure><figure><a href="08_multivariate_pca.png"><img src="08_multivariate_pca.png" alt="PCA scatter" loading="lazy"></a>
-<figcaption><b>08 · PCA scatter</b><span>样本降维、分组与方差解释。</span>
-<small>08_multivariate_pca · QA PASS</small>
-<span class="links"><a href="08_multivariate_pca.pdf">PDF</a><a href="08_multivariate_pca.png">PNG</a><a href="08_multivariate_pca.svg">SVG</a><a href="08_multivariate_pca.source.tsv">data</a></span></figcaption></figure><figure><a href="09_multivariate_heatmap.png"><img src="09_multivariate_heatmap.png" alt="Feature heatmap" loading="lazy"></a>
-<figcaption><b>09 · Feature heatmap</b><span>特征 × 样本矩阵、Z-score 与色条。</span>
-<small>09_multivariate_heatmap · QA PASS</small>
-<span class="links"><a href="09_multivariate_heatmap.pdf">PDF</a><a href="09_multivariate_heatmap.png">PNG</a><a href="09_multivariate_heatmap.svg">SVG</a><a href="09_multivariate_heatmap.source.tsv">data</a></span></figcaption></figure><figure><a href="10_multivariate_pairplot.png"><img src="10_multivariate_pairplot.png" alt="Pair plot" loading="lazy"></a>
-<figcaption><b>10 · Pair plot</b><span>多变量两两关系及单变量分布。</span>
-<small>10_multivariate_pairplot · QA PASS</small>
-<span class="links"><a href="10_multivariate_pairplot.pdf">PDF</a><a href="10_multivariate_pairplot.png">PNG</a><a href="10_multivariate_pairplot.svg">SVG</a><a href="10_multivariate_pairplot.source.tsv">data</a></span></figcaption></figure><figure><a href="11_composition_stacked_proportion.png"><img src="11_composition_stacked_proportion.png" alt="Stacked proportion" loading="lazy"></a>
-<figcaption><b>11 · Stacked proportion</b><span>各组的构成比例，总和固定为 1。</span>
-<small>11_composition_stacked_proportion · QA PASS</small>
-<span class="links"><a href="11_composition_stacked_proportion.pdf">PDF</a><a href="11_composition_stacked_proportion.png">PNG</a><a href="11_composition_stacked_proportion.svg">SVG</a><a href="11_composition_stacked_proportion.source.tsv">data</a></span></figcaption></figure><figure><a href="12_composition_waffle.png"><img src="12_composition_waffle.png" alt="Waffle chart" loading="lazy"></a>
-<figcaption><b>12 · Waffle chart</b><span>100 格比例图，适合少量类别。</span>
-<small>12_composition_waffle · QA PASS</small>
-<span class="links"><a href="12_composition_waffle.pdf">PDF</a><a href="12_composition_waffle.png">PNG</a><a href="12_composition_waffle.svg">SVG</a><a href="12_composition_waffle.source.tsv">data</a></span></figcaption></figure><figure><a href="13_ranking_lollipop.png"><img src="13_ranking_lollipop.png" alt="Ranking lollipop" loading="lazy"></a>
-<figcaption><b>13 · Ranking lollipop</b><span>有序条目的得分排名，避免厚重柱体。</span>
-<small>13_ranking_lollipop · QA PASS</small>
-<span class="links"><a href="13_ranking_lollipop.pdf">PDF</a><a href="13_ranking_lollipop.png">PNG</a><a href="13_ranking_lollipop.svg">SVG</a><a href="13_ranking_lollipop.source.tsv">data</a></span></figcaption></figure><figure><a href="14_uncertainty_forest_plot.png"><img src="14_uncertainty_forest_plot.png" alt="Forest + CI" loading="lazy"></a>
-<figcaption><b>14 · Forest + CI</b><span>多个效应值及 95% 置信区间。</span>
-<small>14_uncertainty_forest_plot · QA PASS</small>
-<span class="links"><a href="14_uncertainty_forest_plot.pdf">PDF</a><a href="14_uncertainty_forest_plot.png">PNG</a><a href="14_uncertainty_forest_plot.svg">SVG</a><a href="14_uncertainty_forest_plot.source.tsv">data</a></span></figcaption></figure><figure><a href="15_prediction_calibration.png"><img src="15_prediction_calibration.png" alt="Calibration curve" loading="lazy"></a>
-<figcaption><b>15 · Calibration curve</b><span>预测概率与实际发生比例的一致性。</span>
-<small>15_prediction_calibration · QA PASS</small>
-<span class="links"><a href="15_prediction_calibration.pdf">PDF</a><a href="15_prediction_calibration.png">PNG</a><a href="15_prediction_calibration.svg">SVG</a><a href="15_prediction_calibration.source.tsv">data</a></span></figcaption></figure><figure><a href="16_prediction_roc.png"><img src="16_prediction_roc.png" alt="ROC curve" loading="lazy"></a>
-<figcaption><b>16 · ROC curve</b><span>分类器排序能力；需同时报告样本与验证方案。</span>
-<small>16_prediction_roc · QA PASS</small>
-<span class="links"><a href="16_prediction_roc.pdf">PDF</a><a href="16_prediction_roc.png">PNG</a><a href="16_prediction_roc.svg">SVG</a><a href="16_prediction_roc.source.tsv">data</a></span></figcaption></figure><figure><a href="17_prediction_pr.png"><img src="17_prediction_pr.png" alt="Precision–recall curve" loading="lazy"></a>
-<figcaption><b>17 · Precision–recall curve</b><span>不平衡数据的精确率—召回率与患病率基线。</span>
-<small>17_prediction_pr · QA PASS</small>
-<span class="links"><a href="17_prediction_pr.pdf">PDF</a><a href="17_prediction_pr.png">PNG</a><a href="17_prediction_pr.svg">SVG</a><a href="17_prediction_pr.source.tsv">data</a></span></figcaption></figure><figure><a href="18_survival_kaplan_meier.png"><img src="18_survival_kaplan_meier.png" alt="Kaplan–Meier" loading="lazy"></a>
-<figcaption><b>18 · Kaplan–Meier</b><span>生存概率、时间轴与删失标记。</span>
-<small>18_survival_kaplan_meier · QA PASS</small>
-<span class="links"><a href="18_survival_kaplan_meier.pdf">PDF</a><a href="18_survival_kaplan_meier.png">PNG</a><a href="18_survival_kaplan_meier.svg">SVG</a><a href="18_survival_kaplan_meier.source.tsv">data</a></span></figcaption></figure><figure><a href="19_sets_venn.png"><img src="19_sets_venn.png" alt="Three-set Venn" loading="lazy"></a>
-<figcaption><b>19 · Three-set Venn</b><span>2–3 个集合的交集计数。</span>
-<small>19_sets_venn · QA PASS</small>
-<span class="links"><a href="19_sets_venn.pdf">PDF</a><a href="19_sets_venn.png">PNG</a><a href="19_sets_venn.svg">SVG</a><a href="19_sets_venn.source.tsv">data</a></span></figcaption></figure><figure><a href="20_sets_upset.png"><img src="20_sets_upset.png" alt="UpSet" loading="lazy"></a>
-<figcaption><b>20 · UpSet</b><span>多集合交集矩阵与交集大小。</span>
-<small>20_sets_upset · QA PASS</small>
-<span class="links"><a href="20_sets_upset.pdf">PDF</a><a href="20_sets_upset.png">PNG</a><a href="20_sets_upset.svg">SVG</a><a href="20_sets_upset.source.tsv">data</a></span></figcaption></figure><figure><a href="21_flow_sankey.png"><img src="21_flow_sankey.png" alt="Sankey / alluvial" loading="lazy"></a>
-<figcaption><b>21 · Sankey / alluvial</b><span>数量守恒的流向；本示例为结构示意。</span>
-<small>21_flow_sankey · QA PASS</small>
-<span class="links"><a href="21_flow_sankey.pdf">PDF</a><a href="21_flow_sankey.png">PNG</a><a href="21_flow_sankey.svg">SVG</a><a href="21_flow_sankey.source.tsv">data</a></span></figcaption></figure><figure><a href="22_time_series_ci.png"><img src="22_time_series_ci.png" alt="Time series + CI" loading="lazy"></a>
-<figcaption><b>22 · Time series + CI</b><span>连续时间点的均值和置信带。</span>
-<small>22_time_series_ci · QA PASS</small>
-<span class="links"><a href="22_time_series_ci.pdf">PDF</a><a href="22_time_series_ci.png">PNG</a><a href="22_time_series_ci.svg">SVG</a><a href="22_time_series_ci.source.tsv">data</a></span></figcaption></figure><figure><a href="23_signal_spectra.png"><img src="23_signal_spectra.png" alt="Offset spectra" loading="lazy"></a>
-<figcaption><b>23 · Offset spectra</b><span>多条光谱或信号轨迹及偏移。</span>
-<small>23_signal_spectra · QA PASS</small>
-<span class="links"><a href="23_signal_spectra.pdf">PDF</a><a href="23_signal_spectra.png">PNG</a><a href="23_signal_spectra.svg">SVG</a><a href="23_signal_spectra.source.tsv">data</a></span></figcaption></figure><figure><a href="24_signal_genomic_tracks.png"><img src="24_signal_genomic_tracks.png" alt="Genomic tracks" loading="lazy"></a>
-<figcaption><b>24 · Genomic tracks</b><span>共享坐标的覆盖度与区域注释。</span>
-<small>24_signal_genomic_tracks · QA PASS</small>
-<span class="links"><a href="24_signal_genomic_tracks.pdf">PDF</a><a href="24_signal_genomic_tracks.png">PNG</a><a href="24_signal_genomic_tracks.svg">SVG</a><a href="24_signal_genomic_tracks.source.tsv">data</a></span></figcaption></figure><figure><a href="25_spatial_choropleth_schematic.png"><img src="25_spatial_choropleth_schematic.png" alt="Choropleth schematic" loading="lazy"></a>
-<figcaption><b>25 · Choropleth schematic</b><span>按区域归一化的率；示例区域不是真实地图。</span>
-<small>25_spatial_choropleth_schematic · QA PASS</small>
-<span class="links"><a href="25_spatial_choropleth_schematic.pdf">PDF</a><a href="25_spatial_choropleth_schematic.png">PNG</a><a href="25_spatial_choropleth_schematic.svg">SVG</a><a href="25_spatial_choropleth_schematic.source.tsv">data</a></span></figcaption></figure><figure><a href="26_network_node_link.png"><img src="26_network_node_link.png" alt="Network node-link" loading="lazy"></a>
-<figcaption><b>26 · Network node-link</b><span>节点大小、颜色与连接关系。</span>
-<small>26_network_node_link · QA PASS</small>
-<span class="links"><a href="26_network_node_link.pdf">PDF</a><a href="26_network_node_link.png">PNG</a><a href="26_network_node_link.svg">SVG</a><a href="26_network_node_link.source.tsv">data</a></span></figcaption></figure><figure><a href="27_network_tree.png"><img src="27_network_tree.png" alt="Tree / phylogeny" loading="lazy"></a>
-<figcaption><b>27 · Tree / phylogeny</b><span>拓扑、标签与比例尺。</span>
-<small>27_network_tree · QA PASS</small>
-<span class="links"><a href="27_network_tree.pdf">PDF</a><a href="27_network_tree.png">PNG</a><a href="27_network_tree.svg">SVG</a><a href="27_network_tree.source.tsv">data</a></span></figcaption></figure><figure><a href="28_image_scale_bar.png"><img src="28_image_scale_bar.png" alt="Image + scale bar" loading="lazy"></a>
-<figcaption><b>28 · Image + scale bar</b><span>图像与真实尺度；示例为合成图像。</span>
-<small>28_image_scale_bar · QA PASS</small>
-<span class="links"><a href="28_image_scale_bar.pdf">PDF</a><a href="28_image_scale_bar.png">PNG</a><a href="28_image_scale_bar.svg">SVG</a><a href="28_image_scale_bar.source.tsv">data</a></span></figcaption></figure><figure><a href="29_spatial_expression.png"><img src="29_spatial_expression.png" alt="Spatial expression" loading="lazy"></a>
-<figcaption><b>29 · Spatial expression</b><span>保留空间坐标的连续值散点。</span>
-<small>29_spatial_expression · QA PASS</small>
-<span class="links"><a href="29_spatial_expression.pdf">PDF</a><a href="29_spatial_expression.png">PNG</a><a href="29_spatial_expression.svg">SVG</a><a href="29_spatial_expression.source.tsv">data</a></span></figcaption></figure><figure><a href="30_response_surface_contour.png"><img src="30_response_surface_contour.png" alt="Response surface contour" loading="lazy"></a>
-<figcaption><b>30 · Response surface contour</b><span>用二维等高线表达三维响应，印刷可读性优于 3D。</span>
-<small>30_response_surface_contour · QA PASS</small>
-<span class="links"><a href="30_response_surface_contour.pdf">PDF</a><a href="30_response_surface_contour.png">PNG</a><a href="30_response_surface_contour.svg">SVG</a><a href="30_response_surface_contour.source.tsv">data</a></span></figcaption></figure><figure><a href="31_conceptual_workflow.png"><img src="31_conceptual_workflow.png" alt="Conceptual workflow" loading="lazy"></a>
-<figcaption><b>31 · Conceptual workflow</b><span>输入—分析—验证流程及可选步骤。</span>
-<small>31_conceptual_workflow · QA PASS</small>
-<span class="links"><a href="31_conceptual_workflow.pdf">PDF</a><a href="31_conceptual_workflow.png">PNG</a><a href="31_conceptual_workflow.svg">SVG</a><a href="31_conceptual_workflow.source.tsv">data</a></span></figcaption></figure><figure><a href="32_multipanel_example.png"><img src="32_multipanel_example.png" alt="Multipanel figure" loading="lazy"></a>
-<figcaption><b>32 · Multipanel figure</b><span>a/b 面板、统一视觉系统与不同证据角色。</span>
-<small>32_multipanel_example · QA PASS</small>
-<span class="links"><a href="32_multipanel_example.pdf">PDF</a><a href="32_multipanel_example.png">PNG</a><a href="32_multipanel_example.svg">SVG</a><a href="32_multipanel_example.source.tsv">data</a></span></figcaption></figure><figure><a href="33_differential_volcano.png"><img src="33_differential_volcano.png" alt="Volcano" loading="lazy"></a>
-<figcaption><b>33 · Volcano</b><span>同时展示效应量与显著性；阈值和多重检验需在图注说明。</span>
-<small>33_differential_volcano · QA PASS</small>
-<span class="links"><a href="33_differential_volcano.pdf">PDF</a><a href="33_differential_volcano.png">PNG</a><a href="33_differential_volcano.svg">SVG</a><a href="33_differential_volcano.source.tsv">data</a></span></figcaption></figure><figure><a href="34_differential_manhattan.png"><img src="34_differential_manhattan.png" alt="Manhattan plot" loading="lazy"></a>
-<figcaption><b>34 · Manhattan plot</b><span>按基因组坐标展示位点关联信号；示例不代表真实染色体。</span>
-<small>34_differential_manhattan · QA PASS</small>
-<span class="links"><a href="34_differential_manhattan.pdf">PDF</a><a href="34_differential_manhattan.png">PNG</a><a href="34_differential_manhattan.svg">SVG</a><a href="34_differential_manhattan.source.tsv">data</a></span></figcaption></figure><figure><a href="35_singlecell_marker_dotplot.png"><img src="35_singlecell_marker_dotplot.png" alt="Marker dot plot" loading="lazy"></a>
-<figcaption><b>35 · Marker dot plot</b><span>颜色表示平均表达，点大小表示表达细胞比例。</span>
-<small>35_singlecell_marker_dotplot · QA PASS</small>
-<span class="links"><a href="35_singlecell_marker_dotplot.pdf">PDF</a><a href="35_singlecell_marker_dotplot.png">PNG</a><a href="35_singlecell_marker_dotplot.svg">SVG</a><a href="35_singlecell_marker_dotplot.source.tsv">data</a></span></figcaption></figure><figure><a href="36_genomics_oncoprint.png"><img src="36_genomics_oncoprint.png" alt="OncoPrint" loading="lazy"></a>
-<figcaption><b>36 · OncoPrint</b><span>样本 × 基因的变异类型矩阵及变异频率。</span>
-<small>36_genomics_oncoprint · QA PASS</small>
-<span class="links"><a href="36_genomics_oncoprint.pdf">PDF</a><a href="36_genomics_oncoprint.png">PNG</a><a href="36_genomics_oncoprint.svg">SVG</a><a href="36_genomics_oncoprint.source.tsv">data</a></span></figcaption></figure><figure><a href="37_composition_ternary.png"><img src="37_composition_ternary.png" alt="Ternary plot" loading="lazy"></a>
-<figcaption><b>37 · Ternary plot</b><span>三个组分的比例总和固定；适用于三元组成数据。</span>
-<small>37_composition_ternary · QA PASS</small>
-<span class="links"><a href="37_composition_ternary.pdf">PDF</a><a href="37_composition_ternary.png">PNG</a><a href="37_composition_ternary.svg">SVG</a><a href="37_composition_ternary.source.tsv">data</a></span></figcaption></figure><figure><a href="38_multivariate_radar.png"><img src="38_multivariate_radar.png" alt="Radar chart" loading="lazy"></a>
-<figcaption><b>38 · Radar chart</b><span>少量指标的多模型轮廓；指标量纲必须一致或已明确归一化。</span>
-<small>38_multivariate_radar · QA PASS</small>
-<span class="links"><a href="38_multivariate_radar.pdf">PDF</a><a href="38_multivariate_radar.png">PNG</a><a href="38_multivariate_radar.svg">SVG</a><a href="38_multivariate_radar.source.tsv">data</a></span></figcaption></figure><figure><a href="39_comparison_dumbbell.png"><img src="39_comparison_dumbbell.png" alt="Dumbbell chart" loading="lazy"></a>
-<figcaption><b>39 · Dumbbell chart</b><span>同一对象两个时间点或条件之间的变化。</span>
-<small>39_comparison_dumbbell · QA PASS</small>
-<span class="links"><a href="39_comparison_dumbbell.pdf">PDF</a><a href="39_comparison_dumbbell.png">PNG</a><a href="39_comparison_dumbbell.svg">SVG</a><a href="39_comparison_dumbbell.source.tsv">data</a></span></figcaption></figure><figure><a href="40_clinical_swimmer.png"><img src="40_clinical_swimmer.png" alt="Swimmer plot" loading="lazy"></a>
-<figcaption><b>40 · Swimmer plot</b><span>逐位患者的治疗/随访时间线与事件。</span>
-<small>40_clinical_swimmer · QA PASS</small>
-<span class="links"><a href="40_clinical_swimmer.pdf">PDF</a><a href="40_clinical_swimmer.png">PNG</a><a href="40_clinical_swimmer.svg">SVG</a><a href="40_clinical_swimmer.source.tsv">data</a></span></figcaption></figure><figure><a href="41_clinical_decision_curve.png"><img src="41_clinical_decision_curve.png" alt="Decision curve" loading="lazy"></a>
-<figcaption><b>41 · Decision curve</b><span>不同阈值概率下的临床净获益；需真实验证数据支持。</span>
-<small>41_clinical_decision_curve · QA PASS</small>
-<span class="links"><a href="41_clinical_decision_curve.pdf">PDF</a><a href="41_clinical_decision_curve.png">PNG</a><a href="41_clinical_decision_curve.svg">SVG</a><a href="41_clinical_decision_curve.source.tsv">data</a></span></figcaption></figure><figure><a href="42_clinical_waterfall.png"><img src="42_clinical_waterfall.png" alt="Waterfall plot" loading="lazy"></a>
-<figcaption><b>42 · Waterfall plot</b><span>逐对象变化百分比及缓解阈值；按变化排序。</span>
-<small>42_clinical_waterfall · QA PASS</small>
-<span class="links"><a href="42_clinical_waterfall.pdf">PDF</a><a href="42_clinical_waterfall.png">PNG</a><a href="42_clinical_waterfall.svg">SVG</a><a href="42_clinical_waterfall.source.tsv">data</a></span></figcaption></figure><figure><a href="43_singlecell_umap.png"><img src="43_singlecell_umap.png" alt="UMAP embedding" loading="lazy"></a>
-<figcaption><b>43 · UMAP embedding</b><span>低维邻域结构与细胞状态；需记录邻居数、距离和随机种子。</span>
-<small>43_singlecell_umap · QA PASS</small>
-<span class="links"><a href="43_singlecell_umap.pdf">PDF</a><a href="43_singlecell_umap.png">PNG</a><a href="43_singlecell_umap.svg">SVG</a><a href="43_singlecell_umap.source.tsv">data</a></span></figcaption></figure><figure><a href="44_differential_effect_comparison.png"><img src="44_differential_effect_comparison.png" alt="Dual-condition log2FC" loading="lazy"></a>
-<figcaption><b>44 · Dual-condition log2FC</b><span>比较两个条件的效应一致性，区分共享与条件特异变化。</span>
-<small>44_differential_effect_comparison · QA PASS</small>
-<span class="links"><a href="44_differential_effect_comparison.pdf">PDF</a><a href="44_differential_effect_comparison.png">PNG</a><a href="44_differential_effect_comparison.svg">SVG</a><a href="44_differential_effect_comparison.source.tsv">data</a></span></figcaption></figure><figure><a href="45_enrichment_grouped_bubble.png"><img src="45_enrichment_grouped_bubble.png" alt="Grouped enrichment bubble" loading="lazy"></a>
-<figcaption><b>45 · Grouped enrichment bubble</b><span>多组通路富集的显著性、效应或基因数比较。</span>
-<small>45_enrichment_grouped_bubble · QA PASS</small>
-<span class="links"><a href="45_enrichment_grouped_bubble.pdf">PDF</a><a href="45_enrichment_grouped_bubble.png">PNG</a><a href="45_enrichment_grouped_bubble.svg">SVG</a><a href="45_enrichment_grouped_bubble.source.tsv">data</a></span></figcaption></figure></div></main></body></html>
+<div class="controls"><input id="q" type="search" placeholder="Search number, chart or use case" aria-label="Search charts">
+<select id="group" aria-label="Filter group"><option value="">All groups</option><option value="distribution">分布与比较</option><option value="relationship">趋势与关系</option><option value="multivariate">多元与矩阵</option><option value="composition">组成与排名</option><option value="prediction">不确定性与预测</option><option value="clinical">临床与生存</option><option value="sets_flow">集合与流向</option><option value="omics">差异、单细胞与组学</option><option value="time_signal">时间与信号</option><option value="spatial_network">空间与网络</option><option value="concept">概念、流程与复合图</option></select>
+<span class="count" id="count">216 charts</span></div>
+<div class="grid" id="grid"><figure data-group="distribution" data-search="001 Histogram + KDE + rug Univariate distribution, skew and outliers.">
+<a href="01_distribution_histogram.png"><img src="01_distribution_histogram.png" alt="Histogram + KDE + rug" loading="lazy"></a>
+<figcaption><b>001 · Histogram + KDE + rug</b><span>Univariate distribution, skew and outliers.</span>
+<small>分布与比较 · column: value · QA PASS</small>
+<span class="links"><a href="01_distribution_histogram.pdf">PDF</a><a href="01_distribution_histogram.png">PNG</a>
+<a href="01_distribution_histogram.svg">SVG</a><a href="01_distribution_histogram.xlsx">Excel</a>
+<a href="01_distribution_histogram.py">Python</a><a href="01_distribution_histogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="002 ECDF Complete distributions without histogram bins.">
+<a href="02_distribution_ecdf.png"><img src="02_distribution_ecdf.png" alt="ECDF" loading="lazy"></a>
+<figcaption><b>002 · ECDF</b><span>Complete distributions without histogram bins.</span>
+<small>分布与比较 · long: group,value · QA PASS</small>
+<span class="links"><a href="02_distribution_ecdf.pdf">PDF</a><a href="02_distribution_ecdf.png">PNG</a>
+<a href="02_distribution_ecdf.svg">SVG</a><a href="02_distribution_ecdf.xlsx">Excel</a>
+<a href="02_distribution_ecdf.py">Python</a><a href="02_distribution_ecdf.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="003 Jitter + boxplot Raw observations, median and IQR by group.">
+<a href="03_comparison_jitter_box.png"><img src="03_comparison_jitter_box.png" alt="Jitter + boxplot" loading="lazy"></a>
+<figcaption><b>003 · Jitter + boxplot</b><span>Raw observations, median and IQR by group.</span>
+<small>分布与比较 · long: group,value · QA PASS</small>
+<span class="links"><a href="03_comparison_jitter_box.pdf">PDF</a><a href="03_comparison_jitter_box.png">PNG</a>
+<a href="03_comparison_jitter_box.svg">SVG</a><a href="03_comparison_jitter_box.xlsx">Excel</a>
+<a href="03_comparison_jitter_box.py">Python</a><a href="03_comparison_jitter_box.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="004 Paired slope Within-subject before/after changes.">
+<a href="04_comparison_paired_slope.png"><img src="04_comparison_paired_slope.png" alt="Paired slope" loading="lazy"></a>
+<figcaption><b>004 · Paired slope</b><span>Within-subject before/after changes.</span>
+<small>分布与比较 · wide: id,before,after · QA PASS</small>
+<span class="links"><a href="04_comparison_paired_slope.pdf">PDF</a><a href="04_comparison_paired_slope.png">PNG</a>
+<a href="04_comparison_paired_slope.svg">SVG</a><a href="04_comparison_paired_slope.xlsx">Excel</a>
+<a href="04_comparison_paired_slope.py">Python</a><a href="04_comparison_paired_slope.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="005 Dose response Mean and SD across ordered doses.">
+<a href="05_trend_dose_response.png"><img src="05_trend_dose_response.png" alt="Dose response" loading="lazy"></a>
+<figcaption><b>005 · Dose response</b><span>Mean and SD across ordered doses.</span>
+<small>趋势与关系 · dose,mean,sd · QA PASS</small>
+<span class="links"><a href="05_trend_dose_response.pdf">PDF</a><a href="05_trend_dose_response.png">PNG</a>
+<a href="05_trend_dose_response.svg">SVG</a><a href="05_trend_dose_response.xlsx">Excel</a>
+<a href="05_trend_dose_response.py">Python</a><a href="05_trend_dose_response.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="006 Scatter + regression CI Linear association and mean-response confidence band.">
+<a href="06_correlation_scatter_regression.png"><img src="06_correlation_scatter_regression.png" alt="Scatter + regression CI" loading="lazy"></a>
+<figcaption><b>006 · Scatter + regression CI</b><span>Linear association and mean-response confidence band.</span>
+<small>趋势与关系 · x,y · QA PASS</small>
+<span class="links"><a href="06_correlation_scatter_regression.pdf">PDF</a><a href="06_correlation_scatter_regression.png">PNG</a>
+<a href="06_correlation_scatter_regression.svg">SVG</a><a href="06_correlation_scatter_regression.xlsx">Excel</a>
+<a href="06_correlation_scatter_regression.py">Python</a><a href="06_correlation_scatter_regression.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="007 Correlation heatmap Pairwise Spearman correlations.">
+<a href="07_multivariate_correlation_heatmap.png"><img src="07_multivariate_correlation_heatmap.png" alt="Correlation heatmap" loading="lazy"></a>
+<figcaption><b>007 · Correlation heatmap</b><span>Pairwise Spearman correlations.</span>
+<small>多元与矩阵 · wide: variables x samples · QA PASS</small>
+<span class="links"><a href="07_multivariate_correlation_heatmap.pdf">PDF</a><a href="07_multivariate_correlation_heatmap.png">PNG</a>
+<a href="07_multivariate_correlation_heatmap.svg">SVG</a><a href="07_multivariate_correlation_heatmap.xlsx">Excel</a>
+<a href="07_multivariate_correlation_heatmap.py">Python</a><a href="07_multivariate_correlation_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="008 PCA scatter Sample scores and group separation.">
+<a href="08_multivariate_pca.png"><img src="08_multivariate_pca.png" alt="PCA scatter" loading="lazy"></a>
+<figcaption><b>008 · PCA scatter</b><span>Sample scores and group separation.</span>
+<small>多元与矩阵 · PC1,PC2,group · QA PASS</small>
+<span class="links"><a href="08_multivariate_pca.pdf">PDF</a><a href="08_multivariate_pca.png">PNG</a>
+<a href="08_multivariate_pca.svg">SVG</a><a href="08_multivariate_pca.xlsx">Excel</a>
+<a href="08_multivariate_pca.py">Python</a><a href="08_multivariate_pca.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="009 Feature heatmap Feature-by-sample matrix with colour scale.">
+<a href="09_multivariate_heatmap.png"><img src="09_multivariate_heatmap.png" alt="Feature heatmap" loading="lazy"></a>
+<figcaption><b>009 · Feature heatmap</b><span>Feature-by-sample matrix with colour scale.</span>
+<small>多元与矩阵 · wide: features x samples · QA PASS</small>
+<span class="links"><a href="09_multivariate_heatmap.pdf">PDF</a><a href="09_multivariate_heatmap.png">PNG</a>
+<a href="09_multivariate_heatmap.svg">SVG</a><a href="09_multivariate_heatmap.xlsx">Excel</a>
+<a href="09_multivariate_heatmap.py">Python</a><a href="09_multivariate_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="010 Pair plot Pairwise relationships and marginal distributions.">
+<a href="10_multivariate_pairplot.png"><img src="10_multivariate_pairplot.png" alt="Pair plot" loading="lazy"></a>
+<figcaption><b>010 · Pair plot</b><span>Pairwise relationships and marginal distributions.</span>
+<small>多元与矩阵 · wide numeric columns · QA PASS</small>
+<span class="links"><a href="10_multivariate_pairplot.pdf">PDF</a><a href="10_multivariate_pairplot.png">PNG</a>
+<a href="10_multivariate_pairplot.svg">SVG</a><a href="10_multivariate_pairplot.xlsx">Excel</a>
+<a href="10_multivariate_pairplot.py">Python</a><a href="10_multivariate_pairplot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="011 Stacked proportion Composition totals normalized to one.">
+<a href="11_composition_stacked_proportion.png"><img src="11_composition_stacked_proportion.png" alt="Stacked proportion" loading="lazy"></a>
+<figcaption><b>011 · Stacked proportion</b><span>Composition totals normalized to one.</span>
+<small>组成与排名 · group,category,proportion · QA PASS</small>
+<span class="links"><a href="11_composition_stacked_proportion.pdf">PDF</a><a href="11_composition_stacked_proportion.png">PNG</a>
+<a href="11_composition_stacked_proportion.svg">SVG</a><a href="11_composition_stacked_proportion.xlsx">Excel</a>
+<a href="11_composition_stacked_proportion.py">Python</a><a href="11_composition_stacked_proportion.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="012 Waffle chart Part-to-whole encoding on a 100-cell grid.">
+<a href="12_composition_waffle.png"><img src="12_composition_waffle.png" alt="Waffle chart" loading="lazy"></a>
+<figcaption><b>012 · Waffle chart</b><span>Part-to-whole encoding on a 100-cell grid.</span>
+<small>组成与排名 · category,count · QA PASS</small>
+<span class="links"><a href="12_composition_waffle.pdf">PDF</a><a href="12_composition_waffle.png">PNG</a>
+<a href="12_composition_waffle.svg">SVG</a><a href="12_composition_waffle.xlsx">Excel</a>
+<a href="12_composition_waffle.py">Python</a><a href="12_composition_waffle.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="013 Ranking lollipop Horizontal ordered scores.">
+<a href="13_ranking_lollipop.png"><img src="13_ranking_lollipop.png" alt="Ranking lollipop" loading="lazy"></a>
+<figcaption><b>013 · Ranking lollipop</b><span>Horizontal ordered scores.</span>
+<small>组成与排名 · label,value · QA PASS</small>
+<span class="links"><a href="13_ranking_lollipop.pdf">PDF</a><a href="13_ranking_lollipop.png">PNG</a>
+<a href="13_ranking_lollipop.svg">SVG</a><a href="13_ranking_lollipop.xlsx">Excel</a>
+<a href="13_ranking_lollipop.py">Python</a><a href="13_ranking_lollipop.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="014 Forest + CI Effect estimates and confidence intervals.">
+<a href="14_uncertainty_forest_plot.png"><img src="14_uncertainty_forest_plot.png" alt="Forest + CI" loading="lazy"></a>
+<figcaption><b>014 · Forest + CI</b><span>Effect estimates and confidence intervals.</span>
+<small>不确定性与预测 · label,estimate,low,high · QA PASS</small>
+<span class="links"><a href="14_uncertainty_forest_plot.pdf">PDF</a><a href="14_uncertainty_forest_plot.png">PNG</a>
+<a href="14_uncertainty_forest_plot.svg">SVG</a><a href="14_uncertainty_forest_plot.xlsx">Excel</a>
+<a href="14_uncertainty_forest_plot.py">Python</a><a href="14_uncertainty_forest_plot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="015 Calibration curve Observed event frequency against predicted probability.">
+<a href="15_prediction_calibration.png"><img src="15_prediction_calibration.png" alt="Calibration curve" loading="lazy"></a>
+<figcaption><b>015 · Calibration curve</b><span>Observed event frequency against predicted probability.</span>
+<small>不确定性与预测 · predicted,observed · QA PASS</small>
+<span class="links"><a href="15_prediction_calibration.pdf">PDF</a><a href="15_prediction_calibration.png">PNG</a>
+<a href="15_prediction_calibration.svg">SVG</a><a href="15_prediction_calibration.xlsx">Excel</a>
+<a href="15_prediction_calibration.py">Python</a><a href="15_prediction_calibration.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="016 ROC curve Classifier discrimination across thresholds.">
+<a href="16_prediction_roc.png"><img src="16_prediction_roc.png" alt="ROC curve" loading="lazy"></a>
+<figcaption><b>016 · ROC curve</b><span>Classifier discrimination across thresholds.</span>
+<small>不确定性与预测 · score,outcome · QA PASS</small>
+<span class="links"><a href="16_prediction_roc.pdf">PDF</a><a href="16_prediction_roc.png">PNG</a>
+<a href="16_prediction_roc.svg">SVG</a><a href="16_prediction_roc.xlsx">Excel</a>
+<a href="16_prediction_roc.py">Python</a><a href="16_prediction_roc.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="017 Precision-recall curve Precision and recall under class imbalance.">
+<a href="17_prediction_pr.png"><img src="17_prediction_pr.png" alt="Precision-recall curve" loading="lazy"></a>
+<figcaption><b>017 · Precision-recall curve</b><span>Precision and recall under class imbalance.</span>
+<small>不确定性与预测 · score,outcome · QA PASS</small>
+<span class="links"><a href="17_prediction_pr.pdf">PDF</a><a href="17_prediction_pr.png">PNG</a>
+<a href="17_prediction_pr.svg">SVG</a><a href="17_prediction_pr.xlsx">Excel</a>
+<a href="17_prediction_pr.py">Python</a><a href="17_prediction_pr.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="018 Kaplan-Meier Time-to-event probability and censoring.">
+<a href="18_survival_kaplan_meier.png"><img src="18_survival_kaplan_meier.png" alt="Kaplan-Meier" loading="lazy"></a>
+<figcaption><b>018 · Kaplan-Meier</b><span>Time-to-event probability and censoring.</span>
+<small>临床与生存 · time,event,group · QA PASS</small>
+<span class="links"><a href="18_survival_kaplan_meier.pdf">PDF</a><a href="18_survival_kaplan_meier.png">PNG</a>
+<a href="18_survival_kaplan_meier.svg">SVG</a><a href="18_survival_kaplan_meier.xlsx">Excel</a>
+<a href="18_survival_kaplan_meier.py">Python</a><a href="18_survival_kaplan_meier.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="019 Three-set Venn Intersections among two or three sets.">
+<a href="19_sets_venn.png"><img src="19_sets_venn.png" alt="Three-set Venn" loading="lazy"></a>
+<figcaption><b>019 · Three-set Venn</b><span>Intersections among two or three sets.</span>
+<small>集合与流向 · set,member · QA PASS</small>
+<span class="links"><a href="19_sets_venn.pdf">PDF</a><a href="19_sets_venn.png">PNG</a>
+<a href="19_sets_venn.svg">SVG</a><a href="19_sets_venn.xlsx">Excel</a>
+<a href="19_sets_venn.py">Python</a><a href="19_sets_venn.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="020 UpSet Intersection size, set size and membership matrix.">
+<a href="20_sets_upset.png"><img src="20_sets_upset.png" alt="UpSet" loading="lazy"></a>
+<figcaption><b>020 · UpSet</b><span>Intersection size, set size and membership matrix.</span>
+<small>集合与流向 · set,member or sets,count · QA PASS</small>
+<span class="links"><a href="20_sets_upset.pdf">PDF</a><a href="20_sets_upset.png">PNG</a>
+<a href="20_sets_upset.svg">SVG</a><a href="20_sets_upset.xlsx">Excel</a>
+<a href="20_sets_upset.py">Python</a><a href="20_sets_upset.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="021 Sankey / alluvial Quantity-conserving flows between stages.">
+<a href="21_flow_sankey.png"><img src="21_flow_sankey.png" alt="Sankey / alluvial" loading="lazy"></a>
+<figcaption><b>021 · Sankey / alluvial</b><span>Quantity-conserving flows between stages.</span>
+<small>集合与流向 · source,target,value · QA PASS</small>
+<span class="links"><a href="21_flow_sankey.pdf">PDF</a><a href="21_flow_sankey.png">PNG</a>
+<a href="21_flow_sankey.svg">SVG</a><a href="21_flow_sankey.xlsx">Excel</a>
+<a href="21_flow_sankey.py">Python</a><a href="21_flow_sankey.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="022 Time series + CI Mean trajectory and confidence band.">
+<a href="22_time_series_ci.png"><img src="22_time_series_ci.png" alt="Time series + CI" loading="lazy"></a>
+<figcaption><b>022 · Time series + CI</b><span>Mean trajectory and confidence band.</span>
+<small>时间与信号 · time,mean,low,high · QA PASS</small>
+<span class="links"><a href="22_time_series_ci.pdf">PDF</a><a href="22_time_series_ci.png">PNG</a>
+<a href="22_time_series_ci.svg">SVG</a><a href="22_time_series_ci.xlsx">Excel</a>
+<a href="22_time_series_ci.py">Python</a><a href="22_time_series_ci.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="023 Offset spectra Aligned traces with explicit offsets and scale.">
+<a href="23_signal_spectra.png"><img src="23_signal_spectra.png" alt="Offset spectra" loading="lazy"></a>
+<figcaption><b>023 · Offset spectra</b><span>Aligned traces with explicit offsets and scale.</span>
+<small>时间与信号 · x,value,group · QA PASS</small>
+<span class="links"><a href="23_signal_spectra.pdf">PDF</a><a href="23_signal_spectra.png">PNG</a>
+<a href="23_signal_spectra.svg">SVG</a><a href="23_signal_spectra.xlsx">Excel</a>
+<a href="23_signal_spectra.py">Python</a><a href="23_signal_spectra.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="024 Genomic tracks Shared genomic coordinates and annotation tracks.">
+<a href="24_signal_genomic_tracks.png"><img src="24_signal_genomic_tracks.png" alt="Genomic tracks" loading="lazy"></a>
+<figcaption><b>024 · Genomic tracks</b><span>Shared genomic coordinates and annotation tracks.</span>
+<small>差异、单细胞与组学 · position,value,sample · QA PASS</small>
+<span class="links"><a href="24_signal_genomic_tracks.pdf">PDF</a><a href="24_signal_genomic_tracks.png">PNG</a>
+<a href="24_signal_genomic_tracks.svg">SVG</a><a href="24_signal_genomic_tracks.xlsx">Excel</a>
+<a href="24_signal_genomic_tracks.py">Python</a><a href="24_signal_genomic_tracks.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="025 Choropleth schematic Normalized regional rates on abstract polygons.">
+<a href="25_spatial_choropleth_schematic.png"><img src="25_spatial_choropleth_schematic.png" alt="Choropleth schematic" loading="lazy"></a>
+<figcaption><b>025 · Choropleth schematic</b><span>Normalized regional rates on abstract polygons.</span>
+<small>空间与网络 · region,rate · QA PASS</small>
+<span class="links"><a href="25_spatial_choropleth_schematic.pdf">PDF</a><a href="25_spatial_choropleth_schematic.png">PNG</a>
+<a href="25_spatial_choropleth_schematic.svg">SVG</a><a href="25_spatial_choropleth_schematic.xlsx">Excel</a>
+<a href="25_spatial_choropleth_schematic.py">Python</a><a href="25_spatial_choropleth_schematic.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="026 Network node-link Nodes, edges and group encoding.">
+<a href="26_network_node_link.png"><img src="26_network_node_link.png" alt="Network node-link" loading="lazy"></a>
+<figcaption><b>026 · Network node-link</b><span>Nodes, edges and group encoding.</span>
+<small>空间与网络 · source,target,weight · QA PASS</small>
+<span class="links"><a href="26_network_node_link.pdf">PDF</a><a href="26_network_node_link.png">PNG</a>
+<a href="26_network_node_link.svg">SVG</a><a href="26_network_node_link.xlsx">Excel</a>
+<a href="26_network_node_link.py">Python</a><a href="26_network_node_link.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="027 Tree / phylogeny Hierarchical topology and scale bar.">
+<a href="27_network_tree.png"><img src="27_network_tree.png" alt="Tree / phylogeny" loading="lazy"></a>
+<figcaption><b>027 · Tree / phylogeny</b><span>Hierarchical topology and scale bar.</span>
+<small>空间与网络 · parent,child,length · QA PASS</small>
+<span class="links"><a href="27_network_tree.pdf">PDF</a><a href="27_network_tree.png">PNG</a>
+<a href="27_network_tree.svg">SVG</a><a href="27_network_tree.xlsx">Excel</a>
+<a href="27_network_tree.py">Python</a><a href="27_network_tree.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="028 Image + scale bar Image with physical scale reference.">
+<a href="28_image_scale_bar.png"><img src="28_image_scale_bar.png" alt="Image + scale bar" loading="lazy"></a>
+<figcaption><b>028 · Image + scale bar</b><span>Image with physical scale reference.</span>
+<small>空间与网络 · image array and scale_um · QA PASS</small>
+<span class="links"><a href="28_image_scale_bar.pdf">PDF</a><a href="28_image_scale_bar.png">PNG</a>
+<a href="28_image_scale_bar.svg">SVG</a><a href="28_image_scale_bar.xlsx">Excel</a>
+<a href="28_image_scale_bar.py">Python</a><a href="28_image_scale_bar.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="029 Spatial expression Continuous values at spatial coordinates.">
+<a href="29_spatial_expression.png"><img src="29_spatial_expression.png" alt="Spatial expression" loading="lazy"></a>
+<figcaption><b>029 · Spatial expression</b><span>Continuous values at spatial coordinates.</span>
+<small>空间与网络 · x,y,value · QA PASS</small>
+<span class="links"><a href="29_spatial_expression.pdf">PDF</a><a href="29_spatial_expression.png">PNG</a>
+<a href="29_spatial_expression.svg">SVG</a><a href="29_spatial_expression.xlsx">Excel</a>
+<a href="29_spatial_expression.py">Python</a><a href="29_spatial_expression.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="030 Response surface contour Three-dimensional response on a 2D contour map.">
+<a href="30_response_surface_contour.png"><img src="30_response_surface_contour.png" alt="Response surface contour" loading="lazy"></a>
+<figcaption><b>030 · Response surface contour</b><span>Three-dimensional response on a 2D contour map.</span>
+<small>趋势与关系 · x,y,z · QA PASS</small>
+<span class="links"><a href="30_response_surface_contour.pdf">PDF</a><a href="30_response_surface_contour.png">PNG</a>
+<a href="30_response_surface_contour.svg">SVG</a><a href="30_response_surface_contour.xlsx">Excel</a>
+<a href="30_response_surface_contour.py">Python</a><a href="30_response_surface_contour.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="031 Conceptual workflow Input, analysis and validation stages.">
+<a href="31_conceptual_workflow.png"><img src="31_conceptual_workflow.png" alt="Conceptual workflow" loading="lazy"></a>
+<figcaption><b>031 · Conceptual workflow</b><span>Input, analysis and validation stages.</span>
+<small>概念、流程与复合图 · stages and arrows · QA PASS</small>
+<span class="links"><a href="31_conceptual_workflow.pdf">PDF</a><a href="31_conceptual_workflow.png">PNG</a>
+<a href="31_conceptual_workflow.svg">SVG</a><a href="31_conceptual_workflow.xlsx">Excel</a>
+<a href="31_conceptual_workflow.py">Python</a><a href="31_conceptual_workflow.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="032 Multipanel figure Panels with distinct inferential roles.">
+<a href="32_multipanel_example.png"><img src="32_multipanel_example.png" alt="Multipanel figure" loading="lazy"></a>
+<figcaption><b>032 · Multipanel figure</b><span>Panels with distinct inferential roles.</span>
+<small>概念、流程与复合图 · panel-specific tables · QA PASS</small>
+<span class="links"><a href="32_multipanel_example.pdf">PDF</a><a href="32_multipanel_example.png">PNG</a>
+<a href="32_multipanel_example.svg">SVG</a><a href="32_multipanel_example.xlsx">Excel</a>
+<a href="32_multipanel_example.py">Python</a><a href="32_multipanel_example.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="033 Volcano Effect size and significance with thresholds.">
+<a href="33_differential_volcano.png"><img src="33_differential_volcano.png" alt="Volcano" loading="lazy"></a>
+<figcaption><b>033 · Volcano</b><span>Effect size and significance with thresholds.</span>
+<small>差异、单细胞与组学 · log2FC,pvalue · QA PASS</small>
+<span class="links"><a href="33_differential_volcano.pdf">PDF</a><a href="33_differential_volcano.png">PNG</a>
+<a href="33_differential_volcano.svg">SVG</a><a href="33_differential_volcano.xlsx">Excel</a>
+<a href="33_differential_volcano.py">Python</a><a href="33_differential_volcano.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="034 Manhattan plot Association signals along genomic coordinates.">
+<a href="34_differential_manhattan.png"><img src="34_differential_manhattan.png" alt="Manhattan plot" loading="lazy"></a>
+<figcaption><b>034 · Manhattan plot</b><span>Association signals along genomic coordinates.</span>
+<small>差异、单细胞与组学 · chrom,position,pvalue · QA PASS</small>
+<span class="links"><a href="34_differential_manhattan.pdf">PDF</a><a href="34_differential_manhattan.png">PNG</a>
+<a href="34_differential_manhattan.svg">SVG</a><a href="34_differential_manhattan.xlsx">Excel</a>
+<a href="34_differential_manhattan.py">Python</a><a href="34_differential_manhattan.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="035 Marker dot plot Mean expression and percent expressing cells.">
+<a href="35_singlecell_marker_dotplot.png"><img src="35_singlecell_marker_dotplot.png" alt="Marker dot plot" loading="lazy"></a>
+<figcaption><b>035 · Marker dot plot</b><span>Mean expression and percent expressing cells.</span>
+<small>差异、单细胞与组学 · gene,group,expression,percent · QA PASS</small>
+<span class="links"><a href="35_singlecell_marker_dotplot.pdf">PDF</a><a href="35_singlecell_marker_dotplot.png">PNG</a>
+<a href="35_singlecell_marker_dotplot.svg">SVG</a><a href="35_singlecell_marker_dotplot.xlsx">Excel</a>
+<a href="35_singlecell_marker_dotplot.py">Python</a><a href="35_singlecell_marker_dotplot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="036 OncoPrint Mutation types across samples and genes.">
+<a href="36_genomics_oncoprint.png"><img src="36_genomics_oncoprint.png" alt="OncoPrint" loading="lazy"></a>
+<figcaption><b>036 · OncoPrint</b><span>Mutation types across samples and genes.</span>
+<small>差异、单细胞与组学 · gene,sample,event · QA PASS</small>
+<span class="links"><a href="36_genomics_oncoprint.pdf">PDF</a><a href="36_genomics_oncoprint.png">PNG</a>
+<a href="36_genomics_oncoprint.svg">SVG</a><a href="36_genomics_oncoprint.xlsx">Excel</a>
+<a href="36_genomics_oncoprint.py">Python</a><a href="36_genomics_oncoprint.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="037 Ternary plot Three components summing to a constant.">
+<a href="37_composition_ternary.png"><img src="37_composition_ternary.png" alt="Ternary plot" loading="lazy"></a>
+<figcaption><b>037 · Ternary plot</b><span>Three components summing to a constant.</span>
+<small>组成与排名 · component1,component2,component3 · QA PASS</small>
+<span class="links"><a href="37_composition_ternary.pdf">PDF</a><a href="37_composition_ternary.png">PNG</a>
+<a href="37_composition_ternary.svg">SVG</a><a href="37_composition_ternary.xlsx">Excel</a>
+<a href="37_composition_ternary.py">Python</a><a href="37_composition_ternary.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="038 Radar chart Comparable metrics across a small number of models.">
+<a href="38_multivariate_radar.png"><img src="38_multivariate_radar.png" alt="Radar chart" loading="lazy"></a>
+<figcaption><b>038 · Radar chart</b><span>Comparable metrics across a small number of models.</span>
+<small>多元与矩阵 · metric,value,group · QA PASS</small>
+<span class="links"><a href="38_multivariate_radar.pdf">PDF</a><a href="38_multivariate_radar.png">PNG</a>
+<a href="38_multivariate_radar.svg">SVG</a><a href="38_multivariate_radar.xlsx">Excel</a>
+<a href="38_multivariate_radar.py">Python</a><a href="38_multivariate_radar.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="039 Dumbbell chart Two conditions per ranked item.">
+<a href="39_comparison_dumbbell.png"><img src="39_comparison_dumbbell.png" alt="Dumbbell chart" loading="lazy"></a>
+<figcaption><b>039 · Dumbbell chart</b><span>Two conditions per ranked item.</span>
+<small>分布与比较 · label,before,after · QA PASS</small>
+<span class="links"><a href="39_comparison_dumbbell.pdf">PDF</a><a href="39_comparison_dumbbell.png">PNG</a>
+<a href="39_comparison_dumbbell.svg">SVG</a><a href="39_comparison_dumbbell.xlsx">Excel</a>
+<a href="39_comparison_dumbbell.py">Python</a><a href="39_comparison_dumbbell.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="040 Swimmer plot Patient follow-up bars and event markers.">
+<a href="40_clinical_swimmer.png"><img src="40_clinical_swimmer.png" alt="Swimmer plot" loading="lazy"></a>
+<figcaption><b>040 · Swimmer plot</b><span>Patient follow-up bars and event markers.</span>
+<small>临床与生存 · id,start,end,event_time · QA PASS</small>
+<span class="links"><a href="40_clinical_swimmer.pdf">PDF</a><a href="40_clinical_swimmer.png">PNG</a>
+<a href="40_clinical_swimmer.svg">SVG</a><a href="40_clinical_swimmer.xlsx">Excel</a>
+<a href="40_clinical_swimmer.py">Python</a><a href="40_clinical_swimmer.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="041 Decision curve Net benefit across threshold probabilities.">
+<a href="41_clinical_decision_curve.png"><img src="41_clinical_decision_curve.png" alt="Decision curve" loading="lazy"></a>
+<figcaption><b>041 · Decision curve</b><span>Net benefit across threshold probabilities.</span>
+<small>不确定性与预测 · threshold,net_benefit · QA PASS</small>
+<span class="links"><a href="41_clinical_decision_curve.pdf">PDF</a><a href="41_clinical_decision_curve.png">PNG</a>
+<a href="41_clinical_decision_curve.svg">SVG</a><a href="41_clinical_decision_curve.xlsx">Excel</a>
+<a href="41_clinical_decision_curve.py">Python</a><a href="41_clinical_decision_curve.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="042 Waterfall plot Per-subject change sorted by magnitude.">
+<a href="42_clinical_waterfall.png"><img src="42_clinical_waterfall.png" alt="Waterfall plot" loading="lazy"></a>
+<figcaption><b>042 · Waterfall plot</b><span>Per-subject change sorted by magnitude.</span>
+<small>临床与生存 · id,change · QA PASS</small>
+<span class="links"><a href="42_clinical_waterfall.pdf">PDF</a><a href="42_clinical_waterfall.png">PNG</a>
+<a href="42_clinical_waterfall.svg">SVG</a><a href="42_clinical_waterfall.xlsx">Excel</a>
+<a href="42_clinical_waterfall.py">Python</a><a href="42_clinical_waterfall.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="043 UMAP embedding Low-dimensional cell neighborhoods.">
+<a href="43_singlecell_umap.png"><img src="43_singlecell_umap.png" alt="UMAP embedding" loading="lazy"></a>
+<figcaption><b>043 · UMAP embedding</b><span>Low-dimensional cell neighborhoods.</span>
+<small>差异、单细胞与组学 · UMAP1,UMAP2,group · QA PASS</small>
+<span class="links"><a href="43_singlecell_umap.pdf">PDF</a><a href="43_singlecell_umap.png">PNG</a>
+<a href="43_singlecell_umap.svg">SVG</a><a href="43_singlecell_umap.xlsx">Excel</a>
+<a href="43_singlecell_umap.py">Python</a><a href="43_singlecell_umap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="044 Dual-condition effect comparison Agreement and condition-specific effects.">
+<a href="44_differential_effect_comparison.png"><img src="44_differential_effect_comparison.png" alt="Dual-condition effect comparison" loading="lazy"></a>
+<figcaption><b>044 · Dual-condition effect comparison</b><span>Agreement and condition-specific effects.</span>
+<small>差异、单细胞与组学 · effect_A,effect_B · QA PASS</small>
+<span class="links"><a href="44_differential_effect_comparison.pdf">PDF</a><a href="44_differential_effect_comparison.png">PNG</a>
+<a href="44_differential_effect_comparison.svg">SVG</a><a href="44_differential_effect_comparison.xlsx">Excel</a>
+<a href="44_differential_effect_comparison.py">Python</a><a href="44_differential_effect_comparison.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="045 Grouped enrichment bubble Significance, effect and gene count across pathways.">
+<a href="45_enrichment_grouped_bubble.png"><img src="45_enrichment_grouped_bubble.png" alt="Grouped enrichment bubble" loading="lazy"></a>
+<figcaption><b>045 · Grouped enrichment bubble</b><span>Significance, effect and gene count across pathways.</span>
+<small>差异、单细胞与组学 · pathway,group,FDR,count · QA PASS</small>
+<span class="links"><a href="45_enrichment_grouped_bubble.pdf">PDF</a><a href="45_enrichment_grouped_bubble.png">PNG</a>
+<a href="45_enrichment_grouped_bubble.svg">SVG</a><a href="45_enrichment_grouped_bubble.xlsx">Excel</a>
+<a href="45_enrichment_grouped_bubble.py">Python</a><a href="45_enrichment_grouped_bubble.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="046 Raincloud plot Half density, box and raw points together.">
+<a href="046_comparison_raincloud.png"><img src="046_comparison_raincloud.png" alt="Raincloud plot" loading="lazy"></a>
+<figcaption><b>046 · Raincloud plot</b><span>Half density, box and raw points together.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="046_comparison_raincloud.pdf">PDF</a><a href="046_comparison_raincloud.png">PNG</a>
+<a href="046_comparison_raincloud.svg">SVG</a><a href="046_comparison_raincloud.xlsx">Excel</a>
+<a href="046_comparison_raincloud.py">Python</a><a href="046_comparison_raincloud.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="047 Violin + raw points Density and observations for adequate group sizes.">
+<a href="047_comparison_violin_points.png"><img src="047_comparison_violin_points.png" alt="Violin + raw points" loading="lazy"></a>
+<figcaption><b>047 · Violin + raw points</b><span>Density and observations for adequate group sizes.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="047_comparison_violin_points.pdf">PDF</a><a href="047_comparison_violin_points.png">PNG</a>
+<a href="047_comparison_violin_points.svg">SVG</a><a href="047_comparison_violin_points.xlsx">Excel</a>
+<a href="047_comparison_violin_points.py">Python</a><a href="047_comparison_violin_points.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="048 Boxen plot Quantile detail for larger samples.">
+<a href="048_comparison_boxen.png"><img src="048_comparison_boxen.png" alt="Boxen plot" loading="lazy"></a>
+<figcaption><b>048 · Boxen plot</b><span>Quantile detail for larger samples.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="048_comparison_boxen.pdf">PDF</a><a href="048_comparison_boxen.png">PNG</a>
+<a href="048_comparison_boxen.svg">SVG</a><a href="048_comparison_boxen.xlsx">Excel</a>
+<a href="048_comparison_boxen.py">Python</a><a href="048_comparison_boxen.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="049 Strip plot Raw observations with deterministic jitter.">
+<a href="049_comparison_strip.png"><img src="049_comparison_strip.png" alt="Strip plot" loading="lazy"></a>
+<figcaption><b>049 · Strip plot</b><span>Raw observations with deterministic jitter.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="049_comparison_strip.pdf">PDF</a><a href="049_comparison_strip.png">PNG</a>
+<a href="049_comparison_strip.svg">SVG</a><a href="049_comparison_strip.xlsx">Excel</a>
+<a href="049_comparison_strip.py">Python</a><a href="049_comparison_strip.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="050 Beeswarm plot Non-overlapping points for smaller groups.">
+<a href="050_comparison_swarm.png"><img src="050_comparison_swarm.png" alt="Beeswarm plot" loading="lazy"></a>
+<figcaption><b>050 · Beeswarm plot</b><span>Non-overlapping points for smaller groups.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="050_comparison_swarm.pdf">PDF</a><a href="050_comparison_swarm.png">PNG</a>
+<a href="050_comparison_swarm.svg">SVG</a><a href="050_comparison_swarm.xlsx">Excel</a>
+<a href="050_comparison_swarm.py">Python</a><a href="050_comparison_swarm.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="051 Ridgeline densities Aligned densities across many groups.">
+<a href="051_distribution_ridgeline.png"><img src="051_distribution_ridgeline.png" alt="Ridgeline densities" loading="lazy"></a>
+<figcaption><b>051 · Ridgeline densities</b><span>Aligned densities across many groups.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="051_distribution_ridgeline.pdf">PDF</a><a href="051_distribution_ridgeline.png">PNG</a>
+<a href="051_distribution_ridgeline.svg">SVG</a><a href="051_distribution_ridgeline.xlsx">Excel</a>
+<a href="051_distribution_ridgeline.py">Python</a><a href="051_distribution_ridgeline.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="052 Bar + raw points Group mean/interval without hiding observations.">
+<a href="052_comparison_bar_points.png"><img src="052_comparison_bar_points.png" alt="Bar + raw points" loading="lazy"></a>
+<figcaption><b>052 · Bar + raw points</b><span>Group mean/interval without hiding observations.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="052_comparison_bar_points.pdf">PDF</a><a href="052_comparison_bar_points.png">PNG</a>
+<a href="052_comparison_bar_points.svg">SVG</a><a href="052_comparison_bar_points.xlsx">Excel</a>
+<a href="052_comparison_bar_points.py">Python</a><a href="052_comparison_bar_points.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="053 Mean + 95% CI Precision of group means with raw sample size.">
+<a href="053_comparison_mean_ci.png"><img src="053_comparison_mean_ci.png" alt="Mean + 95% CI" loading="lazy"></a>
+<figcaption><b>053 · Mean + 95% CI</b><span>Precision of group means with raw sample size.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="053_comparison_mean_ci.pdf">PDF</a><a href="053_comparison_mean_ci.png">PNG</a>
+<a href="053_comparison_mean_ci.svg">SVG</a><a href="053_comparison_mean_ci.xlsx">Excel</a>
+<a href="053_comparison_mean_ci.py">Python</a><a href="053_comparison_mean_ci.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="054 Paired delta distribution Within-subject changes and zero reference.">
+<a href="054_paired_delta.png"><img src="054_paired_delta.png" alt="Paired delta distribution" loading="lazy"></a>
+<figcaption><b>054 · Paired delta distribution</b><span>Within-subject changes and zero reference.</span>
+<small>分布与比较 · id,before,after · QA not run</small>
+<span class="links"><a href="054_paired_delta.pdf">PDF</a><a href="054_paired_delta.png">PNG</a>
+<a href="054_paired_delta.svg">SVG</a><a href="054_paired_delta.xlsx">Excel</a>
+<a href="054_paired_delta.py">Python</a><a href="054_paired_delta.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="055 Repeated-measures interaction Two factors and paired trajectories.">
+<a href="055_repeated_measures_interaction.png"><img src="055_repeated_measures_interaction.png" alt="Repeated-measures interaction" loading="lazy"></a>
+<figcaption><b>055 · Repeated-measures interaction</b><span>Two factors and paired trajectories.</span>
+<small>趋势与关系 · id,time,group,value · QA not run</small>
+<span class="links"><a href="055_repeated_measures_interaction.pdf">PDF</a><a href="055_repeated_measures_interaction.png">PNG</a>
+<a href="055_repeated_measures_interaction.svg">SVG</a><a href="055_repeated_measures_interaction.xlsx">Excel</a>
+<a href="055_repeated_measures_interaction.py">Python</a><a href="055_repeated_measures_interaction.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="056 Split violin Two conditions within each category.">
+<a href="056_comparison_split_violin.png"><img src="056_comparison_split_violin.png" alt="Split violin" loading="lazy"></a>
+<figcaption><b>056 · Split violin</b><span>Two conditions within each category.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="056_comparison_split_violin.pdf">PDF</a><a href="056_comparison_split_violin.png">PNG</a>
+<a href="056_comparison_split_violin.svg">SVG</a><a href="056_comparison_split_violin.xlsx">Excel</a>
+<a href="056_comparison_split_violin.py">Python</a><a href="056_comparison_split_violin.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="057 Bland-Altman agreement Mean difference and limits of agreement.">
+<a href="057_agreement_bland_altman.png"><img src="057_agreement_bland_altman.png" alt="Bland-Altman agreement" loading="lazy"></a>
+<figcaption><b>057 · Bland-Altman agreement</b><span>Mean difference and limits of agreement.</span>
+<small>趋势与关系 · method1,method2 · QA not run</small>
+<span class="links"><a href="057_agreement_bland_altman.pdf">PDF</a><a href="057_agreement_bland_altman.png">PNG</a>
+<a href="057_agreement_bland_altman.svg">SVG</a><a href="057_agreement_bland_altman.xlsx">Excel</a>
+<a href="057_agreement_bland_altman.py">Python</a><a href="057_agreement_bland_altman.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="058 Normal Q-Q plot Distributional assessment against theoretical quantiles.">
+<a href="058_distribution_qq.png"><img src="058_distribution_qq.png" alt="Normal Q-Q plot" loading="lazy"></a>
+<figcaption><b>058 · Normal Q-Q plot</b><span>Distributional assessment against theoretical quantiles.</span>
+<small>趋势与关系 · value · QA not run</small>
+<span class="links"><a href="058_distribution_qq.pdf">PDF</a><a href="058_distribution_qq.png">PNG</a>
+<a href="058_distribution_qq.svg">SVG</a><a href="058_distribution_qq.xlsx">Excel</a>
+<a href="058_distribution_qq.py">Python</a><a href="058_distribution_qq.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="059 P-P plot Empirical versus theoretical cumulative probabilities.">
+<a href="059_distribution_pp.png"><img src="059_distribution_pp.png" alt="P-P plot" loading="lazy"></a>
+<figcaption><b>059 · P-P plot</b><span>Empirical versus theoretical cumulative probabilities.</span>
+<small>趋势与关系 · value · QA not run</small>
+<span class="links"><a href="059_distribution_pp.pdf">PDF</a><a href="059_distribution_pp.png">PNG</a>
+<a href="059_distribution_pp.svg">SVG</a><a href="059_distribution_pp.xlsx">Excel</a>
+<a href="059_distribution_pp.py">Python</a><a href="059_distribution_pp.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="060 Lag plot Dependence between consecutive observations.">
+<a href="060_time_lag_plot.png"><img src="060_time_lag_plot.png" alt="Lag plot" loading="lazy"></a>
+<figcaption><b>060 · Lag plot</b><span>Dependence between consecutive observations.</span>
+<small>时间与信号 · time,value · QA not run</small>
+<span class="links"><a href="060_time_lag_plot.pdf">PDF</a><a href="060_time_lag_plot.png">PNG</a>
+<a href="060_time_lag_plot.svg">SVG</a><a href="060_time_lag_plot.xlsx">Excel</a>
+<a href="060_time_lag_plot.py">Python</a><a href="060_time_lag_plot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="061 Autocorrelation function Serial correlation by lag with confidence bounds.">
+<a href="061_time_autocorrelation.png"><img src="061_time_autocorrelation.png" alt="Autocorrelation function" loading="lazy"></a>
+<figcaption><b>061 · Autocorrelation function</b><span>Serial correlation by lag with confidence bounds.</span>
+<small>时间与信号 · time,value · QA not run</small>
+<span class="links"><a href="061_time_autocorrelation.pdf">PDF</a><a href="061_time_autocorrelation.png">PNG</a>
+<a href="061_time_autocorrelation.svg">SVG</a><a href="061_time_autocorrelation.xlsx">Excel</a>
+<a href="061_time_autocorrelation.py">Python</a><a href="061_time_autocorrelation.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="062 Partial autocorrelation Lag dependence after intermediate lags.">
+<a href="062_time_partial_autocorrelation.png"><img src="062_time_partial_autocorrelation.png" alt="Partial autocorrelation" loading="lazy"></a>
+<figcaption><b>062 · Partial autocorrelation</b><span>Lag dependence after intermediate lags.</span>
+<small>时间与信号 · time,value · QA not run</small>
+<span class="links"><a href="062_time_partial_autocorrelation.pdf">PDF</a><a href="062_time_partial_autocorrelation.png">PNG</a>
+<a href="062_time_partial_autocorrelation.svg">SVG</a><a href="062_time_partial_autocorrelation.xlsx">Excel</a>
+<a href="062_time_partial_autocorrelation.py">Python</a><a href="062_time_partial_autocorrelation.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="063 LOWESS smooth Local trend without assuming linearity.">
+<a href="063_trend_lowess.png"><img src="063_trend_lowess.png" alt="LOWESS smooth" loading="lazy"></a>
+<figcaption><b>063 · LOWESS smooth</b><span>Local trend without assuming linearity.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="063_trend_lowess.pdf">PDF</a><a href="063_trend_lowess.png">PNG</a>
+<a href="063_trend_lowess.svg">SVG</a><a href="063_trend_lowess.xlsx">Excel</a>
+<a href="063_trend_lowess.py">Python</a><a href="063_trend_lowess.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="064 Segmented regression Change-point trend with distinct slopes.">
+<a href="064_trend_segmented.png"><img src="064_trend_segmented.png" alt="Segmented regression" loading="lazy"></a>
+<figcaption><b>064 · Segmented regression</b><span>Change-point trend with distinct slopes.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="064_trend_segmented.pdf">PDF</a><a href="064_trend_segmented.png">PNG</a>
+<a href="064_trend_segmented.svg">SVG</a><a href="064_trend_segmented.xlsx">Excel</a>
+<a href="064_trend_segmented.py">Python</a><a href="064_trend_segmented.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="065 Robust Theil-Sen fit Median-slope robust trend for outliers.">
+<a href="065_trend_theil_sen.png"><img src="065_trend_theil_sen.png" alt="Robust Theil-Sen fit" loading="lazy"></a>
+<figcaption><b>065 · Robust Theil-Sen fit</b><span>Median-slope robust trend for outliers.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="065_trend_theil_sen.pdf">PDF</a><a href="065_trend_theil_sen.png">PNG</a>
+<a href="065_trend_theil_sen.svg">SVG</a><a href="065_trend_theil_sen.xlsx">Excel</a>
+<a href="065_trend_theil_sen.py">Python</a><a href="065_trend_theil_sen.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="066 Polynomial fit + CI Curved trend with explicit model order.">
+<a href="066_trend_polynomial.png"><img src="066_trend_polynomial.png" alt="Polynomial fit + CI" loading="lazy"></a>
+<figcaption><b>066 · Polynomial fit + CI</b><span>Curved trend with explicit model order.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="066_trend_polynomial.pdf">PDF</a><a href="066_trend_polynomial.png">PNG</a>
+<a href="066_trend_polynomial.svg">SVG</a><a href="066_trend_polynomial.xlsx">Excel</a>
+<a href="066_trend_polynomial.py">Python</a><a href="066_trend_polynomial.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="067 2D density contours Joint density when points overplot.">
+<a href="067_correlation_density_2d.png"><img src="067_correlation_density_2d.png" alt="2D density contours" loading="lazy"></a>
+<figcaption><b>067 · 2D density contours</b><span>Joint density when points overplot.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="067_correlation_density_2d.pdf">PDF</a><a href="067_correlation_density_2d.png">PNG</a>
+<a href="067_correlation_density_2d.svg">SVG</a><a href="067_correlation_density_2d.xlsx">Excel</a>
+<a href="067_correlation_density_2d.py">Python</a><a href="067_correlation_density_2d.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="068 Hexbin density Binned point counts for large tables.">
+<a href="068_correlation_hexbin.png"><img src="068_correlation_hexbin.png" alt="Hexbin density" loading="lazy"></a>
+<figcaption><b>068 · Hexbin density</b><span>Binned point counts for large tables.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="068_correlation_hexbin.pdf">PDF</a><a href="068_correlation_hexbin.png">PNG</a>
+<a href="068_correlation_hexbin.svg">SVG</a><a href="068_correlation_hexbin.xlsx">Excel</a>
+<a href="068_correlation_hexbin.py">Python</a><a href="068_correlation_hexbin.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="069 Scatter + marginal histograms Joint relationship plus marginal distributions.">
+<a href="069_correlation_marginal_hist.png"><img src="069_correlation_marginal_hist.png" alt="Scatter + marginal histograms" loading="lazy"></a>
+<figcaption><b>069 · Scatter + marginal histograms</b><span>Joint relationship plus marginal distributions.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="069_correlation_marginal_hist.pdf">PDF</a><a href="069_correlation_marginal_hist.png">PNG</a>
+<a href="069_correlation_marginal_hist.svg">SVG</a><a href="069_correlation_marginal_hist.xlsx">Excel</a>
+<a href="069_correlation_marginal_hist.py">Python</a><a href="069_correlation_marginal_hist.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="070 Scatter + marginal densities Joint trend and smooth marginal distributions.">
+<a href="070_correlation_marginal_density.png"><img src="070_correlation_marginal_density.png" alt="Scatter + marginal densities" loading="lazy"></a>
+<figcaption><b>070 · Scatter + marginal densities</b><span>Joint trend and smooth marginal distributions.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="070_correlation_marginal_density.pdf">PDF</a><a href="070_correlation_marginal_density.png">PNG</a>
+<a href="070_correlation_marginal_density.svg">SVG</a><a href="070_correlation_marginal_density.xlsx">Excel</a>
+<a href="070_correlation_marginal_density.py">Python</a><a href="070_correlation_marginal_density.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="071 Bubble scatter Third continuous variable encoded by area.">
+<a href="071_correlation_bubble.png"><img src="071_correlation_bubble.png" alt="Bubble scatter" loading="lazy"></a>
+<figcaption><b>071 · Bubble scatter</b><span>Third continuous variable encoded by area.</span>
+<small>趋势与关系 · x,y,size,group · QA not run</small>
+<span class="links"><a href="071_correlation_bubble.pdf">PDF</a><a href="071_correlation_bubble.png">PNG</a>
+<a href="071_correlation_bubble.svg">SVG</a><a href="071_correlation_bubble.xlsx">Excel</a>
+<a href="071_correlation_bubble.py">Python</a><a href="071_correlation_bubble.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="072 Faceted scatter Same axes across categorical panels.">
+<a href="072_relationship_facet_grid.png"><img src="072_relationship_facet_grid.png" alt="Faceted scatter" loading="lazy"></a>
+<figcaption><b>072 · Faceted scatter</b><span>Same axes across categorical panels.</span>
+<small>趋势与关系 · x,y,row_group,col_group · QA not run</small>
+<span class="links"><a href="072_relationship_facet_grid.pdf">PDF</a><a href="072_relationship_facet_grid.png">PNG</a>
+<a href="072_relationship_facet_grid.svg">SVG</a><a href="072_relationship_facet_grid.xlsx">Excel</a>
+<a href="072_relationship_facet_grid.py">Python</a><a href="072_relationship_facet_grid.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="073 Slope chart Rank/value change between two ordered conditions.">
+<a href="073_ranking_slope.png"><img src="073_ranking_slope.png" alt="Slope chart" loading="lazy"></a>
+<figcaption><b>073 · Slope chart</b><span>Rank/value change between two ordered conditions.</span>
+<small>组成与排名 · label,before,after · QA not run</small>
+<span class="links"><a href="073_ranking_slope.pdf">PDF</a><a href="073_ranking_slope.png">PNG</a>
+<a href="073_ranking_slope.svg">SVG</a><a href="073_ranking_slope.xlsx">Excel</a>
+<a href="073_ranking_slope.py">Python</a><a href="073_ranking_slope.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="074 Bump chart Rank trajectories over ordered stages.">
+<a href="074_ranking_bump.png"><img src="074_ranking_bump.png" alt="Bump chart" loading="lazy"></a>
+<figcaption><b>074 · Bump chart</b><span>Rank trajectories over ordered stages.</span>
+<small>组成与排名 · label,time,rank · QA not run</small>
+<span class="links"><a href="074_ranking_bump.pdf">PDF</a><a href="074_ranking_bump.png">PNG</a>
+<a href="074_ranking_bump.svg">SVG</a><a href="074_ranking_bump.xlsx">Excel</a>
+<a href="074_ranking_bump.py">Python</a><a href="074_ranking_bump.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="075 Area chart Magnitude over a continuous axis with zero baseline.">
+<a href="075_trend_area.png"><img src="075_trend_area.png" alt="Area chart" loading="lazy"></a>
+<figcaption><b>075 · Area chart</b><span>Magnitude over a continuous axis with zero baseline.</span>
+<small>时间与信号 · x,y · QA not run</small>
+<span class="links"><a href="075_trend_area.pdf">PDF</a><a href="075_trend_area.png">PNG</a>
+<a href="075_trend_area.svg">SVG</a><a href="075_trend_area.xlsx">Excel</a>
+<a href="075_trend_area.py">Python</a><a href="075_trend_area.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="076 Stacked area Absolute component totals over time.">
+<a href="076_composition_stacked_area.png"><img src="076_composition_stacked_area.png" alt="Stacked area" loading="lazy"></a>
+<figcaption><b>076 · Stacked area</b><span>Absolute component totals over time.</span>
+<small>组成与排名 · time,category,value · QA not run</small>
+<span class="links"><a href="076_composition_stacked_area.pdf">PDF</a><a href="076_composition_stacked_area.png">PNG</a>
+<a href="076_composition_stacked_area.svg">SVG</a><a href="076_composition_stacked_area.xlsx">Excel</a>
+<a href="076_composition_stacked_area.py">Python</a><a href="076_composition_stacked_area.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="077 Event raster Discrete event times across units.">
+<a href="077_events_raster.png"><img src="077_events_raster.png" alt="Event raster" loading="lazy"></a>
+<figcaption><b>077 · Event raster</b><span>Discrete event times across units.</span>
+<small>时间与信号 · id,time · QA not run</small>
+<span class="links"><a href="077_events_raster.pdf">PDF</a><a href="077_events_raster.png">PNG</a>
+<a href="077_events_raster.svg">SVG</a><a href="077_events_raster.xlsx">Excel</a>
+<a href="077_events_raster.py">Python</a><a href="077_events_raster.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="078 Prediction vs confidence band Mean CI and wider observation prediction interval.">
+<a href="078_prediction_interval_band.png"><img src="078_prediction_interval_band.png" alt="Prediction vs confidence band" loading="lazy"></a>
+<figcaption><b>078 · Prediction vs confidence band</b><span>Mean CI and wider observation prediction interval.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="078_prediction_interval_band.pdf">PDF</a><a href="078_prediction_interval_band.png">PNG</a>
+<a href="078_prediction_interval_band.svg">SVG</a><a href="078_prediction_interval_band.xlsx">Excel</a>
+<a href="078_prediction_interval_band.py">Python</a><a href="078_prediction_interval_band.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="079 Horizontal error bars Uncertainty on a continuous x quantity.">
+<a href="079_uncertainty_horizontal_errorbar.png"><img src="079_uncertainty_horizontal_errorbar.png" alt="Horizontal error bars" loading="lazy"></a>
+<figcaption><b>079 · Horizontal error bars</b><span>Uncertainty on a continuous x quantity.</span>
+<small>趋势与关系 · x,y,xlow,xhigh · QA not run</small>
+<span class="links"><a href="079_uncertainty_horizontal_errorbar.pdf">PDF</a><a href="079_uncertainty_horizontal_errorbar.png">PNG</a>
+<a href="079_uncertainty_horizontal_errorbar.svg">SVG</a><a href="079_uncertainty_horizontal_errorbar.xlsx">Excel</a>
+<a href="079_uncertainty_horizontal_errorbar.py">Python</a><a href="079_uncertainty_horizontal_errorbar.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="080 Normalized change from baseline Percent/fold change relative to reference with zero line.">
+<a href="080_comparison_normalized_change.png"><img src="080_comparison_normalized_change.png" alt="Normalized change from baseline" loading="lazy"></a>
+<figcaption><b>080 · Normalized change from baseline</b><span>Percent/fold change relative to reference with zero line.</span>
+<small>分布与比较 · id,group,baseline,value · QA not run</small>
+<span class="links"><a href="080_comparison_normalized_change.pdf">PDF</a><a href="080_comparison_normalized_change.png">PNG</a>
+<a href="080_comparison_normalized_change.svg">SVG</a><a href="080_comparison_normalized_change.xlsx">Excel</a>
+<a href="080_comparison_normalized_change.py">Python</a><a href="080_comparison_normalized_change.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="081 Faceted histograms Comparable distributions across panels.">
+<a href="081_distribution_facet_histogram.png"><img src="081_distribution_facet_histogram.png" alt="Faceted histograms" loading="lazy"></a>
+<figcaption><b>081 · Faceted histograms</b><span>Comparable distributions across panels.</span>
+<small>分布与比较 · value,group · QA not run</small>
+<span class="links"><a href="081_distribution_facet_histogram.pdf">PDF</a><a href="081_distribution_facet_histogram.png">PNG</a>
+<a href="081_distribution_facet_histogram.svg">SVG</a><a href="081_distribution_facet_histogram.xlsx">Excel</a>
+<a href="081_distribution_facet_histogram.py">Python</a><a href="081_distribution_facet_histogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="082 Horizontal box + points Long category labels and horizontal value scale.">
+<a href="082_comparison_horizontal_box.png"><img src="082_comparison_horizontal_box.png" alt="Horizontal box + points" loading="lazy"></a>
+<figcaption><b>082 · Horizontal box + points</b><span>Long category labels and horizontal value scale.</span>
+<small>分布与比较 · group,value · QA not run</small>
+<span class="links"><a href="082_comparison_horizontal_box.pdf">PDF</a><a href="082_comparison_horizontal_box.png">PNG</a>
+<a href="082_comparison_horizontal_box.svg">SVG</a><a href="082_comparison_horizontal_box.xlsx">Excel</a>
+<a href="082_comparison_horizontal_box.py">Python</a><a href="082_comparison_horizontal_box.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="083 Log-scale distribution Positive right-skewed measurements on log axis.">
+<a href="083_distribution_log_axis.png"><img src="083_distribution_log_axis.png" alt="Log-scale distribution" loading="lazy"></a>
+<figcaption><b>083 · Log-scale distribution</b><span>Positive right-skewed measurements on log axis.</span>
+<small>分布与比较 · value · QA not run</small>
+<span class="links"><a href="083_distribution_log_axis.pdf">PDF</a><a href="083_distribution_log_axis.png">PNG</a>
+<a href="083_distribution_log_axis.svg">SVG</a><a href="083_distribution_log_axis.xlsx">Excel</a>
+<a href="083_distribution_log_axis.py">Python</a><a href="083_distribution_log_axis.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="084 ECDF difference + zero Difference between two cumulative distributions.">
+<a href="084_ecdf_difference.png"><img src="084_ecdf_difference.png" alt="ECDF difference + zero" loading="lazy"></a>
+<figcaption><b>084 · ECDF difference + zero</b><span>Difference between two cumulative distributions.</span>
+<small>分布与比较 · value,group · QA not run</small>
+<span class="links"><a href="084_ecdf_difference.pdf">PDF</a><a href="084_ecdf_difference.png">PNG</a>
+<a href="084_ecdf_difference.svg">SVG</a><a href="084_ecdf_difference.xlsx">Excel</a>
+<a href="084_ecdf_difference.py">Python</a><a href="084_ecdf_difference.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="085 Quantile comparison Matched quantiles of two groups against identity.">
+<a href="085_quantile_comparison.png"><img src="085_quantile_comparison.png" alt="Quantile comparison" loading="lazy"></a>
+<figcaption><b>085 · Quantile comparison</b><span>Matched quantiles of two groups against identity.</span>
+<small>趋势与关系 · group,value · QA not run</small>
+<span class="links"><a href="085_quantile_comparison.pdf">PDF</a><a href="085_quantile_comparison.png">PNG</a>
+<a href="085_quantile_comparison.svg">SVG</a><a href="085_quantile_comparison.xlsx">Excel</a>
+<a href="085_quantile_comparison.py">Python</a><a href="085_quantile_comparison.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="086 Residuals vs fitted Nonlinearity and unequal spread diagnostics.">
+<a href="086_regression_residual_fitted.png"><img src="086_regression_residual_fitted.png" alt="Residuals vs fitted" loading="lazy"></a>
+<figcaption><b>086 · Residuals vs fitted</b><span>Nonlinearity and unequal spread diagnostics.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="086_regression_residual_fitted.pdf">PDF</a><a href="086_regression_residual_fitted.png">PNG</a>
+<a href="086_regression_residual_fitted.svg">SVG</a><a href="086_regression_residual_fitted.xlsx">Excel</a>
+<a href="086_regression_residual_fitted.py">Python</a><a href="086_regression_residual_fitted.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="087 Scale-location diagnostic Spread of standardized residuals.">
+<a href="087_regression_scale_location.png"><img src="087_regression_scale_location.png" alt="Scale-location diagnostic" loading="lazy"></a>
+<figcaption><b>087 · Scale-location diagnostic</b><span>Spread of standardized residuals.</span>
+<small>趋势与关系 · x,y · QA not run</small>
+<span class="links"><a href="087_regression_scale_location.pdf">PDF</a><a href="087_regression_scale_location.png">PNG</a>
+<a href="087_regression_scale_location.svg">SVG</a><a href="087_regression_scale_location.xlsx">Excel</a>
+<a href="087_regression_scale_location.py">Python</a><a href="087_regression_scale_location.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="088 Correlation coefficients Ranked associations and zero reference.">
+<a href="088_correlation_lollipop.png"><img src="088_correlation_lollipop.png" alt="Correlation coefficients" loading="lazy"></a>
+<figcaption><b>088 · Correlation coefficients</b><span>Ranked associations and zero reference.</span>
+<small>趋势与关系 · label,value · QA not run</small>
+<span class="links"><a href="088_correlation_lollipop.pdf">PDF</a><a href="088_correlation_lollipop.png">PNG</a>
+<a href="088_correlation_lollipop.svg">SVG</a><a href="088_correlation_lollipop.xlsx">Excel</a>
+<a href="088_correlation_lollipop.py">Python</a><a href="088_correlation_lollipop.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="089 Added-variable plot Partial association after adjusting another predictor.">
+<a href="089_regression_added_variable.png"><img src="089_regression_added_variable.png" alt="Added-variable plot" loading="lazy"></a>
+<figcaption><b>089 · Added-variable plot</b><span>Partial association after adjusting another predictor.</span>
+<small>趋势与关系 · x,y,covariate · QA not run</small>
+<span class="links"><a href="089_regression_added_variable.pdf">PDF</a><a href="089_regression_added_variable.png">PNG</a>
+<a href="089_regression_added_variable.svg">SVG</a><a href="089_regression_added_variable.xlsx">Excel</a>
+<a href="089_regression_added_variable.py">Python</a><a href="089_regression_added_variable.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="090 Four-parameter dose-response Sigmoid fit, asymptotes and IC50 reference.">
+<a href="090_dose_four_parameter.png"><img src="090_dose_four_parameter.png" alt="Four-parameter dose-response" loading="lazy"></a>
+<figcaption><b>090 · Four-parameter dose-response</b><span>Sigmoid fit, asymptotes and IC50 reference.</span>
+<small>趋势与关系 · dose,response · QA not run</small>
+<span class="links"><a href="090_dose_four_parameter.pdf">PDF</a><a href="090_dose_four_parameter.png">PNG</a>
+<a href="090_dose_four_parameter.svg">SVG</a><a href="090_dose_four_parameter.xlsx">Excel</a>
+<a href="090_dose_four_parameter.py">Python</a><a href="090_dose_four_parameter.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="091 Hierarchical clustermap Matrix reordered by row/column hierarchical trees.">
+<a href="091_multivariate_clustermap.png"><img src="091_multivariate_clustermap.png" alt="Hierarchical clustermap" loading="lazy"></a>
+<figcaption><b>091 · Hierarchical clustermap</b><span>Matrix reordered by row/column hierarchical trees.</span>
+<small>多元与矩阵 · wide: features x samples · QA not run</small>
+<span class="links"><a href="091_multivariate_clustermap.pdf">PDF</a><a href="091_multivariate_clustermap.png">PNG</a>
+<a href="091_multivariate_clustermap.svg">SVG</a><a href="091_multivariate_clustermap.xlsx">Excel</a>
+<a href="091_multivariate_clustermap.py">Python</a><a href="091_multivariate_clustermap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="092 Annotated sample heatmap Matrix plus group annotation strips.">
+<a href="092_multivariate_annotated_heatmap.png"><img src="092_multivariate_annotated_heatmap.png" alt="Annotated sample heatmap" loading="lazy"></a>
+<figcaption><b>092 · Annotated sample heatmap</b><span>Matrix plus group annotation strips.</span>
+<small>多元与矩阵 · wide matrix and sample groups · QA not run</small>
+<span class="links"><a href="092_multivariate_annotated_heatmap.pdf">PDF</a><a href="092_multivariate_annotated_heatmap.png">PNG</a>
+<a href="092_multivariate_annotated_heatmap.svg">SVG</a><a href="092_multivariate_annotated_heatmap.xlsx">Excel</a>
+<a href="092_multivariate_annotated_heatmap.py">Python</a><a href="092_multivariate_annotated_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="093 Sample distance matrix Pairwise distances and seriation.">
+<a href="093_multivariate_distance.png"><img src="093_multivariate_distance.png" alt="Sample distance matrix" loading="lazy"></a>
+<figcaption><b>093 · Sample distance matrix</b><span>Pairwise distances and seriation.</span>
+<small>多元与矩阵 · wide numeric table · QA not run</small>
+<span class="links"><a href="093_multivariate_distance.pdf">PDF</a><a href="093_multivariate_distance.png">PNG</a>
+<a href="093_multivariate_distance.svg">SVG</a><a href="093_multivariate_distance.xlsx">Excel</a>
+<a href="093_multivariate_distance.py">Python</a><a href="093_multivariate_distance.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="094 Covariance matrix Covariance with meaningful zero center.">
+<a href="094_multivariate_covariance.png"><img src="094_multivariate_covariance.png" alt="Covariance matrix" loading="lazy"></a>
+<figcaption><b>094 · Covariance matrix</b><span>Covariance with meaningful zero center.</span>
+<small>多元与矩阵 · wide numeric table · QA not run</small>
+<span class="links"><a href="094_multivariate_covariance.pdf">PDF</a><a href="094_multivariate_covariance.png">PNG</a>
+<a href="094_multivariate_covariance.svg">SVG</a><a href="094_multivariate_covariance.xlsx">Excel</a>
+<a href="094_multivariate_covariance.py">Python</a><a href="094_multivariate_covariance.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="095 PCA loadings Variable contributions to principal components.">
+<a href="095_pca_loadings.png"><img src="095_pca_loadings.png" alt="PCA loadings" loading="lazy"></a>
+<figcaption><b>095 · PCA loadings</b><span>Variable contributions to principal components.</span>
+<small>多元与矩阵 · variable,PC1,PC2 · QA not run</small>
+<span class="links"><a href="095_pca_loadings.pdf">PDF</a><a href="095_pca_loadings.png">PNG</a>
+<a href="095_pca_loadings.svg">SVG</a><a href="095_pca_loadings.xlsx">Excel</a>
+<a href="095_pca_loadings.py">Python</a><a href="095_pca_loadings.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="096 PCA biplot Samples and variable loading vectors together.">
+<a href="096_pca_biplot.png"><img src="096_pca_biplot.png" alt="PCA biplot" loading="lazy"></a>
+<figcaption><b>096 · PCA biplot</b><span>Samples and variable loading vectors together.</span>
+<small>多元与矩阵 · PC1,PC2,group and loadings · QA not run</small>
+<span class="links"><a href="096_pca_biplot.pdf">PDF</a><a href="096_pca_biplot.png">PNG</a>
+<a href="096_pca_biplot.svg">SVG</a><a href="096_pca_biplot.xlsx">Excel</a>
+<a href="096_pca_biplot.py">Python</a><a href="096_pca_biplot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="097 Scree plot Variance explained by component number.">
+<a href="097_pca_scree.png"><img src="097_pca_scree.png" alt="Scree plot" loading="lazy"></a>
+<figcaption><b>097 · Scree plot</b><span>Variance explained by component number.</span>
+<small>多元与矩阵 · component,variance · QA not run</small>
+<span class="links"><a href="097_pca_scree.pdf">PDF</a><a href="097_pca_scree.png">PNG</a>
+<a href="097_pca_scree.svg">SVG</a><a href="097_pca_scree.xlsx">Excel</a>
+<a href="097_pca_scree.py">Python</a><a href="097_pca_scree.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="098 PCoA ordination Principal coordinates from a distance matrix.">
+<a href="098_ordination_pcoa.png"><img src="098_ordination_pcoa.png" alt="PCoA ordination" loading="lazy"></a>
+<figcaption><b>098 · PCoA ordination</b><span>Principal coordinates from a distance matrix.</span>
+<small>多元与矩阵 · axis1,axis2,group · QA not run</small>
+<span class="links"><a href="098_ordination_pcoa.pdf">PDF</a><a href="098_ordination_pcoa.png">PNG</a>
+<a href="098_ordination_pcoa.svg">SVG</a><a href="098_ordination_pcoa.xlsx">Excel</a>
+<a href="098_ordination_pcoa.py">Python</a><a href="098_ordination_pcoa.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="099 NMDS ordination Rank-based ordination with stress note.">
+<a href="099_ordination_nmds.png"><img src="099_ordination_nmds.png" alt="NMDS ordination" loading="lazy"></a>
+<figcaption><b>099 · NMDS ordination</b><span>Rank-based ordination with stress note.</span>
+<small>多元与矩阵 · axis1,axis2,group,stress · QA not run</small>
+<span class="links"><a href="099_ordination_nmds.pdf">PDF</a><a href="099_ordination_nmds.png">PNG</a>
+<a href="099_ordination_nmds.svg">SVG</a><a href="099_ordination_nmds.xlsx">Excel</a>
+<a href="099_ordination_nmds.py">Python</a><a href="099_ordination_nmds.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="100 LDA ordination Supervised discriminant axes with validation caveat.">
+<a href="100_ordination_lda.png"><img src="100_ordination_lda.png" alt="LDA ordination" loading="lazy"></a>
+<figcaption><b>100 · LDA ordination</b><span>Supervised discriminant axes with validation caveat.</span>
+<small>多元与矩阵 · LD1,LD2,group · QA not run</small>
+<span class="links"><a href="100_ordination_lda.pdf">PDF</a><a href="100_ordination_lda.png">PNG</a>
+<a href="100_ordination_lda.svg">SVG</a><a href="100_ordination_lda.xlsx">Excel</a>
+<a href="100_ordination_lda.py">Python</a><a href="100_ordination_lda.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="101 t-SNE embedding Local neighborhood embedding and settings.">
+<a href="101_singlecell_tsne.png"><img src="101_singlecell_tsne.png" alt="t-SNE embedding" loading="lazy"></a>
+<figcaption><b>101 · t-SNE embedding</b><span>Local neighborhood embedding and settings.</span>
+<small>差异、单细胞与组学 · tSNE1,tSNE2,group · QA not run</small>
+<span class="links"><a href="101_singlecell_tsne.pdf">PDF</a><a href="101_singlecell_tsne.png">PNG</a>
+<a href="101_singlecell_tsne.svg">SVG</a><a href="101_singlecell_tsne.xlsx">Excel</a>
+<a href="101_singlecell_tsne.py">Python</a><a href="101_singlecell_tsne.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="102 UMAP facets by condition Separate condition panels on shared coordinates.">
+<a href="102_singlecell_umap_facets.png"><img src="102_singlecell_umap_facets.png" alt="UMAP facets by condition" loading="lazy"></a>
+<figcaption><b>102 · UMAP facets by condition</b><span>Separate condition panels on shared coordinates.</span>
+<small>差异、单细胞与组学 · UMAP1,UMAP2,group,condition · QA not run</small>
+<span class="links"><a href="102_singlecell_umap_facets.pdf">PDF</a><a href="102_singlecell_umap_facets.png">PNG</a>
+<a href="102_singlecell_umap_facets.svg">SVG</a><a href="102_singlecell_umap_facets.xlsx">Excel</a>
+<a href="102_singlecell_umap_facets.py">Python</a><a href="102_singlecell_umap_facets.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="103 Parallel coordinates Profiles across several normalized variables.">
+<a href="103_multivariate_parallel_coordinates.png"><img src="103_multivariate_parallel_coordinates.png" alt="Parallel coordinates" loading="lazy"></a>
+<figcaption><b>103 · Parallel coordinates</b><span>Profiles across several normalized variables.</span>
+<small>多元与矩阵 · id,group,metric,value · QA not run</small>
+<span class="links"><a href="103_multivariate_parallel_coordinates.pdf">PDF</a><a href="103_multivariate_parallel_coordinates.png">PNG</a>
+<a href="103_multivariate_parallel_coordinates.svg">SVG</a><a href="103_multivariate_parallel_coordinates.xlsx">Excel</a>
+<a href="103_multivariate_parallel_coordinates.py">Python</a><a href="103_multivariate_parallel_coordinates.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="104 Andrews curves Fourier profiles for multivariate observations.">
+<a href="104_multivariate_andrews.png"><img src="104_multivariate_andrews.png" alt="Andrews curves" loading="lazy"></a>
+<figcaption><b>104 · Andrews curves</b><span>Fourier profiles for multivariate observations.</span>
+<small>多元与矩阵 · wide numeric columns · QA not run</small>
+<span class="links"><a href="104_multivariate_andrews.pdf">PDF</a><a href="104_multivariate_andrews.png">PNG</a>
+<a href="104_multivariate_andrews.svg">SVG</a><a href="104_multivariate_andrews.xlsx">Excel</a>
+<a href="104_multivariate_andrews.py">Python</a><a href="104_multivariate_andrews.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="multivariate" data-search="105 Radar small multiples Metric profiles separated by group to avoid overlap.">
+<a href="105_radar_small_multiples.png"><img src="105_radar_small_multiples.png" alt="Radar small multiples" loading="lazy"></a>
+<figcaption><b>105 · Radar small multiples</b><span>Metric profiles separated by group to avoid overlap.</span>
+<small>多元与矩阵 · metric,value,group · QA not run</small>
+<span class="links"><a href="105_radar_small_multiples.pdf">PDF</a><a href="105_radar_small_multiples.png">PNG</a>
+<a href="105_radar_small_multiples.svg">SVG</a><a href="105_radar_small_multiples.xlsx">Excel</a>
+<a href="105_radar_small_multiples.py">Python</a><a href="105_radar_small_multiples.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="106 Polar / rose bars Cyclic categories with area/angle encoding.">
+<a href="106_polar_bar.png"><img src="106_polar_bar.png" alt="Polar / rose bars" loading="lazy"></a>
+<figcaption><b>106 · Polar / rose bars</b><span>Cyclic categories with area/angle encoding.</span>
+<small>组成与排名 · category,value · QA not run</small>
+<span class="links"><a href="106_polar_bar.pdf">PDF</a><a href="106_polar_bar.png">PNG</a>
+<a href="106_polar_bar.svg">SVG</a><a href="106_polar_bar.xlsx">Excel</a>
+<a href="106_polar_bar.py">Python</a><a href="106_polar_bar.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="107 Circular histogram Directional or phase frequency on polar axis.">
+<a href="107_circular_histogram.png"><img src="107_circular_histogram.png" alt="Circular histogram" loading="lazy"></a>
+<figcaption><b>107 · Circular histogram</b><span>Directional or phase frequency on polar axis.</span>
+<small>分布与比较 · angle · QA not run</small>
+<span class="links"><a href="107_circular_histogram.pdf">PDF</a><a href="107_circular_histogram.png">PNG</a>
+<a href="107_circular_histogram.svg">SVG</a><a href="107_circular_histogram.xlsx">Excel</a>
+<a href="107_circular_histogram.py">Python</a><a href="107_circular_histogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="108 100% stacked bars Relative composition across many samples.">
+<a href="108_composition_stacked_100.png"><img src="108_composition_stacked_100.png" alt="100% stacked bars" loading="lazy"></a>
+<figcaption><b>108 · 100% stacked bars</b><span>Relative composition across many samples.</span>
+<small>组成与排名 · sample,category,value · QA not run</small>
+<span class="links"><a href="108_composition_stacked_100.pdf">PDF</a><a href="108_composition_stacked_100.png">PNG</a>
+<a href="108_composition_stacked_100.svg">SVG</a><a href="108_composition_stacked_100.xlsx">Excel</a>
+<a href="108_composition_stacked_100.py">Python</a><a href="108_composition_stacked_100.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="109 Diverging Likert bars Ordered agreement categories around a neutral center.">
+<a href="109_composition_likert.png"><img src="109_composition_likert.png" alt="Diverging Likert bars" loading="lazy"></a>
+<figcaption><b>109 · Diverging Likert bars</b><span>Ordered agreement categories around a neutral center.</span>
+<small>组成与排名 · item,category,proportion · QA not run</small>
+<span class="links"><a href="109_composition_likert.pdf">PDF</a><a href="109_composition_likert.png">PNG</a>
+<a href="109_composition_likert.svg">SVG</a><a href="109_composition_likert.xlsx">Excel</a>
+<a href="109_composition_likert.py">Python</a><a href="109_composition_likert.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="110 Marimekko / mosaic Two categorical proportions with widths as group size.">
+<a href="110_composition_marimekko.png"><img src="110_composition_marimekko.png" alt="Marimekko / mosaic" loading="lazy"></a>
+<figcaption><b>110 · Marimekko / mosaic</b><span>Two categorical proportions with widths as group size.</span>
+<small>组成与排名 · group,category,count · QA not run</small>
+<span class="links"><a href="110_composition_marimekko.pdf">PDF</a><a href="110_composition_marimekko.png">PNG</a>
+<a href="110_composition_marimekko.svg">SVG</a><a href="110_composition_marimekko.xlsx">Excel</a>
+<a href="110_composition_marimekko.py">Python</a><a href="110_composition_marimekko.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="111 Treemap Hierarchical part-to-whole values encoded by rectangle area.">
+<a href="111_composition_treemap.png"><img src="111_composition_treemap.png" alt="Treemap" loading="lazy"></a>
+<figcaption><b>111 · Treemap</b><span>Hierarchical part-to-whole values encoded by rectangle area.</span>
+<small>组成与排名 · label,value,parent · QA not run</small>
+<span class="links"><a href="111_composition_treemap.pdf">PDF</a><a href="111_composition_treemap.png">PNG</a>
+<a href="111_composition_treemap.svg">SVG</a><a href="111_composition_treemap.xlsx">Excel</a>
+<a href="111_composition_treemap.py">Python</a><a href="111_composition_treemap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="112 Icicle hierarchy Hierarchy levels as adjacent rectangular partitions.">
+<a href="112_composition_icicle.png"><img src="112_composition_icicle.png" alt="Icicle hierarchy" loading="lazy"></a>
+<figcaption><b>112 · Icicle hierarchy</b><span>Hierarchy levels as adjacent rectangular partitions.</span>
+<small>组成与排名 · level,label,parent,value · QA not run</small>
+<span class="links"><a href="112_composition_icicle.pdf">PDF</a><a href="112_composition_icicle.png">PNG</a>
+<a href="112_composition_icicle.svg">SVG</a><a href="112_composition_icicle.xlsx">Excel</a>
+<a href="112_composition_icicle.py">Python</a><a href="112_composition_icicle.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="113 Sunburst Nested radial hierarchy; labels limited to readable slices.">
+<a href="113_composition_sunburst.png"><img src="113_composition_sunburst.png" alt="Sunburst" loading="lazy"></a>
+<figcaption><b>113 · Sunburst</b><span>Nested radial hierarchy; labels limited to readable slices.</span>
+<small>组成与排名 · level,label,parent,value · QA not run</small>
+<span class="links"><a href="113_composition_sunburst.pdf">PDF</a><a href="113_composition_sunburst.png">PNG</a>
+<a href="113_composition_sunburst.svg">SVG</a><a href="113_composition_sunburst.xlsx">Excel</a>
+<a href="113_composition_sunburst.py">Python</a><a href="113_composition_sunburst.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="114 Packed circles Approximate area encoding for hierarchical contributions.">
+<a href="114_composition_packed_circles.png"><img src="114_composition_packed_circles.png" alt="Packed circles" loading="lazy"></a>
+<figcaption><b>114 · Packed circles</b><span>Approximate area encoding for hierarchical contributions.</span>
+<small>组成与排名 · label,value,group · QA not run</small>
+<span class="links"><a href="114_composition_packed_circles.pdf">PDF</a><a href="114_composition_packed_circles.png">PNG</a>
+<a href="114_composition_packed_circles.svg">SVG</a><a href="114_composition_packed_circles.xlsx">Excel</a>
+<a href="114_composition_packed_circles.py">Python</a><a href="114_composition_packed_circles.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="115 Contribution waterfall Sequential positive/negative changes from start to end.">
+<a href="115_ranking_waterfall_contribution.png"><img src="115_ranking_waterfall_contribution.png" alt="Contribution waterfall" loading="lazy"></a>
+<figcaption><b>115 · Contribution waterfall</b><span>Sequential positive/negative changes from start to end.</span>
+<small>组成与排名 · label,delta · QA not run</small>
+<span class="links"><a href="115_ranking_waterfall_contribution.pdf">PDF</a><a href="115_ranking_waterfall_contribution.png">PNG</a>
+<a href="115_ranking_waterfall_contribution.svg">SVG</a><a href="115_ranking_waterfall_contribution.xlsx">Excel</a>
+<a href="115_ranking_waterfall_contribution.py">Python</a><a href="115_ranking_waterfall_contribution.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="116 Pareto chart Sorted contributions and cumulative percentage.">
+<a href="116_ranking_pareto.png"><img src="116_ranking_pareto.png" alt="Pareto chart" loading="lazy"></a>
+<figcaption><b>116 · Pareto chart</b><span>Sorted contributions and cumulative percentage.</span>
+<small>组成与排名 · label,value · QA not run</small>
+<span class="links"><a href="116_ranking_pareto.pdf">PDF</a><a href="116_ranking_pareto.png">PNG</a>
+<a href="116_ranking_pareto.svg">SVG</a><a href="116_ranking_pareto.xlsx">Excel</a>
+<a href="116_ranking_pareto.py">Python</a><a href="116_ranking_pareto.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="117 Stage funnel counts Retention counts across ordered conversion stages.">
+<a href="117_composition_funnel.png"><img src="117_composition_funnel.png" alt="Stage funnel counts" loading="lazy"></a>
+<figcaption><b>117 · Stage funnel counts</b><span>Retention counts across ordered conversion stages.</span>
+<small>组成与排名 · stage,count · QA not run</small>
+<span class="links"><a href="117_composition_funnel.pdf">PDF</a><a href="117_composition_funnel.png">PNG</a>
+<a href="117_composition_funnel.svg">SVG</a><a href="117_composition_funnel.xlsx">Excel</a>
+<a href="117_composition_funnel.py">Python</a><a href="117_composition_funnel.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="118 Bullet chart Actual value, target and qualitative ranges.">
+<a href="118_uncertainty_bullet.png"><img src="118_uncertainty_bullet.png" alt="Bullet chart" loading="lazy"></a>
+<figcaption><b>118 · Bullet chart</b><span>Actual value, target and qualitative ranges.</span>
+<small>不确定性与预测 · label,value,target · QA not run</small>
+<span class="links"><a href="118_uncertainty_bullet.pdf">PDF</a><a href="118_uncertainty_bullet.png">PNG</a>
+<a href="118_uncertainty_bullet.svg">SVG</a><a href="118_uncertainty_bullet.xlsx">Excel</a>
+<a href="118_uncertainty_bullet.py">Python</a><a href="118_uncertainty_bullet.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="119 Ranked dot plot Lightweight alternative to bars for many labels.">
+<a href="119_ranking_dot.png"><img src="119_ranking_dot.png" alt="Ranked dot plot" loading="lazy"></a>
+<figcaption><b>119 · Ranked dot plot</b><span>Lightweight alternative to bars for many labels.</span>
+<small>组成与排名 · label,value · QA not run</small>
+<span class="links"><a href="119_ranking_dot.pdf">PDF</a><a href="119_ranking_dot.png">PNG</a>
+<a href="119_ranking_dot.svg">SVG</a><a href="119_ranking_dot.xlsx">Excel</a>
+<a href="119_ranking_dot.py">Python</a><a href="119_ranking_dot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="120 Grouped lollipop Two series per category with direct comparison.">
+<a href="120_comparison_grouped_lollipop.png"><img src="120_comparison_grouped_lollipop.png" alt="Grouped lollipop" loading="lazy"></a>
+<figcaption><b>120 · Grouped lollipop</b><span>Two series per category with direct comparison.</span>
+<small>组成与排名 · label,group,value · QA not run</small>
+<span class="links"><a href="120_comparison_grouped_lollipop.pdf">PDF</a><a href="120_comparison_grouped_lollipop.png">PNG</a>
+<a href="120_comparison_grouped_lollipop.svg">SVG</a><a href="120_comparison_grouped_lollipop.xlsx">Excel</a>
+<a href="120_comparison_grouped_lollipop.py">Python</a><a href="120_comparison_grouped_lollipop.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="distribution" data-search="121 Connected-dot change + CI Paired estimates and uncertainty by item.">
+<a href="121_comparison_connected_dot_ci.png"><img src="121_comparison_connected_dot_ci.png" alt="Connected-dot change + CI" loading="lazy"></a>
+<figcaption><b>121 · Connected-dot change + CI</b><span>Paired estimates and uncertainty by item.</span>
+<small>分布与比较 · label,estimate,low,high · QA not run</small>
+<span class="links"><a href="121_comparison_connected_dot_ci.pdf">PDF</a><a href="121_comparison_connected_dot_ci.png">PNG</a>
+<a href="121_comparison_connected_dot_ci.svg">SVG</a><a href="121_comparison_connected_dot_ci.xlsx">Excel</a>
+<a href="121_comparison_connected_dot_ci.py">Python</a><a href="121_comparison_connected_dot_ci.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="122 Standardized mean difference forest Comparable effect sizes and 95% CIs.">
+<a href="122_forest_smd.png"><img src="122_forest_smd.png" alt="Standardized mean difference forest" loading="lazy"></a>
+<figcaption><b>122 · Standardized mean difference forest</b><span>Comparable effect sizes and 95% CIs.</span>
+<small>不确定性与预测 · label,estimate,low,high · QA not run</small>
+<span class="links"><a href="122_forest_smd.pdf">PDF</a><a href="122_forest_smd.png">PNG</a>
+<a href="122_forest_smd.svg">SVG</a><a href="122_forest_smd.xlsx">Excel</a>
+<a href="122_forest_smd.py">Python</a><a href="122_forest_smd.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="123 Subgroup forest Effects across subgroups and interaction note.">
+<a href="123_forest_subgroup.png"><img src="123_forest_subgroup.png" alt="Subgroup forest" loading="lazy"></a>
+<figcaption><b>123 · Subgroup forest</b><span>Effects across subgroups and interaction note.</span>
+<small>不确定性与预测 · label,estimate,low,high,subgroup · QA not run</small>
+<span class="links"><a href="123_forest_subgroup.pdf">PDF</a><a href="123_forest_subgroup.png">PNG</a>
+<a href="123_forest_subgroup.svg">SVG</a><a href="123_forest_subgroup.xlsx">Excel</a>
+<a href="123_forest_subgroup.py">Python</a><a href="123_forest_subgroup.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="124 Multi-model ROC Compare ROC curves with AUC and validation unit.">
+<a href="124_prediction_roc_multi.png"><img src="124_prediction_roc_multi.png" alt="Multi-model ROC" loading="lazy"></a>
+<figcaption><b>124 · Multi-model ROC</b><span>Compare ROC curves with AUC and validation unit.</span>
+<small>不确定性与预测 · score,outcome,model · QA not run</small>
+<span class="links"><a href="124_prediction_roc_multi.pdf">PDF</a><a href="124_prediction_roc_multi.png">PNG</a>
+<a href="124_prediction_roc_multi.svg">SVG</a><a href="124_prediction_roc_multi.xlsx">Excel</a>
+<a href="124_prediction_roc_multi.py">Python</a><a href="124_prediction_roc_multi.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="125 Multi-model PR Compare precision-recall under imbalance.">
+<a href="125_prediction_pr_multi.png"><img src="125_prediction_pr_multi.png" alt="Multi-model PR" loading="lazy"></a>
+<figcaption><b>125 · Multi-model PR</b><span>Compare precision-recall under imbalance.</span>
+<small>不确定性与预测 · score,outcome,model · QA not run</small>
+<span class="links"><a href="125_prediction_pr_multi.pdf">PDF</a><a href="125_prediction_pr_multi.png">PNG</a>
+<a href="125_prediction_pr_multi.svg">SVG</a><a href="125_prediction_pr_multi.xlsx">Excel</a>
+<a href="125_prediction_pr_multi.py">Python</a><a href="125_prediction_pr_multi.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="126 Confusion matrix Counts by true and predicted class.">
+<a href="126_prediction_confusion.png"><img src="126_prediction_confusion.png" alt="Confusion matrix" loading="lazy"></a>
+<figcaption><b>126 · Confusion matrix</b><span>Counts by true and predicted class.</span>
+<small>不确定性与预测 · true_class,predicted_class,count · QA not run</small>
+<span class="links"><a href="126_prediction_confusion.pdf">PDF</a><a href="126_prediction_confusion.png">PNG</a>
+<a href="126_prediction_confusion.svg">SVG</a><a href="126_prediction_confusion.xlsx">Excel</a>
+<a href="126_prediction_confusion.py">Python</a><a href="126_prediction_confusion.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="127 Normalized confusion matrix Within-true-class recall fractions.">
+<a href="127_prediction_confusion_normalized.png"><img src="127_prediction_confusion_normalized.png" alt="Normalized confusion matrix" loading="lazy"></a>
+<figcaption><b>127 · Normalized confusion matrix</b><span>Within-true-class recall fractions.</span>
+<small>不确定性与预测 · true_class,predicted_class,count · QA not run</small>
+<span class="links"><a href="127_prediction_confusion_normalized.pdf">PDF</a><a href="127_prediction_confusion_normalized.png">PNG</a>
+<a href="127_prediction_confusion_normalized.svg">SVG</a><a href="127_prediction_confusion_normalized.xlsx">Excel</a>
+<a href="127_prediction_confusion_normalized.py">Python</a><a href="127_prediction_confusion_normalized.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="128 Cumulative gains Cumulative captured positives by population fraction.">
+<a href="128_prediction_gains.png"><img src="128_prediction_gains.png" alt="Cumulative gains" loading="lazy"></a>
+<figcaption><b>128 · Cumulative gains</b><span>Cumulative captured positives by population fraction.</span>
+<small>不确定性与预测 · score,outcome · QA not run</small>
+<span class="links"><a href="128_prediction_gains.pdf">PDF</a><a href="128_prediction_gains.png">PNG</a>
+<a href="128_prediction_gains.svg">SVG</a><a href="128_prediction_gains.xlsx">Excel</a>
+<a href="128_prediction_gains.py">Python</a><a href="128_prediction_gains.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="129 Lift curve Response ratio versus random baseline by fraction.">
+<a href="129_prediction_lift.png"><img src="129_prediction_lift.png" alt="Lift curve" loading="lazy"></a>
+<figcaption><b>129 · Lift curve</b><span>Response ratio versus random baseline by fraction.</span>
+<small>不确定性与预测 · score,outcome · QA not run</small>
+<span class="links"><a href="129_prediction_lift.pdf">PDF</a><a href="129_prediction_lift.png">PNG</a>
+<a href="129_prediction_lift.svg">SVG</a><a href="129_prediction_lift.xlsx">Excel</a>
+<a href="129_prediction_lift.py">Python</a><a href="129_prediction_lift.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="130 Calibration + score histogram Reliability and prediction-score support together.">
+<a href="130_prediction_calibration_hist.png"><img src="130_prediction_calibration_hist.png" alt="Calibration + score histogram" loading="lazy"></a>
+<figcaption><b>130 · Calibration + score histogram</b><span>Reliability and prediction-score support together.</span>
+<small>不确定性与预测 · score,outcome · QA not run</small>
+<span class="links"><a href="130_prediction_calibration_hist.pdf">PDF</a><a href="130_prediction_calibration_hist.png">PNG</a>
+<a href="130_prediction_calibration_hist.svg">SVG</a><a href="130_prediction_calibration_hist.xlsx">Excel</a>
+<a href="130_prediction_calibration_hist.py">Python</a><a href="130_prediction_calibration_hist.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="131 Learning curve Training and validation score versus sample size.">
+<a href="131_prediction_learning_curve.png"><img src="131_prediction_learning_curve.png" alt="Learning curve" loading="lazy"></a>
+<figcaption><b>131 · Learning curve</b><span>Training and validation score versus sample size.</span>
+<small>不确定性与预测 · n,train_score,validation_score · QA not run</small>
+<span class="links"><a href="131_prediction_learning_curve.pdf">PDF</a><a href="131_prediction_learning_curve.png">PNG</a>
+<a href="131_prediction_learning_curve.svg">SVG</a><a href="131_prediction_learning_curve.xlsx">Excel</a>
+<a href="131_prediction_learning_curve.py">Python</a><a href="131_prediction_learning_curve.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="132 Validation curve Model complexity and bias-variance trade-off.">
+<a href="132_prediction_validation_curve.png"><img src="132_prediction_validation_curve.png" alt="Validation curve" loading="lazy"></a>
+<figcaption><b>132 · Validation curve</b><span>Model complexity and bias-variance trade-off.</span>
+<small>不确定性与预测 · parameter,train_score,validation_score · QA not run</small>
+<span class="links"><a href="132_prediction_validation_curve.pdf">PDF</a><a href="132_prediction_validation_curve.png">PNG</a>
+<a href="132_prediction_validation_curve.svg">SVG</a><a href="132_prediction_validation_curve.xlsx">Excel</a>
+<a href="132_prediction_validation_curve.py">Python</a><a href="132_prediction_validation_curve.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="133 Risk-score distribution Score separation by outcome with threshold.">
+<a href="133_prediction_risk_distribution.png"><img src="133_prediction_risk_distribution.png" alt="Risk-score distribution" loading="lazy"></a>
+<figcaption><b>133 · Risk-score distribution</b><span>Score separation by outcome with threshold.</span>
+<small>不确定性与预测 · score,outcome · QA not run</small>
+<span class="links"><a href="133_prediction_risk_distribution.pdf">PDF</a><a href="133_prediction_risk_distribution.png">PNG</a>
+<a href="133_prediction_risk_distribution.svg">SVG</a><a href="133_prediction_risk_distribution.xlsx">Excel</a>
+<a href="133_prediction_risk_distribution.py">Python</a><a href="133_prediction_risk_distribution.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="134 Threshold metric trade-off Sensitivity, specificity, precision and F1 versus threshold.">
+<a href="134_prediction_threshold_metrics.png"><img src="134_prediction_threshold_metrics.png" alt="Threshold metric trade-off" loading="lazy"></a>
+<figcaption><b>134 · Threshold metric trade-off</b><span>Sensitivity, specificity, precision and F1 versus threshold.</span>
+<small>不确定性与预测 · threshold,sensitivity,specificity,precision · QA not run</small>
+<span class="links"><a href="134_prediction_threshold_metrics.pdf">PDF</a><a href="134_prediction_threshold_metrics.png">PNG</a>
+<a href="134_prediction_threshold_metrics.svg">SVG</a><a href="134_prediction_threshold_metrics.xlsx">Excel</a>
+<a href="134_prediction_threshold_metrics.py">Python</a><a href="134_prediction_threshold_metrics.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="135 SHAP summary beeswarm Feature effects and direction for model explanations.">
+<a href="135_shap_summary.png"><img src="135_shap_summary.png" alt="SHAP summary beeswarm" loading="lazy"></a>
+<figcaption><b>135 · SHAP summary beeswarm</b><span>Feature effects and direction for model explanations.</span>
+<small>差异、单细胞与组学 · feature,shap_value,feature_value · QA not run</small>
+<span class="links"><a href="135_shap_summary.pdf">PDF</a><a href="135_shap_summary.png">PNG</a>
+<a href="135_shap_summary.svg">SVG</a><a href="135_shap_summary.xlsx">Excel</a>
+<a href="135_shap_summary.py">Python</a><a href="135_shap_summary.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="136 Kaplan-Meier + risk table Survival curves and number at risk over time.">
+<a href="136_survival_risk_table.png"><img src="136_survival_risk_table.png" alt="Kaplan-Meier + risk table" loading="lazy"></a>
+<figcaption><b>136 · Kaplan-Meier + risk table</b><span>Survival curves and number at risk over time.</span>
+<small>临床与生存 · time,event,group · QA not run</small>
+<span class="links"><a href="136_survival_risk_table.pdf">PDF</a><a href="136_survival_risk_table.png">PNG</a>
+<a href="136_survival_risk_table.svg">SVG</a><a href="136_survival_risk_table.xlsx">Excel</a>
+<a href="136_survival_risk_table.py">Python</a><a href="136_survival_risk_table.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="137 Faceted Kaplan-Meier Stratified survival panels on shared axes.">
+<a href="137_survival_faceted.png"><img src="137_survival_faceted.png" alt="Faceted Kaplan-Meier" loading="lazy"></a>
+<figcaption><b>137 · Faceted Kaplan-Meier</b><span>Stratified survival panels on shared axes.</span>
+<small>临床与生存 · time,event,group,stratum · QA not run</small>
+<span class="links"><a href="137_survival_faceted.pdf">PDF</a><a href="137_survival_faceted.png">PNG</a>
+<a href="137_survival_faceted.svg">SVG</a><a href="137_survival_faceted.xlsx">Excel</a>
+<a href="137_survival_faceted.py">Python</a><a href="137_survival_faceted.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="138 Cumulative incidence Event probability with competing-risk distinction.">
+<a href="138_survival_cumulative_incidence.png"><img src="138_survival_cumulative_incidence.png" alt="Cumulative incidence" loading="lazy"></a>
+<figcaption><b>138 · Cumulative incidence</b><span>Event probability with competing-risk distinction.</span>
+<small>临床与生存 · time,event,group · QA not run</small>
+<span class="links"><a href="138_survival_cumulative_incidence.pdf">PDF</a><a href="138_survival_cumulative_incidence.png">PNG</a>
+<a href="138_survival_cumulative_incidence.svg">SVG</a><a href="138_survival_cumulative_incidence.xlsx">Excel</a>
+<a href="138_survival_cumulative_incidence.py">Python</a><a href="138_survival_cumulative_incidence.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="139 Cox hazard forest Hazard ratios on log scale with CI and reference 1.">
+<a href="139_clinical_cox_forest.png"><img src="139_clinical_cox_forest.png" alt="Cox hazard forest" loading="lazy"></a>
+<figcaption><b>139 · Cox hazard forest</b><span>Hazard ratios on log scale with CI and reference 1.</span>
+<small>临床与生存 · label,estimate,low,high · QA not run</small>
+<span class="links"><a href="139_clinical_cox_forest.pdf">PDF</a><a href="139_clinical_cox_forest.png">PNG</a>
+<a href="139_clinical_cox_forest.svg">SVG</a><a href="139_clinical_cox_forest.xlsx">Excel</a>
+<a href="139_clinical_cox_forest.py">Python</a><a href="139_clinical_cox_forest.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="140 Swimmer with multiple events Treatment bars, response and several event types.">
+<a href="140_clinical_swimmer_events.png"><img src="140_clinical_swimmer_events.png" alt="Swimmer with multiple events" loading="lazy"></a>
+<figcaption><b>140 · Swimmer with multiple events</b><span>Treatment bars, response and several event types.</span>
+<small>临床与生存 · id,start,end,event_time,event_type · QA not run</small>
+<span class="links"><a href="140_clinical_swimmer_events.pdf">PDF</a><a href="140_clinical_swimmer_events.png">PNG</a>
+<a href="140_clinical_swimmer_events.svg">SVG</a><a href="140_clinical_swimmer_events.xlsx">Excel</a>
+<a href="140_clinical_swimmer_events.py">Python</a><a href="140_clinical_swimmer_events.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="141 Spider trajectories Longitudinal tumor change per patient.">
+<a href="141_clinical_spider.png"><img src="141_clinical_spider.png" alt="Spider trajectories" loading="lazy"></a>
+<figcaption><b>141 · Spider trajectories</b><span>Longitudinal tumor change per patient.</span>
+<small>临床与生存 · id,time,change · QA not run</small>
+<span class="links"><a href="141_clinical_spider.pdf">PDF</a><a href="141_clinical_spider.png">PNG</a>
+<a href="141_clinical_spider.svg">SVG</a><a href="141_clinical_spider.xlsx">Excel</a>
+<a href="141_clinical_spider.py">Python</a><a href="141_clinical_spider.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="142 Clinical waterfall + response Sorted change with response categories and thresholds.">
+<a href="142_clinical_waterfall_annotated.png"><img src="142_clinical_waterfall_annotated.png" alt="Clinical waterfall + response" loading="lazy"></a>
+<figcaption><b>142 · Clinical waterfall + response</b><span>Sorted change with response categories and thresholds.</span>
+<small>临床与生存 · id,change,response · QA not run</small>
+<span class="links"><a href="142_clinical_waterfall_annotated.pdf">PDF</a><a href="142_clinical_waterfall_annotated.png">PNG</a>
+<a href="142_clinical_waterfall_annotated.svg">SVG</a><a href="142_clinical_waterfall_annotated.xlsx">Excel</a>
+<a href="142_clinical_waterfall_annotated.py">Python</a><a href="142_clinical_waterfall_annotated.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="clinical" data-search="143 Response transition Sankey Patient category flows between time points.">
+<a href="143_flow_response_sankey.png"><img src="143_flow_response_sankey.png" alt="Response transition Sankey" loading="lazy"></a>
+<figcaption><b>143 · Response transition Sankey</b><span>Patient category flows between time points.</span>
+<small>临床与生存 · source,target,value · QA not run</small>
+<span class="links"><a href="143_flow_response_sankey.pdf">PDF</a><a href="143_flow_response_sankey.png">PNG</a>
+<a href="143_flow_response_sankey.svg">SVG</a><a href="143_flow_response_sankey.xlsx">Excel</a>
+<a href="143_flow_response_sankey.py">Python</a><a href="143_flow_response_sankey.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="144 Alluvial cohort transitions Stratum-preserving flows across stages.">
+<a href="144_flow_alluvial_cohort.png"><img src="144_flow_alluvial_cohort.png" alt="Alluvial cohort transitions" loading="lazy"></a>
+<figcaption><b>144 · Alluvial cohort transitions</b><span>Stratum-preserving flows across stages.</span>
+<small>集合与流向 · source,target,value · QA not run</small>
+<span class="links"><a href="144_flow_alluvial_cohort.pdf">PDF</a><a href="144_flow_alluvial_cohort.png">PNG</a>
+<a href="144_flow_alluvial_cohort.svg">SVG</a><a href="144_flow_alluvial_cohort.xlsx">Excel</a>
+<a href="144_flow_alluvial_cohort.py">Python</a><a href="144_flow_alluvial_cohort.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="145 Parallel sets Categorical membership combinations and counts.">
+<a href="145_sets_parallel.png"><img src="145_sets_parallel.png" alt="Parallel sets" loading="lazy"></a>
+<figcaption><b>145 · Parallel sets</b><span>Categorical membership combinations and counts.</span>
+<small>集合与流向 · stage1,stage2,stage3,count · QA not run</small>
+<span class="links"><a href="145_sets_parallel.pdf">PDF</a><a href="145_sets_parallel.png">PNG</a>
+<a href="145_sets_parallel.svg">SVG</a><a href="145_sets_parallel.xlsx">Excel</a>
+<a href="145_sets_parallel.py">Python</a><a href="145_sets_parallel.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="146 Chord relationship diagram Directed/bidirectional aggregate flows among groups.">
+<a href="146_network_chord.png"><img src="146_network_chord.png" alt="Chord relationship diagram" loading="lazy"></a>
+<figcaption><b>146 · Chord relationship diagram</b><span>Directed/bidirectional aggregate flows among groups.</span>
+<small>集合与流向 · source,target,value · QA not run</small>
+<span class="links"><a href="146_network_chord.pdf">PDF</a><a href="146_network_chord.png">PNG</a>
+<a href="146_network_chord.svg">SVG</a><a href="146_network_chord.xlsx">Excel</a>
+<a href="146_network_chord.py">Python</a><a href="146_network_chord.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="147 Circular genomic links Links and tracks in a circular coordinate layout.">
+<a href="147_genomics_circos_links.png"><img src="147_genomics_circos_links.png" alt="Circular genomic links" loading="lazy"></a>
+<figcaption><b>147 · Circular genomic links</b><span>Links and tracks in a circular coordinate layout.</span>
+<small>差异、单细胞与组学 · source,target,value · QA not run</small>
+<span class="links"><a href="147_genomics_circos_links.pdf">PDF</a><a href="147_genomics_circos_links.png">PNG</a>
+<a href="147_genomics_circos_links.svg">SVG</a><a href="147_genomics_circos_links.xlsx">Excel</a>
+<a href="147_genomics_circos_links.py">Python</a><a href="147_genomics_circos_links.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="148 Set membership matrix Items by set with compact presence/absence marks.">
+<a href="148_sets_membership_matrix.png"><img src="148_sets_membership_matrix.png" alt="Set membership matrix" loading="lazy"></a>
+<figcaption><b>148 · Set membership matrix</b><span>Items by set with compact presence/absence marks.</span>
+<small>集合与流向 · item,set,present · QA not run</small>
+<span class="links"><a href="148_sets_membership_matrix.pdf">PDF</a><a href="148_sets_membership_matrix.png">PNG</a>
+<a href="148_sets_membership_matrix.svg">SVG</a><a href="148_sets_membership_matrix.xlsx">Excel</a>
+<a href="148_sets_membership_matrix.py">Python</a><a href="148_sets_membership_matrix.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="149 Two-set Venn Exact overlap of two sets.">
+<a href="149_sets_venn_two.png"><img src="149_sets_venn_two.png" alt="Two-set Venn" loading="lazy"></a>
+<figcaption><b>149 · Two-set Venn</b><span>Exact overlap of two sets.</span>
+<small>集合与流向 · set,member · QA not run</small>
+<span class="links"><a href="149_sets_venn_two.pdf">PDF</a><a href="149_sets_venn_two.png">PNG</a>
+<a href="149_sets_venn_two.svg">SVG</a><a href="149_sets_venn_two.xlsx">Excel</a>
+<a href="149_sets_venn_two.py">Python</a><a href="149_sets_venn_two.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="150 Three-set Euler approximation Proportional-ish overlap only when geometry is feasible.">
+<a href="150_sets_euler_three.png"><img src="150_sets_euler_three.png" alt="Three-set Euler approximation" loading="lazy"></a>
+<figcaption><b>150 · Three-set Euler approximation</b><span>Proportional-ish overlap only when geometry is feasible.</span>
+<small>集合与流向 · set,member · QA not run</small>
+<span class="links"><a href="150_sets_euler_three.pdf">PDF</a><a href="150_sets_euler_three.png">PNG</a>
+<a href="150_sets_euler_three.svg">SVG</a><a href="150_sets_euler_three.xlsx">Excel</a>
+<a href="150_sets_euler_three.py">Python</a><a href="150_sets_euler_three.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="sets_flow" data-search="151 Set similarity heatmap Jaccard/overlap coefficients between sets.">
+<a href="151_sets_heatmap.png"><img src="151_sets_heatmap.png" alt="Set similarity heatmap" loading="lazy"></a>
+<figcaption><b>151 · Set similarity heatmap</b><span>Jaccard/overlap coefficients between sets.</span>
+<small>集合与流向 · set,member · QA not run</small>
+<span class="links"><a href="151_sets_heatmap.pdf">PDF</a><a href="151_sets_heatmap.png">PNG</a>
+<a href="151_sets_heatmap.svg">SVG</a><a href="151_sets_heatmap.xlsx">Excel</a>
+<a href="151_sets_heatmap.py">Python</a><a href="151_sets_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="152 Faceted volcano Effect/significance across conditions on shared scales.">
+<a href="152_volcano_faceted.png"><img src="152_volcano_faceted.png" alt="Faceted volcano" loading="lazy"></a>
+<figcaption><b>152 · Faceted volcano</b><span>Effect/significance across conditions on shared scales.</span>
+<small>差异、单细胞与组学 · log2FC,pvalue,condition · QA not run</small>
+<span class="links"><a href="152_volcano_faceted.pdf">PDF</a><a href="152_volcano_faceted.png">PNG</a>
+<a href="152_volcano_faceted.svg">SVG</a><a href="152_volcano_faceted.xlsx">Excel</a>
+<a href="152_volcano_faceted.py">Python</a><a href="152_volcano_faceted.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="153 MA plot Effect size versus mean abundance with zero line.">
+<a href="153_differential_ma.png"><img src="153_differential_ma.png" alt="MA plot" loading="lazy"></a>
+<figcaption><b>153 · MA plot</b><span>Effect size versus mean abundance with zero line.</span>
+<small>差异、单细胞与组学 · mean_expression,log2FC,pvalue · QA not run</small>
+<span class="links"><a href="153_differential_ma.pdf">PDF</a><a href="153_differential_ma.png">PNG</a>
+<a href="153_differential_ma.svg">SVG</a><a href="153_differential_ma.xlsx">Excel</a>
+<a href="153_differential_ma.py">Python</a><a href="153_differential_ma.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="154 Volcano with priority labels Top annotated features with collision-aware labels.">
+<a href="154_volcano_labeled.png"><img src="154_volcano_labeled.png" alt="Volcano with priority labels" loading="lazy"></a>
+<figcaption><b>154 · Volcano with priority labels</b><span>Top annotated features with collision-aware labels.</span>
+<small>差异、单细胞与组学 · log2FC,pvalue,feature · QA not run</small>
+<span class="links"><a href="154_volcano_labeled.pdf">PDF</a><a href="154_volcano_labeled.png">PNG</a>
+<a href="154_volcano_labeled.svg">SVG</a><a href="154_volcano_labeled.xlsx">Excel</a>
+<a href="154_volcano_labeled.py">Python</a><a href="154_volcano_labeled.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="155 Volcano + enrichment composite Global differential view and selected pathway roles.">
+<a href="155_volcano_enrichment_composite.png"><img src="155_volcano_enrichment_composite.png" alt="Volcano + enrichment composite" loading="lazy"></a>
+<figcaption><b>155 · Volcano + enrichment composite</b><span>Global differential view and selected pathway roles.</span>
+<small>差异、单细胞与组学 · log2FC,pvalue,feature plus enrichment table in DataFrame.attrs or adapter · QA not run</small>
+<span class="links"><a href="155_volcano_enrichment_composite.pdf">PDF</a><a href="155_volcano_enrichment_composite.png">PNG</a>
+<a href="155_volcano_enrichment_composite.svg">SVG</a><a href="155_volcano_enrichment_composite.xlsx">Excel</a>
+<a href="155_volcano_enrichment_composite.py">Python</a><a href="155_volcano_enrichment_composite.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="156 Manhattan with lead labels Lead loci and genomic thresholds.">
+<a href="156_manhattan_labeled.png"><img src="156_manhattan_labeled.png" alt="Manhattan with lead labels" loading="lazy"></a>
+<figcaption><b>156 · Manhattan with lead labels</b><span>Lead loci and genomic thresholds.</span>
+<small>差异、单细胞与组学 · chrom,position,pvalue,feature · QA not run</small>
+<span class="links"><a href="156_manhattan_labeled.pdf">PDF</a><a href="156_manhattan_labeled.png">PNG</a>
+<a href="156_manhattan_labeled.svg">SVG</a><a href="156_manhattan_labeled.xlsx">Excel</a>
+<a href="156_manhattan_labeled.py">Python</a><a href="156_manhattan_labeled.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="157 GWAS Q-Q plot Observed versus expected association P values and inflation note.">
+<a href="157_gwas_qq.png"><img src="157_gwas_qq.png" alt="GWAS Q-Q plot" loading="lazy"></a>
+<figcaption><b>157 · GWAS Q-Q plot</b><span>Observed versus expected association P values and inflation note.</span>
+<small>差异、单细胞与组学 · pvalue · QA not run</small>
+<span class="links"><a href="157_gwas_qq.pdf">PDF</a><a href="157_gwas_qq.png">PNG</a>
+<a href="157_gwas_qq.svg">SVG</a><a href="157_gwas_qq.xlsx">Excel</a>
+<a href="157_gwas_qq.py">Python</a><a href="157_gwas_qq.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="158 Enrichment dot plot Pathway significance and gene count.">
+<a href="158_enrichment_dot.png"><img src="158_enrichment_dot.png" alt="Enrichment dot plot" loading="lazy"></a>
+<figcaption><b>158 · Enrichment dot plot</b><span>Pathway significance and gene count.</span>
+<small>差异、单细胞与组学 · pathway,FDR,count · QA not run</small>
+<span class="links"><a href="158_enrichment_dot.pdf">PDF</a><a href="158_enrichment_dot.png">PNG</a>
+<a href="158_enrichment_dot.svg">SVG</a><a href="158_enrichment_dot.xlsx">Excel</a>
+<a href="158_enrichment_dot.py">Python</a><a href="158_enrichment_dot.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="159 Enrichment bar + gene count Ranked significance with count annotation.">
+<a href="159_enrichment_bar_count.png"><img src="159_enrichment_bar_count.png" alt="Enrichment bar + gene count" loading="lazy"></a>
+<figcaption><b>159 · Enrichment bar + gene count</b><span>Ranked significance with count annotation.</span>
+<small>差异、单细胞与组学 · pathway,FDR,count · QA not run</small>
+<span class="links"><a href="159_enrichment_bar_count.pdf">PDF</a><a href="159_enrichment_bar_count.png">PNG</a>
+<a href="159_enrichment_bar_count.svg">SVG</a><a href="159_enrichment_bar_count.xlsx">Excel</a>
+<a href="159_enrichment_bar_count.py">Python</a><a href="159_enrichment_bar_count.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="160 GSEA running enrichment Running score, hit positions and ranking metric.">
+<a href="160_gsea_running_score.png"><img src="160_gsea_running_score.png" alt="GSEA running enrichment" loading="lazy"></a>
+<figcaption><b>160 · GSEA running enrichment</b><span>Running score, hit positions and ranking metric.</span>
+<small>差异、单细胞与组学 · rank,running_score,metric,hit · QA not run</small>
+<span class="links"><a href="160_gsea_running_score.pdf">PDF</a><a href="160_gsea_running_score.png">PNG</a>
+<a href="160_gsea_running_score.svg">SVG</a><a href="160_gsea_running_score.xlsx">Excel</a>
+<a href="160_gsea_running_score.py">Python</a><a href="160_gsea_running_score.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="161 Enrichment gene network Pathway nodes connected by shared genes.">
+<a href="161_enrichment_network.png"><img src="161_enrichment_network.png" alt="Enrichment gene network" loading="lazy"></a>
+<figcaption><b>161 · Enrichment gene network</b><span>Pathway nodes connected by shared genes.</span>
+<small>差异、单细胞与组学 · source,target,weight · QA not run</small>
+<span class="links"><a href="161_enrichment_network.pdf">PDF</a><a href="161_enrichment_network.png">PNG</a>
+<a href="161_enrichment_network.svg">SVG</a><a href="161_enrichment_network.xlsx">Excel</a>
+<a href="161_enrichment_network.py">Python</a><a href="161_enrichment_network.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="162 Gene-concept network Genes linked to the pathways they support.">
+<a href="162_enrichment_cnet.png"><img src="162_enrichment_cnet.png" alt="Gene-concept network" loading="lazy"></a>
+<figcaption><b>162 · Gene-concept network</b><span>Genes linked to the pathways they support.</span>
+<small>差异、单细胞与组学 · gene,pathway,log2FC · QA not run</small>
+<span class="links"><a href="162_enrichment_cnet.pdf">PDF</a><a href="162_enrichment_cnet.png">PNG</a>
+<a href="162_enrichment_cnet.svg">SVG</a><a href="162_enrichment_cnet.xlsx">Excel</a>
+<a href="162_enrichment_cnet.py">Python</a><a href="162_enrichment_cnet.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="163 Enrichment similarity map Pathways grouped by gene-set overlap.">
+<a href="163_enrichment_map.png"><img src="163_enrichment_map.png" alt="Enrichment similarity map" loading="lazy"></a>
+<figcaption><b>163 · Enrichment similarity map</b><span>Pathways grouped by gene-set overlap.</span>
+<small>差异、单细胞与组学 · source,target,weight · QA not run</small>
+<span class="links"><a href="163_enrichment_map.pdf">PDF</a><a href="163_enrichment_map.png">PNG</a>
+<a href="163_enrichment_map.svg">SVG</a><a href="163_enrichment_map.xlsx">Excel</a>
+<a href="163_enrichment_map.py">Python</a><a href="163_enrichment_map.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="164 WGCNA clustering dendrogram Gene modules from hierarchical clustering.">
+<a href="164_wgcna_dendrogram.png"><img src="164_wgcna_dendrogram.png" alt="WGCNA clustering dendrogram" loading="lazy"></a>
+<figcaption><b>164 · WGCNA clustering dendrogram</b><span>Gene modules from hierarchical clustering.</span>
+<small>差异、单细胞与组学 · gene,distance,module · QA not run</small>
+<span class="links"><a href="164_wgcna_dendrogram.pdf">PDF</a><a href="164_wgcna_dendrogram.png">PNG</a>
+<a href="164_wgcna_dendrogram.svg">SVG</a><a href="164_wgcna_dendrogram.xlsx">Excel</a>
+<a href="164_wgcna_dendrogram.py">Python</a><a href="164_wgcna_dendrogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="165 Module-trait heatmap Module-trait correlations and P values.">
+<a href="165_wgcna_module_trait.png"><img src="165_wgcna_module_trait.png" alt="Module-trait heatmap" loading="lazy"></a>
+<figcaption><b>165 · Module-trait heatmap</b><span>Module-trait correlations and P values.</span>
+<small>差异、单细胞与组学 · module,trait,correlation,pvalue · QA not run</small>
+<span class="links"><a href="165_wgcna_module_trait.pdf">PDF</a><a href="165_wgcna_module_trait.png">PNG</a>
+<a href="165_wgcna_module_trait.svg">SVG</a><a href="165_wgcna_module_trait.xlsx">Excel</a>
+<a href="165_wgcna_module_trait.py">Python</a><a href="165_wgcna_module_trait.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="166 Module eigengene trajectories First module profile across samples or conditions.">
+<a href="166_wgcna_eigengene.png"><img src="166_wgcna_eigengene.png" alt="Module eigengene trajectories" loading="lazy"></a>
+<figcaption><b>166 · Module eigengene trajectories</b><span>First module profile across samples or conditions.</span>
+<small>差异、单细胞与组学 · sample,condition,eigengene · QA not run</small>
+<span class="links"><a href="166_wgcna_eigengene.pdf">PDF</a><a href="166_wgcna_eigengene.png">PNG</a>
+<a href="166_wgcna_eigengene.svg">SVG</a><a href="166_wgcna_eigengene.xlsx">Excel</a>
+<a href="166_wgcna_eigengene.py">Python</a><a href="166_wgcna_eigengene.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="167 OncoPrint + clinical tracks Mutation matrix with sample annotations and frequencies.">
+<a href="167_oncoprint_annotated.png"><img src="167_oncoprint_annotated.png" alt="OncoPrint + clinical tracks" loading="lazy"></a>
+<figcaption><b>167 · OncoPrint + clinical tracks</b><span>Mutation matrix with sample annotations and frequencies.</span>
+<small>差异、单细胞与组学 · gene,sample,event,response,stage · QA not run</small>
+<span class="links"><a href="167_oncoprint_annotated.pdf">PDF</a><a href="167_oncoprint_annotated.png">PNG</a>
+<a href="167_oncoprint_annotated.svg">SVG</a><a href="167_oncoprint_annotated.xlsx">Excel</a>
+<a href="167_oncoprint_annotated.py">Python</a><a href="167_oncoprint_annotated.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="168 Mutation lollipop Variant positions along a protein/domain axis.">
+<a href="168_mutation_lollipop.png"><img src="168_mutation_lollipop.png" alt="Mutation lollipop" loading="lazy"></a>
+<figcaption><b>168 · Mutation lollipop</b><span>Variant positions along a protein/domain axis.</span>
+<small>差异、单细胞与组学 · position,count,variant,domain · QA not run</small>
+<span class="links"><a href="168_mutation_lollipop.pdf">PDF</a><a href="168_mutation_lollipop.png">PNG</a>
+<a href="168_mutation_lollipop.svg">SVG</a><a href="168_mutation_lollipop.xlsx">Excel</a>
+<a href="168_mutation_lollipop.py">Python</a><a href="168_mutation_lollipop.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="169 CNV segment tracks Copy-number segments across genomic bins/samples.">
+<a href="169_genomics_cnv_segments.png"><img src="169_genomics_cnv_segments.png" alt="CNV segment tracks" loading="lazy"></a>
+<figcaption><b>169 · CNV segment tracks</b><span>Copy-number segments across genomic bins/samples.</span>
+<small>差异、单细胞与组学 · chrom,start,end,log2_ratio,sample · QA not run</small>
+<span class="links"><a href="169_genomics_cnv_segments.pdf">PDF</a><a href="169_genomics_cnv_segments.png">PNG</a>
+<a href="169_genomics_cnv_segments.svg">SVG</a><a href="169_genomics_cnv_segments.xlsx">Excel</a>
+<a href="169_genomics_cnv_segments.py">Python</a><a href="169_genomics_cnv_segments.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="170 Coverage + annotation Aligned coverage tracks and gene model.">
+<a href="170_genomics_coverage.png"><img src="170_genomics_coverage.png" alt="Coverage + annotation" loading="lazy"></a>
+<figcaption><b>170 · Coverage + annotation</b><span>Aligned coverage tracks and gene model.</span>
+<small>差异、单细胞与组学 · position,coverage,sample · QA not run</small>
+<span class="links"><a href="170_genomics_coverage.pdf">PDF</a><a href="170_genomics_coverage.png">PNG</a>
+<a href="170_genomics_coverage.svg">SVG</a><a href="170_genomics_coverage.xlsx">Excel</a>
+<a href="170_genomics_coverage.py">Python</a><a href="170_genomics_coverage.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="171 Circular tree + heatmap tracks Circular hierarchy with several concentric metadata tracks.">
+<a href="171_circular_tree_heatmap.png"><img src="171_circular_tree_heatmap.png" alt="Circular tree + heatmap tracks" loading="lazy"></a>
+<figcaption><b>171 · Circular tree + heatmap tracks</b><span>Circular hierarchy with several concentric metadata tracks.</span>
+<small>差异、单细胞与组学 · tree edges and track values · QA not run</small>
+<span class="links"><a href="171_circular_tree_heatmap.pdf">PDF</a><a href="171_circular_tree_heatmap.png">PNG</a>
+<a href="171_circular_tree_heatmap.svg">SVG</a><a href="171_circular_tree_heatmap.xlsx">Excel</a>
+<a href="171_circular_tree_heatmap.py">Python</a><a href="171_circular_tree_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="composition" data-search="172 Circular bar chart Categories arranged cyclically with radial value scale.">
+<a href="172_circular_bar.png"><img src="172_circular_bar.png" alt="Circular bar chart" loading="lazy"></a>
+<figcaption><b>172 · Circular bar chart</b><span>Categories arranged cyclically with radial value scale.</span>
+<small>组成与排名 · category,value · QA not run</small>
+<span class="links"><a href="172_circular_bar.pdf">PDF</a><a href="172_circular_bar.png">PNG</a>
+<a href="172_circular_bar.svg">SVG</a><a href="172_circular_bar.xlsx">Excel</a>
+<a href="172_circular_bar.py">Python</a><a href="172_circular_bar.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="173 Genomic ideogram Chromosome lengths, centromeres and selected loci.">
+<a href="173_genomic_ideogram.png"><img src="173_genomic_ideogram.png" alt="Genomic ideogram" loading="lazy"></a>
+<figcaption><b>173 · Genomic ideogram</b><span>Chromosome lengths, centromeres and selected loci.</span>
+<small>差异、单细胞与组学 · chrom,start,end,band · QA not run</small>
+<span class="links"><a href="173_genomic_ideogram.pdf">PDF</a><a href="173_genomic_ideogram.png">PNG</a>
+<a href="173_genomic_ideogram.svg">SVG</a><a href="173_genomic_ideogram.xlsx">Excel</a>
+<a href="173_genomic_ideogram.py">Python</a><a href="173_genomic_ideogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="174 Synteny / genomic arcs Corresponding intervals connected between two genomes.">
+<a href="174_genome_synteny_arcs.png"><img src="174_genome_synteny_arcs.png" alt="Synteny / genomic arcs" loading="lazy"></a>
+<figcaption><b>174 · Synteny / genomic arcs</b><span>Corresponding intervals connected between two genomes.</span>
+<small>差异、单细胞与组学 · source_chrom,source_start,target_chrom,target_start · QA not run</small>
+<span class="links"><a href="174_genome_synteny_arcs.pdf">PDF</a><a href="174_genome_synteny_arcs.png">PNG</a>
+<a href="174_genome_synteny_arcs.svg">SVG</a><a href="174_genome_synteny_arcs.xlsx">Excel</a>
+<a href="174_genome_synteny_arcs.py">Python</a><a href="174_genome_synteny_arcs.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="175 CRISPR screen rank Gene-level effect ranking and selected hits.">
+<a href="175_crispr_screen_rank.png"><img src="175_crispr_screen_rank.png" alt="CRISPR screen rank" loading="lazy"></a>
+<figcaption><b>175 · CRISPR screen rank</b><span>Gene-level effect ranking and selected hits.</span>
+<small>差异、单细胞与组学 · gene,score,pvalue · QA not run</small>
+<span class="links"><a href="175_crispr_screen_rank.pdf">PDF</a><a href="175_crispr_screen_rank.png">PNG</a>
+<a href="175_crispr_screen_rank.svg">SVG</a><a href="175_crispr_screen_rank.xlsx">Excel</a>
+<a href="175_crispr_screen_rank.py">Python</a><a href="175_crispr_screen_rank.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="176 DEG expression heatmap Selected genes across samples with condition annotation.">
+<a href="176_differential_heatmap.png"><img src="176_differential_heatmap.png" alt="DEG expression heatmap" loading="lazy"></a>
+<figcaption><b>176 · DEG expression heatmap</b><span>Selected genes across samples with condition annotation.</span>
+<small>差异、单细胞与组学 · wide: features x samples · QA not run</small>
+<span class="links"><a href="176_differential_heatmap.pdf">PDF</a><a href="176_differential_heatmap.png">PNG</a>
+<a href="176_differential_heatmap.svg">SVG</a><a href="176_differential_heatmap.xlsx">Excel</a>
+<a href="176_differential_heatmap.py">Python</a><a href="176_differential_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="177 Sample correlation + clustering Sample similarity matrix and hierarchical ordering.">
+<a href="177_sample_correlation_tree.png"><img src="177_sample_correlation_tree.png" alt="Sample correlation + clustering" loading="lazy"></a>
+<figcaption><b>177 · Sample correlation + clustering</b><span>Sample similarity matrix and hierarchical ordering.</span>
+<small>差异、单细胞与组学 · wide: features x samples · QA not run</small>
+<span class="links"><a href="177_sample_correlation_tree.pdf">PDF</a><a href="177_sample_correlation_tree.png">PNG</a>
+<a href="177_sample_correlation_tree.svg">SVG</a><a href="177_sample_correlation_tree.xlsx">Excel</a>
+<a href="177_sample_correlation_tree.py">Python</a><a href="177_sample_correlation_tree.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="178 Pathway enrichment ridge Distribution of ranked genes across pathways.">
+<a href="178_gsea_ridge.png"><img src="178_gsea_ridge.png" alt="Pathway enrichment ridge" loading="lazy"></a>
+<figcaption><b>178 · Pathway enrichment ridge</b><span>Distribution of ranked genes across pathways.</span>
+<small>差异、单细胞与组学 · pathway,rank · QA not run</small>
+<span class="links"><a href="178_gsea_ridge.pdf">PDF</a><a href="178_gsea_ridge.png">PNG</a>
+<a href="178_gsea_ridge.svg">SVG</a><a href="178_gsea_ridge.xlsx">Excel</a>
+<a href="178_gsea_ridge.py">Python</a><a href="178_gsea_ridge.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="179 Cell-type composition bars Estimated cell fractions per sample; uncertainty stated.">
+<a href="179_deconvolution_stacked.png"><img src="179_deconvolution_stacked.png" alt="Cell-type composition bars" loading="lazy"></a>
+<figcaption><b>179 · Cell-type composition bars</b><span>Estimated cell fractions per sample; uncertainty stated.</span>
+<small>差异、单细胞与组学 · sample,cell_type,fraction · QA not run</small>
+<span class="links"><a href="179_deconvolution_stacked.pdf">PDF</a><a href="179_deconvolution_stacked.png">PNG</a>
+<a href="179_deconvolution_stacked.svg">SVG</a><a href="179_deconvolution_stacked.xlsx">Excel</a>
+<a href="179_deconvolution_stacked.py">Python</a><a href="179_deconvolution_stacked.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="180 Cell communication heatmap Aggregated ligand-receptor scores between sender/receiver groups.">
+<a href="180_cell_communication_heatmap.png"><img src="180_cell_communication_heatmap.png" alt="Cell communication heatmap" loading="lazy"></a>
+<figcaption><b>180 · Cell communication heatmap</b><span>Aggregated ligand-receptor scores between sender/receiver groups.</span>
+<small>差异、单细胞与组学 · sender,receiver,score · QA not run</small>
+<span class="links"><a href="180_cell_communication_heatmap.pdf">PDF</a><a href="180_cell_communication_heatmap.png">PNG</a>
+<a href="180_cell_communication_heatmap.svg">SVG</a><a href="180_cell_communication_heatmap.xlsx">Excel</a>
+<a href="180_cell_communication_heatmap.py">Python</a><a href="180_cell_communication_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="181 Multi-series time plot Several measured series with direct labels and legend.">
+<a href="181_time_multiseries.png"><img src="181_time_multiseries.png" alt="Multi-series time plot" loading="lazy"></a>
+<figcaption><b>181 · Multi-series time plot</b><span>Several measured series with direct labels and legend.</span>
+<small>时间与信号 · time,value,group · QA not run</small>
+<span class="links"><a href="181_time_multiseries.pdf">PDF</a><a href="181_time_multiseries.png">PNG</a>
+<a href="181_time_multiseries.svg">SVG</a><a href="181_time_multiseries.xlsx">Excel</a>
+<a href="181_time_multiseries.py">Python</a><a href="181_time_multiseries.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="182 Calendar heatmap Daily values across weeks and months.">
+<a href="182_time_calendar_heatmap.png"><img src="182_time_calendar_heatmap.png" alt="Calendar heatmap" loading="lazy"></a>
+<figcaption><b>182 · Calendar heatmap</b><span>Daily values across weeks and months.</span>
+<small>时间与信号 · date,value · QA not run</small>
+<span class="links"><a href="182_time_calendar_heatmap.pdf">PDF</a><a href="182_time_calendar_heatmap.png">PNG</a>
+<a href="182_time_calendar_heatmap.svg">SVG</a><a href="182_time_calendar_heatmap.xlsx">Excel</a>
+<a href="182_time_calendar_heatmap.py">Python</a><a href="182_time_calendar_heatmap.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="183 Circadian phase profiles Repeated 24 h profiles and phase reference.">
+<a href="183_time_circadian.png"><img src="183_time_circadian.png" alt="Circadian phase profiles" loading="lazy"></a>
+<figcaption><b>183 · Circadian phase profiles</b><span>Repeated 24 h profiles and phase reference.</span>
+<small>时间与信号 · time,value,group · QA not run</small>
+<span class="links"><a href="183_time_circadian.pdf">PDF</a><a href="183_time_circadian.png">PNG</a>
+<a href="183_time_circadian.svg">SVG</a><a href="183_time_circadian.xlsx">Excel</a>
+<a href="183_time_circadian.py">Python</a><a href="183_time_circadian.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="184 Gantt / task intervals Start/end intervals for tasks or samples.">
+<a href="184_time_gantt.png"><img src="184_time_gantt.png" alt="Gantt / task intervals" loading="lazy"></a>
+<figcaption><b>184 · Gantt / task intervals</b><span>Start/end intervals for tasks or samples.</span>
+<small>时间与信号 · id,start,end,group · QA not run</small>
+<span class="links"><a href="184_time_gantt.pdf">PDF</a><a href="184_time_gantt.png">PNG</a>
+<a href="184_time_gantt.svg">SVG</a><a href="184_time_gantt.xlsx">Excel</a>
+<a href="184_time_gantt.py">Python</a><a href="184_time_gantt.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="185 Event sequence plot Ordered event types along each row.">
+<a href="185_time_event_sequence.png"><img src="185_time_event_sequence.png" alt="Event sequence plot" loading="lazy"></a>
+<figcaption><b>185 · Event sequence plot</b><span>Ordered event types along each row.</span>
+<small>时间与信号 · id,time,event_type · QA not run</small>
+<span class="links"><a href="185_time_event_sequence.pdf">PDF</a><a href="185_time_event_sequence.png">PNG</a>
+<a href="185_time_event_sequence.svg">SVG</a><a href="185_time_event_sequence.xlsx">Excel</a>
+<a href="185_time_event_sequence.py">Python</a><a href="185_time_event_sequence.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="186 Milestone timeline Chronological stages and decision points.">
+<a href="186_concept_timeline.png"><img src="186_concept_timeline.png" alt="Milestone timeline" loading="lazy"></a>
+<figcaption><b>186 · Milestone timeline</b><span>Chronological stages and decision points.</span>
+<small>概念、流程与复合图 · date,label,stage · QA not run</small>
+<span class="links"><a href="186_concept_timeline.pdf">PDF</a><a href="186_concept_timeline.png">PNG</a>
+<a href="186_concept_timeline.svg">SVG</a><a href="186_concept_timeline.xlsx">Excel</a>
+<a href="186_concept_timeline.py">Python</a><a href="186_concept_timeline.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="187 Spectrogram Frequency power over time with sequential colour scale.">
+<a href="187_signal_spectrogram.png"><img src="187_signal_spectrogram.png" alt="Spectrogram" loading="lazy"></a>
+<figcaption><b>187 · Spectrogram</b><span>Frequency power over time with sequential colour scale.</span>
+<small>时间与信号 · time,frequency,power · QA not run</small>
+<span class="links"><a href="187_signal_spectrogram.pdf">PDF</a><a href="187_signal_spectrogram.png">PNG</a>
+<a href="187_signal_spectrogram.svg">SVG</a><a href="187_signal_spectrogram.xlsx">Excel</a>
+<a href="187_signal_spectrogram.py">Python</a><a href="187_signal_spectrogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="time_signal" data-search="188 Chromatogram Signal intensity versus retention time.">
+<a href="188_signal_chromatogram.png"><img src="188_signal_chromatogram.png" alt="Chromatogram" loading="lazy"></a>
+<figcaption><b>188 · Chromatogram</b><span>Signal intensity versus retention time.</span>
+<small>时间与信号 · retention_time,intensity · QA not run</small>
+<span class="links"><a href="188_signal_chromatogram.pdf">PDF</a><a href="188_signal_chromatogram.png">PNG</a>
+<a href="188_signal_chromatogram.svg">SVG</a><a href="188_signal_chromatogram.xlsx">Excel</a>
+<a href="188_signal_chromatogram.py">Python</a><a href="188_signal_chromatogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="189 qPCR amplification curves Fluorescence cycles and threshold line.">
+<a href="189_qpcr_amplification.png"><img src="189_qpcr_amplification.png" alt="qPCR amplification curves" loading="lazy"></a>
+<figcaption><b>189 · qPCR amplification curves</b><span>Fluorescence cycles and threshold line.</span>
+<small>差异、单细胞与组学 · cycle,fluorescence,sample · QA not run</small>
+<span class="links"><a href="189_qpcr_amplification.pdf">PDF</a><a href="189_qpcr_amplification.png">PNG</a>
+<a href="189_qpcr_amplification.svg">SVG</a><a href="189_qpcr_amplification.xlsx">Excel</a>
+<a href="189_qpcr_amplification.py">Python</a><a href="189_qpcr_amplification.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="omics" data-search="190 qPCR melt curves Derivative melt peaks and specificity check.">
+<a href="190_qpcr_melt.png"><img src="190_qpcr_melt.png" alt="qPCR melt curves" loading="lazy"></a>
+<figcaption><b>190 · qPCR melt curves</b><span>Derivative melt peaks and specificity check.</span>
+<small>差异、单细胞与组学 · temperature,derivative,sample · QA not run</small>
+<span class="links"><a href="190_qpcr_melt.pdf">PDF</a><a href="190_qpcr_melt.png">PNG</a>
+<a href="190_qpcr_melt.svg">SVG</a><a href="190_qpcr_melt.xlsx">Excel</a>
+<a href="190_qpcr_melt.py">Python</a><a href="190_qpcr_melt.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="relationship" data-search="191 Dose-response combination matrix Response across two dose axes and zero-centered synergy optional.">
+<a href="191_dose_matrix_synergy.png"><img src="191_dose_matrix_synergy.png" alt="Dose-response combination matrix" loading="lazy"></a>
+<figcaption><b>191 · Dose-response combination matrix</b><span>Response across two dose axes and zero-centered synergy optional.</span>
+<small>趋势与关系 · dose_A,dose_B,response · QA not run</small>
+<span class="links"><a href="191_dose_matrix_synergy.pdf">PDF</a><a href="191_dose_matrix_synergy.png">PNG</a>
+<a href="191_dose_matrix_synergy.svg">SVG</a><a href="191_dose_matrix_synergy.xlsx">Excel</a>
+<a href="191_dose_matrix_synergy.py">Python</a><a href="191_dose_matrix_synergy.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="192 Spatial point map Coordinates, group labels and scale bar.">
+<a href="192_spatial_point_map.png"><img src="192_spatial_point_map.png" alt="Spatial point map" loading="lazy"></a>
+<figcaption><b>192 · Spatial point map</b><span>Coordinates, group labels and scale bar.</span>
+<small>空间与网络 · x,y,group · QA not run</small>
+<span class="links"><a href="192_spatial_point_map.pdf">PDF</a><a href="192_spatial_point_map.png">PNG</a>
+<a href="192_spatial_point_map.svg">SVG</a><a href="192_spatial_point_map.xlsx">Excel</a>
+<a href="192_spatial_point_map.py">Python</a><a href="192_spatial_point_map.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="193 Spatial grid / raster Gridded continuous field with physical coordinates.">
+<a href="193_spatial_grid.png"><img src="193_spatial_grid.png" alt="Spatial grid / raster" loading="lazy"></a>
+<figcaption><b>193 · Spatial grid / raster</b><span>Gridded continuous field with physical coordinates.</span>
+<small>空间与网络 · x,y,value · QA not run</small>
+<span class="links"><a href="193_spatial_grid.pdf">PDF</a><a href="193_spatial_grid.png">PNG</a>
+<a href="193_spatial_grid.svg">SVG</a><a href="193_spatial_grid.xlsx">Excel</a>
+<a href="193_spatial_grid.py">Python</a><a href="193_spatial_grid.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="194 Vector field / trajectories Direction and magnitude at spatial positions.">
+<a href="194_spatial_vector_field.png"><img src="194_spatial_vector_field.png" alt="Vector field / trajectories" loading="lazy"></a>
+<figcaption><b>194 · Vector field / trajectories</b><span>Direction and magnitude at spatial positions.</span>
+<small>空间与网络 · x,y,u,v · QA not run</small>
+<span class="links"><a href="194_spatial_vector_field.pdf">PDF</a><a href="194_spatial_vector_field.png">PNG</a>
+<a href="194_spatial_vector_field.svg">SVG</a><a href="194_spatial_vector_field.xlsx">Excel</a>
+<a href="194_spatial_vector_field.py">Python</a><a href="194_spatial_vector_field.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="195 Regional bubble map schematic Counts/rates at abstract region centroids.">
+<a href="195_spatial_region_bubbles.png"><img src="195_spatial_region_bubbles.png" alt="Regional bubble map schematic" loading="lazy"></a>
+<figcaption><b>195 · Regional bubble map schematic</b><span>Counts/rates at abstract region centroids.</span>
+<small>空间与网络 · region,x,y,value,rate · QA not run</small>
+<span class="links"><a href="195_spatial_region_bubbles.pdf">PDF</a><a href="195_spatial_region_bubbles.png">PNG</a>
+<a href="195_spatial_region_bubbles.svg">SVG</a><a href="195_spatial_region_bubbles.xlsx">Excel</a>
+<a href="195_spatial_region_bubbles.py">Python</a><a href="195_spatial_region_bubbles.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="196 Module network Dense communities summarized by colour and layout.">
+<a href="196_network_modules.png"><img src="196_network_modules.png" alt="Module network" loading="lazy"></a>
+<figcaption><b>196 · Module network</b><span>Dense communities summarized by colour and layout.</span>
+<small>空间与网络 · source,target,weight,group · QA not run</small>
+<span class="links"><a href="196_network_modules.pdf">PDF</a><a href="196_network_modules.png">PNG</a>
+<a href="196_network_modules.svg">SVG</a><a href="196_network_modules.xlsx">Excel</a>
+<a href="196_network_modules.py">Python</a><a href="196_network_modules.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="197 Bipartite network Two node classes on opposing layouts.">
+<a href="197_network_bipartite.png"><img src="197_network_bipartite.png" alt="Bipartite network" loading="lazy"></a>
+<figcaption><b>197 · Bipartite network</b><span>Two node classes on opposing layouts.</span>
+<small>空间与网络 · source,target,weight · QA not run</small>
+<span class="links"><a href="197_network_bipartite.pdf">PDF</a><a href="197_network_bipartite.png">PNG</a>
+<a href="197_network_bipartite.svg">SVG</a><a href="197_network_bipartite.xlsx">Excel</a>
+<a href="197_network_bipartite.py">Python</a><a href="197_network_bipartite.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="198 Directed network Directional edges with arrow encoding.">
+<a href="198_network_directed.png"><img src="198_network_directed.png" alt="Directed network" loading="lazy"></a>
+<figcaption><b>198 · Directed network</b><span>Directional edges with arrow encoding.</span>
+<small>空间与网络 · source,target,weight · QA not run</small>
+<span class="links"><a href="198_network_directed.pdf">PDF</a><a href="198_network_directed.png">PNG</a>
+<a href="198_network_directed.svg">SVG</a><a href="198_network_directed.xlsx">Excel</a>
+<a href="198_network_directed.py">Python</a><a href="198_network_directed.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="199 Degree distribution Node degree frequency and tail shape.">
+<a href="199_network_degree_distribution.png"><img src="199_network_degree_distribution.png" alt="Degree distribution" loading="lazy"></a>
+<figcaption><b>199 · Degree distribution</b><span>Node degree frequency and tail shape.</span>
+<small>空间与网络 · degree · QA not run</small>
+<span class="links"><a href="199_network_degree_distribution.pdf">PDF</a><a href="199_network_degree_distribution.png">PNG</a>
+<a href="199_network_degree_distribution.svg">SVG</a><a href="199_network_degree_distribution.xlsx">Excel</a>
+<a href="199_network_degree_distribution.py">Python</a><a href="199_network_degree_distribution.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="200 Centrality ranking Ranked node centrality with direct labels.">
+<a href="200_network_centrality.png"><img src="200_network_centrality.png" alt="Centrality ranking" loading="lazy"></a>
+<figcaption><b>200 · Centrality ranking</b><span>Ranked node centrality with direct labels.</span>
+<small>空间与网络 · node,centrality · QA not run</small>
+<span class="links"><a href="200_network_centrality.pdf">PDF</a><a href="200_network_centrality.png">PNG</a>
+<a href="200_network_centrality.svg">SVG</a><a href="200_network_centrality.xlsx">Excel</a>
+<a href="200_network_centrality.py">Python</a><a href="200_network_centrality.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="201 Hierarchical dendrogram Agglomerative hierarchy and leaf labels.">
+<a href="201_tree_dendrogram.png"><img src="201_tree_dendrogram.png" alt="Hierarchical dendrogram" loading="lazy"></a>
+<figcaption><b>201 · Hierarchical dendrogram</b><span>Agglomerative hierarchy and leaf labels.</span>
+<small>空间与网络 · leaf,height,parent · QA not run</small>
+<span class="links"><a href="201_tree_dendrogram.pdf">PDF</a><a href="201_tree_dendrogram.png">PNG</a>
+<a href="201_tree_dendrogram.svg">SVG</a><a href="201_tree_dendrogram.xlsx">Excel</a>
+<a href="201_tree_dendrogram.py">Python</a><a href="201_tree_dendrogram.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="202 Phylogenetic tree + scale Branch lengths, topology and scale bar.">
+<a href="202_tree_phylogeny.png"><img src="202_tree_phylogeny.png" alt="Phylogenetic tree + scale" loading="lazy"></a>
+<figcaption><b>202 · Phylogenetic tree + scale</b><span>Branch lengths, topology and scale bar.</span>
+<small>空间与网络 · parent,child,length · QA not run</small>
+<span class="links"><a href="202_tree_phylogeny.pdf">PDF</a><a href="202_tree_phylogeny.png">PNG</a>
+<a href="202_tree_phylogeny.svg">SVG</a><a href="202_tree_phylogeny.xlsx">Excel</a>
+<a href="202_tree_phylogeny.py">Python</a><a href="202_tree_phylogeny.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="203 Circular tree Radial hierarchy with readable leaf labels.">
+<a href="203_tree_circular.png"><img src="203_tree_circular.png" alt="Circular tree" loading="lazy"></a>
+<figcaption><b>203 · Circular tree</b><span>Radial hierarchy with readable leaf labels.</span>
+<small>空间与网络 · parent,child,length · QA not run</small>
+<span class="links"><a href="203_tree_circular.pdf">PDF</a><a href="203_tree_circular.png">PNG</a>
+<a href="203_tree_circular.svg">SVG</a><a href="203_tree_circular.xlsx">Excel</a>
+<a href="203_tree_circular.py">Python</a><a href="203_tree_circular.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="204 Multichannel image + scale Separated channels and merged view with scale.">
+<a href="204_image_multichannel.png"><img src="204_image_multichannel.png" alt="Multichannel image + scale" loading="lazy"></a>
+<figcaption><b>204 · Multichannel image + scale</b><span>Separated channels and merged view with scale.</span>
+<small>空间与网络 · x,y · QA not run</small>
+<span class="links"><a href="204_image_multichannel.pdf">PDF</a><a href="204_image_multichannel.png">PNG</a>
+<a href="204_image_multichannel.svg">SVG</a><a href="204_image_multichannel.xlsx">Excel</a>
+<a href="204_image_multichannel.py">Python</a><a href="204_image_multichannel.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="205 Image + ROI quantification Regions of interest paired with measured values.">
+<a href="205_image_roi_quantification.png"><img src="205_image_roi_quantification.png" alt="Image + ROI quantification" loading="lazy"></a>
+<figcaption><b>205 · Image + ROI quantification</b><span>Regions of interest paired with measured values.</span>
+<small>空间与网络 · image,roi,value · QA not run</small>
+<span class="links"><a href="205_image_roi_quantification.pdf">PDF</a><a href="205_image_roi_quantification.png">PNG</a>
+<a href="205_image_roi_quantification.svg">SVG</a><a href="205_image_roi_quantification.xlsx">Excel</a>
+<a href="205_image_roi_quantification.py">Python</a><a href="205_image_roi_quantification.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="spatial_network" data-search="206 Colocalization scatter Two channel intensities and correlation threshold.">
+<a href="206_image_colocalization.png"><img src="206_image_colocalization.png" alt="Colocalization scatter" loading="lazy"></a>
+<figcaption><b>206 · Colocalization scatter</b><span>Two channel intensities and correlation threshold.</span>
+<small>空间与网络 · channel1,channel2 · QA not run</small>
+<span class="links"><a href="206_image_colocalization.pdf">PDF</a><a href="206_image_colocalization.png">PNG</a>
+<a href="206_image_colocalization.svg">SVG</a><a href="206_image_colocalization.xlsx">Excel</a>
+<a href="206_image_colocalization.py">Python</a><a href="206_image_colocalization.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="207 Decision tree Branching decisions and terminal outcomes.">
+<a href="207_concept_decision_tree.png"><img src="207_concept_decision_tree.png" alt="Decision tree" loading="lazy"></a>
+<figcaption><b>207 · Decision tree</b><span>Branching decisions and terminal outcomes.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="207_concept_decision_tree.pdf">PDF</a><a href="207_concept_decision_tree.png">PNG</a>
+<a href="207_concept_decision_tree.svg">SVG</a><a href="207_concept_decision_tree.xlsx">Excel</a>
+<a href="207_concept_decision_tree.py">Python</a><a href="207_concept_decision_tree.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="208 Study design schematic Cohorts, assays, time points and analysis units.">
+<a href="208_concept_study_design.png"><img src="208_concept_study_design.png" alt="Study design schematic" loading="lazy"></a>
+<figcaption><b>208 · Study design schematic</b><span>Cohorts, assays, time points and analysis units.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="208_concept_study_design.pdf">PDF</a><a href="208_concept_study_design.png">PNG</a>
+<a href="208_concept_study_design.svg">SVG</a><a href="208_concept_study_design.xlsx">Excel</a>
+<a href="208_concept_study_design.py">Python</a><a href="208_concept_study_design.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="209 Mechanism schematic skeleton Compartments, molecular nodes and supported/unknown links.">
+<a href="209_concept_mechanism.png"><img src="209_concept_mechanism.png" alt="Mechanism schematic skeleton" loading="lazy"></a>
+<figcaption><b>209 · Mechanism schematic skeleton</b><span>Compartments, molecular nodes and supported/unknown links.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="209_concept_mechanism.pdf">PDF</a><a href="209_concept_mechanism.png">PNG</a>
+<a href="209_concept_mechanism.svg">SVG</a><a href="209_concept_mechanism.xlsx">Excel</a>
+<a href="209_concept_mechanism.py">Python</a><a href="209_concept_mechanism.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="210 Main-figure multipanel Hero result plus quantification and model summary.">
+<a href="210_multipanel_main_figure.png"><img src="210_multipanel_main_figure.png" alt="Main-figure multipanel" loading="lazy"></a>
+<figcaption><b>210 · Main-figure multipanel</b><span>Hero result plus quantification and model summary.</span>
+<small>概念、流程与复合图 · panel-specific tables · QA not run</small>
+<span class="links"><a href="210_multipanel_main_figure.pdf">PDF</a><a href="210_multipanel_main_figure.png">PNG</a>
+<a href="210_multipanel_main_figure.svg">SVG</a><a href="210_multipanel_main_figure.xlsx">Excel</a>
+<a href="210_multipanel_main_figure.py">Python</a><a href="210_multipanel_main_figure.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="211 Supplementary multipanel QC, sensitivity and replication panels.">
+<a href="211_multipanel_supplementary.png"><img src="211_multipanel_supplementary.png" alt="Supplementary multipanel" loading="lazy"></a>
+<figcaption><b>211 · Supplementary multipanel</b><span>QC, sensitivity and replication panels.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="211_multipanel_supplementary.pdf">PDF</a><a href="211_multipanel_supplementary.png">PNG</a>
+<a href="211_multipanel_supplementary.svg">SVG</a><a href="211_multipanel_supplementary.xlsx">Excel</a>
+<a href="211_multipanel_supplementary.py">Python</a><a href="211_multipanel_supplementary.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="212 Hero + inset composite Main relationship with magnified subset and marginal summary.">
+<a href="212_multipanel_hero_inset.png"><img src="212_multipanel_hero_inset.png" alt="Hero + inset composite" loading="lazy"></a>
+<figcaption><b>212 · Hero + inset composite</b><span>Main relationship with magnified subset and marginal summary.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="212_multipanel_hero_inset.pdf">PDF</a><a href="212_multipanel_hero_inset.png">PNG</a>
+<a href="212_multipanel_hero_inset.svg">SVG</a><a href="212_multipanel_hero_inset.xlsx">Excel</a>
+<a href="212_multipanel_hero_inset.py">Python</a><a href="212_multipanel_hero_inset.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="213 Data QC multipanel Library complexity, missingness and sample correlation roles.">
+<a href="213_multipanel_qc.png"><img src="213_multipanel_qc.png" alt="Data QC multipanel" loading="lazy"></a>
+<figcaption><b>213 · Data QC multipanel</b><span>Library complexity, missingness and sample correlation roles.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="213_multipanel_qc.pdf">PDF</a><a href="213_multipanel_qc.png">PNG</a>
+<a href="213_multipanel_qc.svg">SVG</a><a href="213_multipanel_qc.xlsx">Excel</a>
+<a href="213_multipanel_qc.py">Python</a><a href="213_multipanel_qc.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="214 Missingness pattern heatmap Missing/observed indicators by sample and variable.">
+<a href="214_data_missingness.png"><img src="214_data_missingness.png" alt="Missingness pattern heatmap" loading="lazy"></a>
+<figcaption><b>214 · Missingness pattern heatmap</b><span>Missing/observed indicators by sample and variable.</span>
+<small>概念、流程与复合图 · sample,variable,missing · QA not run</small>
+<span class="links"><a href="214_data_missingness.pdf">PDF</a><a href="214_data_missingness.png">PNG</a>
+<a href="214_data_missingness.svg">SVG</a><a href="214_data_missingness.xlsx">Excel</a>
+<a href="214_data_missingness.py">Python</a><a href="214_data_missingness.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="concept" data-search="215 Data provenance flow Raw input, filters, derived data and outputs.">
+<a href="215_concept_data_provenance.png"><img src="215_concept_data_provenance.png" alt="Data provenance flow" loading="lazy"></a>
+<figcaption><b>215 · Data provenance flow</b><span>Raw input, filters, derived data and outputs.</span>
+<small>概念、流程与复合图 · x,y · QA not run</small>
+<span class="links"><a href="215_concept_data_provenance.pdf">PDF</a><a href="215_concept_data_provenance.png">PNG</a>
+<a href="215_concept_data_provenance.svg">SVG</a><a href="215_concept_data_provenance.xlsx">Excel</a>
+<a href="215_concept_data_provenance.py">Python</a><a href="215_concept_data_provenance.source.tsv">TSV</a></span>
+</figcaption></figure><figure data-group="prediction" data-search="216 Forest + heatmap composite Effect estimates alongside a compact study-level matrix.">
+<a href="216_forest_heatmap_composite.png"><img src="216_forest_heatmap_composite.png" alt="Forest + heatmap composite" loading="lazy"></a>
+<figcaption><b>216 · Forest + heatmap composite</b><span>Effect estimates alongside a compact study-level matrix.</span>
+<small>不确定性与预测 · effect table and study covariates · QA not run</small>
+<span class="links"><a href="216_forest_heatmap_composite.pdf">PDF</a><a href="216_forest_heatmap_composite.png">PNG</a>
+<a href="216_forest_heatmap_composite.svg">SVG</a><a href="216_forest_heatmap_composite.xlsx">Excel</a>
+<a href="216_forest_heatmap_composite.py">Python</a><a href="216_forest_heatmap_composite.source.tsv">TSV</a></span>
+</figcaption></figure></div></main>
+<script>
+const q=document.getElementById('q'), group=document.getElementById('group');
+function filter(){const term=q.value.toLowerCase();let n=0;document.querySelectorAll('figure').forEach(f=>{
+const show=(!group.value||f.dataset.group===group.value)&&(!term||f.dataset.search.toLowerCase().includes(term));
+f.hidden=!show;if(show)n++;});document.getElementById('count').textContent=n+' charts';}
+q.addEventListener('input',filter);group.addEventListener('change',filter);
+</script></body></html>

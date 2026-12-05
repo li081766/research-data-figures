@@ -1,0 +1,57 @@
+{
+  "chart_id": "160",
+  "caption": "GSEA running enrichment. Running score, hit positions and ranking metric.",
+  "statistics": {
+    "ranked_genes": 2000,
+    "hits": 45,
+    "max_running_score": 0.31685000000000135,
+    "min_running_score": -0.010149999999999994,
+    "nes_computed": false,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "160",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 105,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 4.133858267716536
+  },
+  "png_dpi": 600,
+  "source_rows": 2000,
+  "input_rows": 2000,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/160_gsea_running_score.pdf",
+    "pages": 1,
+    "text_characters": 291,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "160_gsea_running_score.pdf",
+    ".svg": "160_gsea_running_score.svg",
+    ".png": "160_gsea_running_score.png",
+    ".source.tsv": "160_gsea_running_score.source.tsv",
+    ".xlsx": "160_gsea_running_score.xlsx",
+    ".py": "160_gsea_running_score.py",
+    ".manifest.json": "160_gsea_running_score.manifest.json"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "chart_id": "179",
+  "caption": "Cell-type composition bars. Estimated cell fractions per sample; uncertainty stated.",
+  "statistics": {
+    "samples": 8,
+    "cell_types": 4,
+    "sample_sum_min": 0.9999999999999998,
+    "sample_sum_max": 1.0000000000000002,
+    "renormalized": false,
+    "uncertainty_computed": false,
+    "demo": true,
+    "clinical_not_validated": true,
+    "chart_id": "179",
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 183.0,
+    "height_mm": 100,
+    "mode": "double",
+    "width_in": 7.204724409448819,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 32,
+  "input_rows": 32,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/179_deconvolution_stacked.pdf",
+    "pages": 1,
+    "text_characters": 241,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "179_deconvolution_stacked.pdf",
+    ".svg": "179_deconvolution_stacked.svg",
+    ".png": "179_deconvolution_stacked.png",
+    ".source.tsv": "179_deconvolution_stacked.source.tsv",
+    ".xlsx": "179_deconvolution_stacked.xlsx",
+    ".py": "179_deconvolution_stacked.py",
+    ".manifest.json": "179_deconvolution_stacked.manifest.json"
+  }
+}

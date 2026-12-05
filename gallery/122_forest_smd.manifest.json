@@ -1,0 +1,63 @@
+{
+  "chart_id": "122",
+  "caption": "Standardized mean difference forest. Comparable effect sizes and 95% CIs.",
+  "statistics": {
+    "outcomes": 12,
+    "reference": 0,
+    "thresholds": [
+      -0.8,
+      -0.5,
+      -0.2,
+      0.2,
+      0.5,
+      0.8
+    ],
+    "point_size": "inverse CI width; illustrative precision encoding",
+    "demo": true,
+    "chart_id": "122",
+    "source_rows": 12,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 100,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.937007874015748
+  },
+  "png_dpi": 600,
+  "source_rows": 12,
+  "input_rows": null,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/122_forest_smd.pdf",
+    "pages": 1,
+    "text_characters": 500,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 15,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "122_forest_smd.pdf",
+    ".svg": "122_forest_smd.svg",
+    ".png": "122_forest_smd.png",
+    ".source.tsv": "122_forest_smd.source.tsv",
+    ".xlsx": "122_forest_smd.xlsx",
+    ".py": "122_forest_smd.py",
+    ".manifest.json": "122_forest_smd.manifest.json"
+  }
+}

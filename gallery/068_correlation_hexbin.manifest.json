@@ -1,0 +1,54 @@
+{
+  "chart_id": "068",
+  "caption": "Hexbin density. Binned point counts for large tables.",
+  "statistics": {
+    "demo": true,
+    "rows": 360,
+    "excluded_missing": 0,
+    "gridsize": 26,
+    "bins_with_observations": 187,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 86.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 3.3858267716535435
+  },
+  "png_dpi": 600,
+  "source_rows": 360,
+  "input_rows": 360,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/068_correlation_hexbin.pdf",
+    "pages": 1,
+    "text_characters": 127,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 17,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "068_correlation_hexbin.pdf",
+    ".svg": "068_correlation_hexbin.svg",
+    ".png": "068_correlation_hexbin.png",
+    ".source.tsv": "068_correlation_hexbin.source.tsv",
+    ".xlsx": "068_correlation_hexbin.xlsx",
+    ".py": "068_correlation_hexbin.py",
+    ".manifest.json": "068_correlation_hexbin.manifest.json"
+  }
+}

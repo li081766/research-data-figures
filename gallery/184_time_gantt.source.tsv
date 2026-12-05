@@ -1,0 +1,9 @@
+id	start	end	group
+Cohort QC	0	2	QC
+Library prep	2	6	Wet lab
+Sequencing	5	9	Wet lab
+Alignment	8	12	Computation
+Peak calling	10	14	Computation
+Integration	13	17	Computation
+Validation	16	20	Validation
+Visualization	19	23	Output

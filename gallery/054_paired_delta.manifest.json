@@ -1,0 +1,56 @@
+{
+  "chart_id": "054",
+  "caption": "Paired delta distribution. Within-subject changes and zero reference.",
+  "statistics": {
+    "demo": true,
+    "rows": 28,
+    "excluded_missing": 0,
+    "mean_delta": 0.6149668061154834,
+    "ci95_half_width": 0.23024120464558928,
+    "median_delta": 0.6776893736821137,
+    "n_pairs": 28,
+    "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
+  },
+  "size": {
+    "width_mm": 120.0,
+    "height_mm": 74.0,
+    "mode": "single",
+    "width_in": 4.724409448818898,
+    "height_in": 2.9133858267716537
+  },
+  "png_dpi": 600,
+  "source_rows": 28,
+  "input_rows": 28,
+  "inputs": [],
+  "filters": {},
+  "pdf_audit": {
+    "pdf": "gallery/054_paired_delta.pdf",
+    "pages": 1,
+    "text_characters": 119,
+    "minimum_glyph_pt": 6.5,
+    "small_glyph_sizes_pt": [],
+    "required_text_missing": [],
+    "fonts": [
+      {
+        "xref": 16,
+        "ext": "ttf",
+        "type": "Type0",
+        "basefont": "GOFYPY+ArialMT",
+        "embedded": true
+      }
+    ],
+    "non_outlined_text": true,
+    "font_embedding_check": true,
+    "pass": true
+  },
+  "panel_alignment": "not requested",
+  "artifacts": {
+    ".pdf": "054_paired_delta.pdf",
+    ".svg": "054_paired_delta.svg",
+    ".png": "054_paired_delta.png",
+    ".source.tsv": "054_paired_delta.source.tsv",
+    ".xlsx": "054_paired_delta.xlsx",
+    ".py": "054_paired_delta.py",
+    ".manifest.json": "054_paired_delta.manifest.json"
+  }
+}
