@@ -18,6 +18,9 @@ figures/
 reproduced/
 *.cleaned.tsv
 
+# Unrelated local projects must never be committed to this skill repository
+projects/
+
 # Secrets and environment files
 .env
 .env.*

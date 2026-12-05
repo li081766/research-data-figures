@@ -5,10 +5,10 @@
     "demo": true
   },
   "size": {
-    "width_mm": 119.89,
+    "width_mm": 98.0,
     "height_mm": 71.88,
-    "mode": "gallery",
-    "width_in": 4.72007874015748,
+    "mode": "balanced",
+    "width_in": 3.8582677165354333,
     "height_in": 2.8299212598425196
   },
   "png_dpi": 600,
@@ -22,7 +22,7 @@
   "pdf_audit": {
     "pdf": "gallery/44_differential_effect_comparison.pdf",
     "pages": 1,
-    "text_characters": 139,
+    "text_characters": 129,
     "minimum_glyph_pt": 8.0,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],

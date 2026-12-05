@@ -14,11 +14,11 @@
     "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
   },
   "size": {
-    "width_mm": 120.0,
-    "height_mm": 121.0,
+    "width_mm": 105.0,
+    "height_mm": 119.0,
     "mode": "single",
-    "width_in": 4.724409448818898,
-    "height_in": 4.7637795275590555
+    "width_in": 4.133858267716536,
+    "height_in": 4.685039370078741
   },
   "png_dpi": 600,
   "source_rows": 10,
@@ -28,7 +28,7 @@
   "pdf_audit": {
     "pdf": "gallery/158_enrichment_dot.pdf",
     "pages": 1,
-    "text_characters": 334,
+    "text_characters": 326,
     "minimum_glyph_pt": 6.5,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],

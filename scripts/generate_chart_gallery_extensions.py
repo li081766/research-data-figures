@@ -41,6 +41,8 @@ def finish(num, name, fig, df, kind, required=(), code_module=None, code_functio
     w, h = fig.get_figwidth()*25.4, fig.get_figheight()*25.4
     size = SizeSpec(round(w,2), round(h,2), 'gallery')
     chart_spec = get_chart(int(num))
+    from nature_style import refine_figure_aspect
+    size = refine_figure_aspect(fig, chart_spec)
     code_path = OUT / f'{num}_{name}.py'
     function_name = code_function or inspect.currentframe().f_back.f_code.co_name
     generate_reproduction_script(code_path, chart_spec,
@@ -55,7 +57,7 @@ def finish(num, name, fig, df, kind, required=(), code_module=None, code_functio
 
 
 def single(h=72):
-    width = 89 if os.environ.get('FIGURE_VENUE', 'standard') == 'nature' else 120
+    width = 89 if os.environ.get('FIGURE_VENUE', 'standard') == 'nature' else 105
     return new_axes(SizeSpec(width,h,'single'))
 def double(h=85): return new_axes(SizeSpec(183,h,'double'))
 

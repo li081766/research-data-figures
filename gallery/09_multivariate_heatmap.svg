@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="339.84pt" height="249.12pt" viewBox="0 0 339.84 249.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="232.440945pt" height="249.12pt" viewBox="0 0 232.440945 249.12" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-05T19:30:27.582997</dc:date>
+    <dc:date>2026-12-05T23:09:12.622917</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +22,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 249.12 
-L 339.84 249.12 
-L 339.84 0 
+L 232.440945 249.12 
+L 232.440945 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -31,45 +31,45 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 45.18774 235.30351 
-L 294.178192 235.30351 
-L 294.178192 11.984406 
+L 193.531104 235.30351 
+L 193.531104 11.984406 
 L 45.18774 11.984406 
 z
 " style="fill: #ffffff"/>
    </g>
-   <g clip-path="url(#pf9e4420674)">
+   <g clip-path="url(#p7514158938)">
     <image xlink:href="data:image/png;base64,
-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" id="image6cb0904119" transform="scale(1 -1) translate(0 -223.56)" x="45.18774" y="-11.74351" width="249.12" height="223.56"/>
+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" id="image8e91177b25" transform="scale(1 -1) translate(0 -223.56)" x="45.18774" y="-11.74351" width="148.68" height="223.56"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1"/>
      <g id="text_1">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="70.086785" y="244.52976" transform="rotate(-0 70.086785 244.52976)">S1</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="60.022076" y="244.52976" transform="rotate(-0 60.022076 244.52976)">S1</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="119.884876" y="244.52976" transform="rotate(-0 119.884876 244.52976)">S2</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="89.690749" y="244.52976" transform="rotate(-0 89.690749 244.52976)">S2</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3"/>
      <g id="text_3">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="169.682966" y="244.52976" transform="rotate(-0 169.682966 244.52976)">S3</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="119.359422" y="244.52976" transform="rotate(-0 119.359422 244.52976)">S3</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4"/>
      <g id="text_4">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="219.481057" y="244.52976" transform="rotate(-0 219.481057 244.52976)">S4</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="149.028094" y="244.52976" transform="rotate(-0 149.028094 244.52976)">S4</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5"/>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="269.279147" y="244.52976" transform="rotate(-0 269.279147 244.52976)">S5</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #33383f" x="178.696767" y="244.52976" transform="rotate(-0 178.696767 244.52976)">S5</text>
      </g>
     </g>
    </g>
@@ -190,102 +190,102 @@ L 45.18774 11.984406
    </g>
    <g id="patch_4">
     <path d="M 45.18774 235.30351 
-L 294.178192 235.30351 
+L 193.531104 235.30351 
 " style="fill: none; stroke: #33383f; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_24">
-    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #556677" x="47.677645" y="7.371807" transform="rotate(-0 47.677645 7.371807)">DEMO · synthetic data</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #556677" x="46.671174" y="7.371807" transform="rotate(-0 46.671174 7.371807)">DEMO · synthetic data</text>
    </g>
   </g>
   <g id="axes_2">
    <g id="patch_5">
-    <path d="M 301.647906 210.790616 
-L 310.362572 210.790616 
-L 310.362572 36.497299 
-L 301.647906 36.497299 
+    <path d="M 197.981404 175.564135 
+L 203.173422 175.564135 
+L 203.173422 71.723781 
+L 197.981404 71.723781 
 z
 " style="fill: #ffffff"/>
    </g>
    <image xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAABgAAAHlCAYAAADvDDyLAAACwElEQVR4nO1c0ZUjMQgDja+fa+n6r8HmOhj2R5sISwXAkyWEnWQ3//z9V0EEgoyVeKgNQK0eZvADWIMWKx/1OYAnefwcrASXBKjVw3H9A1iDG+I6HdcNvDJb2EUtfEQtHHYtvHBa2EU3ZBGQ8i5KcoNUPyJY5PE2Bd9Fqc4g5TVIeQaQZ5DkFssLp4MH7YqoSHUGKa9ByjOAPIMkz8FibzRwy8cIkSHPINUZQF8DqDN4zGC8Bssif17k5UEbP2j4BQagNgC1egzRIKkNQK0eMxikV+Z4kZc8g8cMGliDFnbRBS5ajor5IoNaPWYwSHUGkGfwcAmEP1r+ghcObNMGtmkLu6iFF84N1xY4TS84IqgzgPzN7pF3EeQZPPo/YEp5DVKdAfjf4QQV4JaPCTZN+YWDsAbv8LWlheeghbPo89f3Ra4fXpl3RAUXINePCT+uT24DcMuH5+CGOVgDbBpcgFw/JmiQjut3eA5a+NOWb3BRUf8jeKyoI39ER5xBDGBQ1AagVo8RGqQ8gzCD8RqsOOo2Tdu0gRfODWGX8gzCDMZrsAbY9MgzKL8P3uG4buG4/oos2uIMipymS/+IQp5BbXUGob/0j7oGJc8g5F1UAzTY1AaQd9GaENeb2gDU6jGCQcmHXchrEPIMyi4a76I1YeEcagNQq8eQqNjUBqBWjxFhV9sM3mEXfd5FS9+mR35llsOugeP6Bhcd+SwqM5hv07LIn4+KYxe9w99ltnAWXZCma8Ct4sgz2PoMitoA1OoxZA5KXoOiNgC1eniSr3DR0o/rIx8VJR8VR95FJa9ByTM4+i46+hoUt0Hpi7wt8jv8Tr7jfVDUBqBWjxFZdAZoUNwGR/4PP/cABkEFuOXDGvSwBi08Bxdk0XLYzRcZ3PLhhdPDGrTwHHzDGy3IDbbfBw0cFS0cFS18bWnhLGpBd9F/aSxPXNyEClkAAAAASUVORK5CYII=" id="image7c3f925e41" transform="scale(1 -1) translate(0 -174.6)" x="301.68" y="-36.36" width="8.64" height="174.6"/>
+iVBORw0KGgoAAAANSUhEUgAAAA4AAAEhCAYAAABPxZGGAAABrElEQVR4nO2a0W3DQAxDKZ66T1fq/jOcVKAj0AhdnZ1/gpT0pMRG4uv7pyF8MrgUHSipcMExbxAuUchBNVIbJSUVHgJA2KPS7chHAMDzyQk7AGRowpCFEWOiUo0aYV/kMAupO0IUxvHkUFLhAnI5iZxwI8c5AMSc7Viv8AMA5KSu0u4YbmG4L8Cy15iDxsEpQkoqjKox5+xjyr+slqbDDU9za0xzUq6R/qgx5gJwTHPyQo0Ysh2UVPhrDuwAhNuR9mfksF9ymKOmvB0RD6gRGPM+J1RH2N88hOwI0RGyY9gBgJfVvDCOcDvi/K+AaOl/BEh0qY5ldsT5NVJS4VpXSxTWlK7mHHI4CYC2A1AvAP/qAmxN2OV2hBx1y47lvgAlj2OrjmV33O6o2xyVkgpP2ceaEpWSCnfcnPSfjtb3sdzCcl/yttdYKnJ9/hyz9vkA9Jw51g1RtxuAmjOOPQi5HnMBSo7ac7ra9tPRqmObASj7ONq9HfkAyCmpcKnGki95i47bvsjbDnm7AdjqW+ut6fA6fqKr1GR453gIq9T8gNSOIyY1J+c4UpPdEfUXhT9N1Ac3udMAAAAASUVORK5CYII=" id="image1dde4c04e0" transform="scale(1 -1) translate(0 -104.04)" x="198" y="-71.64" width="5.04" height="104.04"/>
    <g id="matplotlib.axis_3"/>
    <g id="matplotlib.axis_4">
     <g id="ytick_19">
      <g id="line2d_24">
       <defs>
-       <path id="mfd485b06a3" d="M 0 0 
+       <path id="mf95301adcb" d="M 0 0 
 L 2.2 0 
 " style="stroke: #000000; stroke-width: 0.5"/>
       </defs>
       <g>
-       <use xlink:href="#mfd485b06a3" x="310.362572" y="193.361284" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mf95301adcb" x="203.173422" y="165.1801" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_25">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="316.062572" y="196.224409" transform="rotate(-0 316.062572 196.224409)">-2</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="208.873422" y="168.043225" transform="rotate(-0 208.873422 168.043225)">-2</text>
      </g>
     </g>
     <g id="ytick_20">
      <g id="line2d_25">
       <g>
-       <use xlink:href="#mfd485b06a3" x="310.362572" y="158.502621" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mf95301adcb" x="203.173422" y="144.412029" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_26">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="316.062572" y="161.365746" transform="rotate(-0 316.062572 161.365746)">-1</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="208.873422" y="147.275154" transform="rotate(-0 208.873422 147.275154)">-1</text>
      </g>
     </g>
     <g id="ytick_21">
      <g id="line2d_26">
       <g>
-       <use xlink:href="#mfd485b06a3" x="310.362572" y="123.643958" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mf95301adcb" x="203.173422" y="123.643958" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_27">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="316.062572" y="126.507083" transform="rotate(-0 316.062572 126.507083)">0</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="208.873422" y="126.507083" transform="rotate(-0 208.873422 126.507083)">0</text>
      </g>
     </g>
     <g id="ytick_22">
      <g id="line2d_27">
       <g>
-       <use xlink:href="#mfd485b06a3" x="310.362572" y="88.785294" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mf95301adcb" x="203.173422" y="102.875887" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_28">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="316.062572" y="91.648419" transform="rotate(-0 316.062572 91.648419)">1</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="208.873422" y="105.739012" transform="rotate(-0 208.873422 105.739012)">1</text>
      </g>
     </g>
     <g id="ytick_23">
      <g id="line2d_28">
       <g>
-       <use xlink:href="#mfd485b06a3" x="310.362572" y="53.926631" style="stroke: #000000; stroke-width: 0.5"/>
+       <use xlink:href="#mf95301adcb" x="203.173422" y="82.107816" style="stroke: #000000; stroke-width: 0.5"/>
       </g>
      </g>
      <g id="text_29">
-      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="316.062572" y="56.789756" transform="rotate(-0 316.062572 56.789756)">2</text>
+      <text style="font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start" x="208.873422" y="84.970941" transform="rotate(-0 208.873422 84.970941)">2</text>
      </g>
     </g>
     <g id="text_30">
-     <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="334.332884" y="123.643958" transform="rotate(-90 334.332884 123.643958)">Z score</text>
+     <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="227.143735" y="123.643958" transform="rotate(-90 227.143735 123.643958)">Z score</text>
     </g>
    </g>
    <g id="LineCollection_1"/>
    <g id="patch_6">
-    <path d="M 301.647906 210.790616 
-L 306.005239 210.790616 
-L 310.362572 210.790616 
-L 310.362572 36.497299 
-L 306.005239 36.497299 
-L 301.647906 36.497299 
-L 301.647906 210.790616 
+    <path d="M 197.981404 175.564135 
+L 200.577413 175.564135 
+L 203.173422 175.564135 
+L 203.173422 71.723781 
+L 200.577413 71.723781 
+L 197.981404 71.723781 
+L 197.981404 175.564135 
 z
 " style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pf9e4420674">
-   <rect x="45.18774" y="11.984406" width="248.990452" height="223.319104"/>
+  <clipPath id="p7514158938">
+   <rect x="45.18774" y="11.984406" width="148.343364" height="223.319104"/>
   </clipPath>
  </defs>
 </svg>

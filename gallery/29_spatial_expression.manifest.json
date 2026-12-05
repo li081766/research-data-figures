@@ -6,10 +6,10 @@
     "purpose": "Synthetic gallery data"
   },
   "size": {
-    "width_mm": 119.89,
+    "width_mm": 82.0,
     "height_mm": 67.82,
-    "mode": "gallery",
-    "width_in": 4.72007874015748,
+    "mode": "balanced",
+    "width_in": 3.2283464566929134,
     "height_in": 2.6700787401574804
   },
   "png_dpi": 600,
@@ -22,7 +22,7 @@
   "pdf_audit": {
     "pdf": "gallery/29_spatial_expression.pdf",
     "pages": 1,
-    "text_characters": 145,
+    "text_characters": 129,
     "minimum_glyph_pt": 6.0,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],

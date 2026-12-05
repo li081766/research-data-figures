@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-05T19:26:08.591288</dc:date>
+    <dc:date>2026-12-05T23:06:16.408066</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ C 86.942524 103.144075 82.608952 113.606243 82.608952 124.513683
 C 82.608952 135.421123 86.942524 145.883291 94.655249 153.596016 
 C 102.367974 161.30874 112.830142 165.642312 123.737581 165.642312 
 z
-" clip-path="url(#p128272caf1)" style="fill: #dd7733; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p8955b2d565)" style="fill: #dd7733; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 190.07408 162.497952 
@@ -53,7 +53,7 @@ C 156.092073 104.777822 152.089811 114.440137 152.089811 124.513683
 C 152.089811 134.587229 156.092073 144.249545 163.215146 151.372617 
 C 170.338218 158.49569 180.000534 162.497952 190.07408 162.497952 
 z
-" clip-path="url(#p128272caf1)" style="fill: #4477bb; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p8955b2d565)" style="fill: #4477bb; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 156.905831 221.509204 
@@ -66,7 +66,7 @@ C 124.729487 166.856082 120.939888 176.004982 120.939888 185.543262
 C 120.939888 195.081541 124.729487 204.230442 131.474069 210.975024 
 C 138.218651 217.719606 147.367551 221.509204 156.905831 221.509204 
 z
-" clip-path="url(#p128272caf1)" style="fill: #88ddbb; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p8955b2d565)" style="fill: #88ddbb; opacity: 0.43; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'PingFang SC', 'Noto Sans CJK SC', 'DejaVu Sans', sans-serif; text-anchor: middle" x="83.935682" y="87.29694" transform="rotate(-0 83.935682 87.29694)">Set A</text>
@@ -269,7 +269,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p128272caf1">
+  <clipPath id="p8955b2d565">
    <rect x="44.133783" y="52.870265" width="225.544094" height="199.009495"/>
   </clipPath>
  </defs>

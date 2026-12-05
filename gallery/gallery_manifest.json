@@ -4,7 +4,7 @@
     "group": "distribution",
     "title": "Histogram + KDE + rug",
     "size_mm": [
-      119.89,
+      88.58,
       63.75
     ],
     "pdf_pass": true
@@ -14,7 +14,7 @@
     "group": "distribution",
     "title": "ECDF",
     "size_mm": [
-      119.89,
+      86.16,
       61.98
     ],
     "pdf_pass": true
@@ -24,7 +24,7 @@
     "group": "distribution",
     "title": "Jitter + boxplot",
     "size_mm": [
-      119.89,
+      98.78,
       67.82
     ],
     "pdf_pass": true
@@ -34,7 +34,7 @@
     "group": "distribution",
     "title": "Paired slope",
     "size_mm": [
-      119.89,
+      91.01,
       61.98
     ],
     "pdf_pass": true
@@ -44,7 +44,7 @@
     "group": "relationship",
     "title": "Dose response",
     "size_mm": [
-      119.89,
+      102.0,
       63.75
     ],
     "pdf_pass": true
@@ -54,7 +54,7 @@
     "group": "relationship",
     "title": "Scatter + regression CI",
     "size_mm": [
-      119.89,
+      82.0,
       63.75
     ],
     "pdf_pass": true
@@ -64,7 +64,7 @@
     "group": "multivariate",
     "title": "Correlation heatmap",
     "size_mm": [
-      119.89,
+      104.9,
       75.95
     ],
     "pdf_pass": true
@@ -74,7 +74,7 @@
     "group": "multivariate",
     "title": "PCA scatter",
     "size_mm": [
-      119.89,
+      82.0,
       65.79
     ],
     "pdf_pass": true
@@ -84,7 +84,7 @@
     "group": "multivariate",
     "title": "Feature heatmap",
     "size_mm": [
-      119.89,
+      82.0,
       87.88
     ],
     "pdf_pass": true
@@ -104,7 +104,7 @@
     "group": "composition",
     "title": "Stacked proportion",
     "size_mm": [
-      119.89,
+      85.53,
       61.98
     ],
     "pdf_pass": true
@@ -114,7 +114,7 @@
     "group": "composition",
     "title": "Waffle chart",
     "size_mm": [
-      119.89,
+      104.9,
       65.79
     ],
     "pdf_pass": true
@@ -124,7 +124,7 @@
     "group": "composition",
     "title": "Ranking lollipop",
     "size_mm": [
-      119.89,
+      104.9,
       81.79
     ],
     "pdf_pass": true
@@ -134,7 +134,7 @@
     "group": "prediction",
     "title": "Forest + CI",
     "size_mm": [
-      119.89,
+      104.9,
       75.95
     ],
     "pdf_pass": true
@@ -144,7 +144,7 @@
     "group": "prediction",
     "title": "Calibration curve",
     "size_mm": [
-      119.89,
+      82.0,
       63.75
     ],
     "pdf_pass": true
@@ -154,7 +154,7 @@
     "group": "prediction",
     "title": "ROC curve",
     "size_mm": [
-      119.89,
+      82.0,
       63.75
     ],
     "pdf_pass": true
@@ -164,7 +164,7 @@
     "group": "prediction",
     "title": "Precision-recall curve",
     "size_mm": [
-      119.89,
+      82.0,
       63.75
     ],
     "pdf_pass": true
@@ -174,7 +174,7 @@
     "group": "clinical",
     "title": "Kaplan-Meier",
     "size_mm": [
-      119.89,
+      88.58,
       63.75
     ],
     "pdf_pass": true
@@ -184,7 +184,7 @@
     "group": "sets_flow",
     "title": "Three-set Venn",
     "size_mm": [
-      119.89,
+      104.9,
       67.82
     ],
     "pdf_pass": true
@@ -194,8 +194,8 @@
     "group": "sets_flow",
     "title": "UpSet",
     "size_mm": [
-      183,
-      105
+      182.88,
+      104.9
     ],
     "pdf_pass": true
   },
@@ -204,7 +204,7 @@
     "group": "sets_flow",
     "title": "Sankey / alluvial",
     "size_mm": [
-      119.89,
+      104.9,
       69.85
     ],
     "pdf_pass": true
@@ -214,7 +214,7 @@
     "group": "time_signal",
     "title": "Time series + CI",
     "size_mm": [
-      119.89,
+      104.9,
       65.79
     ],
     "pdf_pass": true
@@ -224,7 +224,7 @@
     "group": "time_signal",
     "title": "Offset spectra",
     "size_mm": [
-      119.89,
+      104.9,
       67.82
     ],
     "pdf_pass": true
@@ -244,7 +244,7 @@
     "group": "spatial_network",
     "title": "Choropleth schematic",
     "size_mm": [
-      119.89,
+      104.9,
       71.88
     ],
     "pdf_pass": true
@@ -254,7 +254,7 @@
     "group": "spatial_network",
     "title": "Network node-link",
     "size_mm": [
-      119.89,
+      104.9,
       77.98
     ],
     "pdf_pass": true
@@ -264,7 +264,7 @@
     "group": "spatial_network",
     "title": "Tree / phylogeny",
     "size_mm": [
-      119.89,
+      104.9,
       69.85
     ],
     "pdf_pass": true
@@ -274,7 +274,7 @@
     "group": "spatial_network",
     "title": "Image + scale bar",
     "size_mm": [
-      119.89,
+      104.9,
       69.85
     ],
     "pdf_pass": true
@@ -284,7 +284,7 @@
     "group": "spatial_network",
     "title": "Spatial expression",
     "size_mm": [
-      119.89,
+      82.0,
       67.82
     ],
     "pdf_pass": true
@@ -294,7 +294,7 @@
     "group": "relationship",
     "title": "Response surface contour",
     "size_mm": [
-      119.89,
+      92.36,
       67.82
     ],
     "pdf_pass": true
@@ -324,7 +324,7 @@
     "group": "omics",
     "title": "Volcano",
     "size_mm": [
-      119.89,
+      84.19,
       81.79
     ],
     "pdf_pass": true
@@ -334,7 +334,7 @@
     "group": "omics",
     "title": "Manhattan plot",
     "size_mm": [
-      182.88,
+      92.9,
       67.82
     ],
     "pdf_pass": true
@@ -344,7 +344,7 @@
     "group": "omics",
     "title": "Marker dot plot",
     "size_mm": [
-      119.89,
+      104.9,
       91.95
     ],
     "pdf_pass": true
@@ -364,7 +364,7 @@
     "group": "composition",
     "title": "Ternary plot",
     "size_mm": [
-      119.89,
+      85.67,
       77.98
     ],
     "pdf_pass": true
@@ -384,7 +384,7 @@
     "group": "distribution",
     "title": "Dumbbell chart",
     "size_mm": [
-      119.89,
+      104.9,
       81.79
     ],
     "pdf_pass": true
@@ -394,7 +394,7 @@
     "group": "clinical",
     "title": "Swimmer plot",
     "size_mm": [
-      119.89,
+      104.9,
       95.76
     ],
     "pdf_pass": true
@@ -404,7 +404,7 @@
     "group": "prediction",
     "title": "Decision curve",
     "size_mm": [
-      119.89,
+      91.75,
       77.98
     ],
     "pdf_pass": true
@@ -414,7 +414,7 @@
     "group": "clinical",
     "title": "Waterfall plot",
     "size_mm": [
-      182.88,
+      98.0,
       65.79
     ],
     "pdf_pass": true
@@ -424,7 +424,7 @@
     "group": "omics",
     "title": "UMAP embedding",
     "size_mm": [
-      119.89,
+      82.0,
       75.95
     ],
     "pdf_pass": true
@@ -434,7 +434,7 @@
     "group": "omics",
     "title": "Dual-condition effect comparison",
     "size_mm": [
-      119.89,
+      98.0,
       71.88
     ],
     "pdf_pass": true
@@ -444,7 +444,7 @@
     "group": "omics",
     "title": "Grouped enrichment bubble",
     "size_mm": [
-      119.89,
+      104.9,
       85.85
     ],
     "pdf_pass": true
@@ -454,8 +454,8 @@
     "group": "distribution",
     "title": "Raincloud plot",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -464,8 +464,8 @@
     "group": "distribution",
     "title": "Violin + raw points",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -474,8 +474,8 @@
     "group": "distribution",
     "title": "Boxen plot",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -484,8 +484,8 @@
     "group": "distribution",
     "title": "Strip plot",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -494,8 +494,8 @@
     "group": "distribution",
     "title": "Beeswarm plot",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -504,7 +504,7 @@
     "group": "distribution",
     "title": "Ridgeline densities",
     "size_mm": [
-      120.0,
+      105.0,
       105.0
     ],
     "pdf_pass": true
@@ -514,8 +514,8 @@
     "group": "distribution",
     "title": "Bar + raw points",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -524,8 +524,8 @@
     "group": "distribution",
     "title": "Mean + 95% CI",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -534,8 +534,8 @@
     "group": "distribution",
     "title": "Paired delta distribution",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -544,8 +544,8 @@
     "group": "relationship",
     "title": "Repeated-measures interaction",
     "size_mm": [
-      120.0,
-      66
+      82.0,
+      65.79
     ],
     "pdf_pass": true
   },
@@ -554,8 +554,8 @@
     "group": "distribution",
     "title": "Split violin",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -564,8 +564,8 @@
     "group": "relationship",
     "title": "Bland-Altman agreement",
     "size_mm": [
-      120.0,
-      74.0
+      105.0,
+      72.0
     ],
     "pdf_pass": true
   },
@@ -574,8 +574,8 @@
     "group": "relationship",
     "title": "Normal Q-Q plot",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -584,8 +584,8 @@
     "group": "relationship",
     "title": "P-P plot",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -594,8 +594,8 @@
     "group": "time_signal",
     "title": "Lag plot",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -604,8 +604,8 @@
     "group": "time_signal",
     "title": "Autocorrelation function",
     "size_mm": [
-      120.0,
-      74.0
+      100.01,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -614,8 +614,8 @@
     "group": "time_signal",
     "title": "Partial autocorrelation",
     "size_mm": [
-      120.0,
-      74.0
+      100.01,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -624,8 +624,8 @@
     "group": "relationship",
     "title": "LOWESS smooth",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -634,8 +634,8 @@
     "group": "relationship",
     "title": "Segmented regression",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -644,8 +644,8 @@
     "group": "relationship",
     "title": "Robust Theil-Sen fit",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -654,8 +654,8 @@
     "group": "relationship",
     "title": "Polynomial fit + CI",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -664,8 +664,8 @@
     "group": "relationship",
     "title": "2D density contours",
     "size_mm": [
-      120.0,
-      86.0
+      105.0,
+      84.0
     ],
     "pdf_pass": true
   },
@@ -674,8 +674,8 @@
     "group": "relationship",
     "title": "Hexbin density",
     "size_mm": [
-      120.0,
-      86.0
+      97.58,
+      83.82
     ],
     "pdf_pass": true
   },
@@ -704,8 +704,8 @@
     "group": "relationship",
     "title": "Bubble scatter",
     "size_mm": [
-      120.0,
-      76.0
+      83.07,
+      75.95
     ],
     "pdf_pass": true
   },
@@ -724,7 +724,7 @@
     "group": "composition",
     "title": "Slope chart",
     "size_mm": [
-      120.0,
+      105.0,
       110.0
     ],
     "pdf_pass": true
@@ -734,7 +734,7 @@
     "group": "composition",
     "title": "Bump chart",
     "size_mm": [
-      120.0,
+      105.0,
       99.0
     ],
     "pdf_pass": true
@@ -744,8 +744,8 @@
     "group": "time_signal",
     "title": "Area chart",
     "size_mm": [
-      120.0,
-      74.0
+      100.01,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -754,7 +754,7 @@
     "group": "composition",
     "title": "Stacked area",
     "size_mm": [
-      120.0,
+      105.0,
       78.0
     ],
     "pdf_pass": true
@@ -764,7 +764,7 @@
     "group": "time_signal",
     "title": "Event raster",
     "size_mm": [
-      120.0,
+      105.0,
       111.0
     ],
     "pdf_pass": true
@@ -774,8 +774,8 @@
     "group": "relationship",
     "title": "Prediction vs confidence band",
     "size_mm": [
-      120.0,
-      74.0
+      105.0,
+      72.0
     ],
     "pdf_pass": true
   },
@@ -784,8 +784,8 @@
     "group": "relationship",
     "title": "Horizontal error bars",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -794,8 +794,8 @@
     "group": "distribution",
     "title": "Normalized change from baseline",
     "size_mm": [
-      120.0,
-      64
+      82.0,
+      63.75
     ],
     "pdf_pass": true
   },
@@ -814,7 +814,7 @@
     "group": "distribution",
     "title": "Horizontal box + points",
     "size_mm": [
-      120.0,
+      105.0,
       105.0
     ],
     "pdf_pass": true
@@ -824,8 +824,8 @@
     "group": "distribution",
     "title": "Log-scale distribution",
     "size_mm": [
-      120.0,
-      74.0
+      84.76,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -834,8 +834,8 @@
     "group": "distribution",
     "title": "ECDF difference + zero",
     "size_mm": [
-      120.0,
-      74.0
+      86.92,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -844,8 +844,8 @@
     "group": "relationship",
     "title": "Quantile comparison",
     "size_mm": [
-      120.0,
-      74.0
+      100.45,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -854,8 +854,8 @@
     "group": "relationship",
     "title": "Residuals vs fitted",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -864,8 +864,8 @@
     "group": "relationship",
     "title": "Scale-location diagnostic",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -874,7 +874,7 @@
     "group": "relationship",
     "title": "Correlation coefficients",
     "size_mm": [
-      120.0,
+      105.0,
       116.0
     ],
     "pdf_pass": true
@@ -884,8 +884,8 @@
     "group": "relationship",
     "title": "Added-variable plot",
     "size_mm": [
-      120.0,
-      74.0
+      82.0,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -894,8 +894,8 @@
     "group": "relationship",
     "title": "Four-parameter dose-response",
     "size_mm": [
-      120.0,
-      74.0
+      91.64,
+      71.88
     ],
     "pdf_pass": true
   },
@@ -924,8 +924,8 @@
     "group": "multivariate",
     "title": "Sample distance matrix",
     "size_mm": [
-      183.0,
-      105
+      135.38,
+      104.9
     ],
     "pdf_pass": true
   },
@@ -934,7 +934,7 @@
     "group": "multivariate",
     "title": "Covariance matrix",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -944,7 +944,7 @@
     "group": "multivariate",
     "title": "PCA loadings",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -954,8 +954,8 @@
     "group": "multivariate",
     "title": "PCA biplot",
     "size_mm": [
-      183.0,
-      125
+      105.0,
+      105
     ],
     "pdf_pass": true
   },
@@ -964,8 +964,8 @@
     "group": "multivariate",
     "title": "Scree plot",
     "size_mm": [
-      120.0,
-      78
+      101.16,
+      77.98
     ],
     "pdf_pass": true
   },
@@ -974,8 +974,8 @@
     "group": "multivariate",
     "title": "PCoA ordination",
     "size_mm": [
-      120.0,
-      108
+      100.99,
+      107.95
     ],
     "pdf_pass": true
   },
@@ -984,8 +984,8 @@
     "group": "multivariate",
     "title": "NMDS ordination",
     "size_mm": [
-      120.0,
-      108
+      100.99,
+      107.95
     ],
     "pdf_pass": true
   },
@@ -994,8 +994,8 @@
     "group": "multivariate",
     "title": "LDA ordination",
     "size_mm": [
-      183.0,
-      108
+      100.99,
+      107.95
     ],
     "pdf_pass": true
   },
@@ -1004,7 +1004,7 @@
     "group": "omics",
     "title": "t-SNE embedding",
     "size_mm": [
-      120.0,
+      105.0,
       118
     ],
     "pdf_pass": true
@@ -1024,8 +1024,8 @@
     "group": "multivariate",
     "title": "Parallel coordinates",
     "size_mm": [
-      183.0,
-      100
+      154.49,
+      99.82
     ],
     "pdf_pass": true
   },
@@ -1034,8 +1034,8 @@
     "group": "multivariate",
     "title": "Andrews curves",
     "size_mm": [
-      183.0,
-      95
+      145.07,
+      95.0
     ],
     "pdf_pass": true
   },
@@ -1054,7 +1054,7 @@
     "group": "composition",
     "title": "Polar / rose bars",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1064,7 +1064,7 @@
     "group": "distribution",
     "title": "Circular histogram",
     "size_mm": [
-      120.0,
+      105.0,
       95
     ],
     "pdf_pass": true
@@ -1074,8 +1074,8 @@
     "group": "composition",
     "title": "100% stacked bars",
     "size_mm": [
-      183.0,
-      112
+      98.0,
+      111.76
     ],
     "pdf_pass": true
   },
@@ -1084,8 +1084,8 @@
     "group": "composition",
     "title": "Diverging Likert bars",
     "size_mm": [
-      183.0,
-      95
+      133.64,
+      95.0
     ],
     "pdf_pass": true
   },
@@ -1094,8 +1094,8 @@
     "group": "composition",
     "title": "Marimekko / mosaic",
     "size_mm": [
-      183.0,
-      105
+      136.18,
+      104.9
     ],
     "pdf_pass": true
   },
@@ -1104,8 +1104,8 @@
     "group": "composition",
     "title": "Treemap",
     "size_mm": [
-      183.0,
-      115
+      158.06,
+      114.81
     ],
     "pdf_pass": true
   },
@@ -1114,8 +1114,8 @@
     "group": "composition",
     "title": "Icicle hierarchy",
     "size_mm": [
-      183.0,
-      115
+      158.69,
+      114.81
     ],
     "pdf_pass": true
   },
@@ -1124,7 +1124,7 @@
     "group": "composition",
     "title": "Sunburst",
     "size_mm": [
-      120.0,
+      105.0,
       115
     ],
     "pdf_pass": true
@@ -1134,8 +1134,8 @@
     "group": "composition",
     "title": "Packed circles",
     "size_mm": [
-      183.0,
-      115
+      157.86,
+      114.81
     ],
     "pdf_pass": true
   },
@@ -1144,7 +1144,7 @@
     "group": "composition",
     "title": "Contribution waterfall",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -1164,7 +1164,7 @@
     "group": "composition",
     "title": "Stage funnel counts",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1174,7 +1174,7 @@
     "group": "prediction",
     "title": "Bullet chart",
     "size_mm": [
-      120.0,
+      105.0,
       85
     ],
     "pdf_pass": true
@@ -1184,7 +1184,7 @@
     "group": "composition",
     "title": "Ranked dot plot",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1194,7 +1194,7 @@
     "group": "composition",
     "title": "Grouped lollipop",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1214,7 +1214,7 @@
     "group": "prediction",
     "title": "Standardized mean difference forest",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1224,8 +1224,8 @@
     "group": "prediction",
     "title": "Subgroup forest",
     "size_mm": [
-      183.0,
-      110
+      180.01,
+      109.98
     ],
     "pdf_pass": true
   },
@@ -1234,8 +1234,8 @@
     "group": "prediction",
     "title": "Multi-model ROC",
     "size_mm": [
-      120.0,
-      95
+      82.0,
+      95.0
     ],
     "pdf_pass": true
   },
@@ -1244,8 +1244,8 @@
     "group": "prediction",
     "title": "Multi-model PR",
     "size_mm": [
-      120.0,
-      95
+      82.0,
+      95.0
     ],
     "pdf_pass": true
   },
@@ -1254,7 +1254,7 @@
     "group": "prediction",
     "title": "Confusion matrix",
     "size_mm": [
-      120.0,
+      105.0,
       85
     ],
     "pdf_pass": true
@@ -1264,7 +1264,7 @@
     "group": "prediction",
     "title": "Normalized confusion matrix",
     "size_mm": [
-      120.0,
+      105.0,
       85
     ],
     "pdf_pass": true
@@ -1274,7 +1274,7 @@
     "group": "prediction",
     "title": "Cumulative gains",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1284,7 +1284,7 @@
     "group": "prediction",
     "title": "Lift curve",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1304,7 +1304,7 @@
     "group": "prediction",
     "title": "Learning curve",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1314,8 +1314,8 @@
     "group": "prediction",
     "title": "Validation curve",
     "size_mm": [
-      183.0,
-      90
+      112.69,
+      89.92
     ],
     "pdf_pass": true
   },
@@ -1324,8 +1324,8 @@
     "group": "prediction",
     "title": "Risk-score distribution",
     "size_mm": [
-      120.0,
-      95
+      95.88,
+      95.0
     ],
     "pdf_pass": true
   },
@@ -1334,8 +1334,8 @@
     "group": "prediction",
     "title": "Threshold metric trade-off",
     "size_mm": [
-      183.0,
-      90
+      132.19,
+      89.92
     ],
     "pdf_pass": true
   },
@@ -1344,7 +1344,7 @@
     "group": "omics",
     "title": "SHAP summary beeswarm",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -1374,8 +1374,8 @@
     "group": "clinical",
     "title": "Cumulative incidence",
     "size_mm": [
-      120.0,
-      115.98
+      105.0,
+      113.95
     ],
     "pdf_pass": true
   },
@@ -1394,7 +1394,7 @@
     "group": "clinical",
     "title": "Swimmer with multiple events",
     "size_mm": [
-      120.0,
+      105.0,
       133.98
     ],
     "pdf_pass": true
@@ -1404,8 +1404,8 @@
     "group": "clinical",
     "title": "Spider trajectories",
     "size_mm": [
-      120.0,
-      94.0
+      105.0,
+      92.0
     ],
     "pdf_pass": true
   },
@@ -1414,8 +1414,8 @@
     "group": "clinical",
     "title": "Clinical waterfall + response",
     "size_mm": [
-      120.0,
-      127.47
+      105.0,
+      125.44
     ],
     "pdf_pass": true
   },
@@ -1424,7 +1424,7 @@
     "group": "clinical",
     "title": "Response transition Sankey",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1434,7 +1434,7 @@
     "group": "sets_flow",
     "title": "Alluvial cohort transitions",
     "size_mm": [
-      120.0,
+      105.0,
       90
     ],
     "pdf_pass": true
@@ -1454,7 +1454,7 @@
     "group": "sets_flow",
     "title": "Chord relationship diagram",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1474,7 +1474,7 @@
     "group": "sets_flow",
     "title": "Set membership matrix",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -1484,8 +1484,8 @@
     "group": "sets_flow",
     "title": "Two-set Venn",
     "size_mm": [
-      120.0,
-      94.0
+      105.0,
+      92.0
     ],
     "pdf_pass": true
   },
@@ -1504,8 +1504,8 @@
     "group": "sets_flow",
     "title": "Set similarity heatmap",
     "size_mm": [
-      120.0,
-      106.0
+      105.0,
+      104.0
     ],
     "pdf_pass": true
   },
@@ -1524,8 +1524,8 @@
     "group": "omics",
     "title": "MA plot",
     "size_mm": [
-      120.0,
-      94.0
+      105.0,
+      92.0
     ],
     "pdf_pass": true
   },
@@ -1534,8 +1534,8 @@
     "group": "omics",
     "title": "Volcano with priority labels",
     "size_mm": [
-      120.0,
-      111.98
+      105.0,
+      109.95
     ],
     "pdf_pass": true
   },
@@ -1554,8 +1554,8 @@
     "group": "omics",
     "title": "Manhattan with lead labels",
     "size_mm": [
-      183.0,
-      105.92
+      123.86,
+      105.66
     ],
     "pdf_pass": true
   },
@@ -1564,8 +1564,8 @@
     "group": "omics",
     "title": "GWAS Q-Q plot",
     "size_mm": [
-      120.0,
-      94.0
+      97.11,
+      91.95
     ],
     "pdf_pass": true
   },
@@ -1574,8 +1574,8 @@
     "group": "omics",
     "title": "Enrichment dot plot",
     "size_mm": [
-      120.0,
-      121.0
+      105.0,
+      119.0
     ],
     "pdf_pass": true
   },
@@ -1584,7 +1584,7 @@
     "group": "omics",
     "title": "Enrichment bar + gene count",
     "size_mm": [
-      120.0,
+      105.0,
       100
     ],
     "pdf_pass": true
@@ -1594,7 +1594,7 @@
     "group": "omics",
     "title": "GSEA running enrichment",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -1644,8 +1644,8 @@
     "group": "omics",
     "title": "Module-trait heatmap",
     "size_mm": [
-      183.0,
-      100
+      119.65,
+      99.82
     ],
     "pdf_pass": true
   },
@@ -1654,8 +1654,8 @@
     "group": "omics",
     "title": "Module eigengene trajectories",
     "size_mm": [
-      183.0,
-      84.0
+      130.71,
+      81.79
     ],
     "pdf_pass": true
   },
@@ -1674,8 +1674,8 @@
     "group": "omics",
     "title": "Mutation lollipop",
     "size_mm": [
-      183.0,
-      94.0
+      123.72,
+      91.95
     ],
     "pdf_pass": true
   },
@@ -1694,7 +1694,7 @@
     "group": "omics",
     "title": "Coverage + annotation",
     "size_mm": [
-      120.0,
+      105.0,
       101
     ],
     "pdf_pass": true
@@ -1714,8 +1714,8 @@
     "group": "composition",
     "title": "Circular bar chart",
     "size_mm": [
-      120.0,
-      94.0
+      105.0,
+      92.0
     ],
     "pdf_pass": true
   },
@@ -1744,8 +1744,8 @@
     "group": "omics",
     "title": "CRISPR screen rank",
     "size_mm": [
-      183.0,
-      94.0
+      125.36,
+      91.95
     ],
     "pdf_pass": true
   },
@@ -1774,7 +1774,7 @@
     "group": "omics",
     "title": "Pathway enrichment ridge",
     "size_mm": [
-      120.0,
+      105.0,
       110
     ],
     "pdf_pass": true
@@ -1784,8 +1784,8 @@
     "group": "omics",
     "title": "Cell-type composition bars",
     "size_mm": [
-      183.0,
-      100
+      120.95,
+      99.82
     ],
     "pdf_pass": true
   },
@@ -1794,8 +1794,8 @@
     "group": "omics",
     "title": "Cell communication heatmap",
     "size_mm": [
-      120.0,
-      106.0
+      105.0,
+      104.0
     ],
     "pdf_pass": true
   },
@@ -1804,7 +1804,7 @@
     "group": "time_signal",
     "title": "Multi-series time plot",
     "size_mm": [
-      120.0,
+      105.0,
       66
     ],
     "pdf_pass": true
@@ -1824,8 +1824,8 @@
     "group": "time_signal",
     "title": "Circadian phase profiles",
     "size_mm": [
-      120.0,
-      66
+      101.54,
+      65.79
     ],
     "pdf_pass": true
   },
@@ -1834,7 +1834,7 @@
     "group": "time_signal",
     "title": "Gantt / task intervals",
     "size_mm": [
-      120.0,
+      105.0,
       94
     ],
     "pdf_pass": true
@@ -1844,7 +1844,7 @@
     "group": "time_signal",
     "title": "Event sequence plot",
     "size_mm": [
-      120.0,
+      105.0,
       94
     ],
     "pdf_pass": true
@@ -1864,7 +1864,7 @@
     "group": "time_signal",
     "title": "Spectrogram",
     "size_mm": [
-      120.0,
+      105.0,
       82
     ],
     "pdf_pass": true
@@ -1874,7 +1874,7 @@
     "group": "time_signal",
     "title": "Chromatogram",
     "size_mm": [
-      120.0,
+      105.0,
       64
     ],
     "pdf_pass": true
@@ -1884,7 +1884,7 @@
     "group": "omics",
     "title": "qPCR amplification curves",
     "size_mm": [
-      120.0,
+      105.0,
       68
     ],
     "pdf_pass": true
@@ -1894,8 +1894,8 @@
     "group": "omics",
     "title": "qPCR melt curves",
     "size_mm": [
-      120.0,
-      66
+      101.35,
+      65.79
     ],
     "pdf_pass": true
   },
@@ -1904,8 +1904,8 @@
     "group": "relationship",
     "title": "Dose-response combination matrix",
     "size_mm": [
-      120.0,
-      82
+      100.38,
+      81.79
     ],
     "pdf_pass": true
   },
@@ -1914,8 +1914,8 @@
     "group": "spatial_network",
     "title": "Spatial point map",
     "size_mm": [
-      120.0,
-      88
+      89.53,
+      87.88
     ],
     "pdf_pass": true
   },
@@ -1924,8 +1924,8 @@
     "group": "spatial_network",
     "title": "Spatial grid / raster",
     "size_mm": [
-      120.0,
-      84
+      88.32,
+      83.82
     ],
     "pdf_pass": true
   },
@@ -1934,8 +1934,8 @@
     "group": "spatial_network",
     "title": "Vector field / trajectories",
     "size_mm": [
-      120.0,
-      82
+      96.42,
+      81.79
     ],
     "pdf_pass": true
   },
@@ -1974,7 +1974,7 @@
     "group": "spatial_network",
     "title": "Directed network",
     "size_mm": [
-      120.0,
+      105.0,
       105
     ],
     "pdf_pass": true
@@ -1984,8 +1984,8 @@
     "group": "spatial_network",
     "title": "Degree distribution",
     "size_mm": [
-      120.0,
-      66
+      95.08,
+      65.79
     ],
     "pdf_pass": true
   },
@@ -1994,7 +1994,7 @@
     "group": "spatial_network",
     "title": "Centrality ranking",
     "size_mm": [
-      120.0,
+      105.0,
       131
     ],
     "pdf_pass": true
@@ -2014,7 +2014,7 @@
     "group": "spatial_network",
     "title": "Phylogenetic tree + scale",
     "size_mm": [
-      120.0,
+      105.0,
       86
     ],
     "pdf_pass": true
@@ -2054,8 +2054,8 @@
     "group": "spatial_network",
     "title": "Colocalization scatter",
     "size_mm": [
-      120.0,
-      76
+      101.46,
+      75.95
     ],
     "pdf_pass": true
   },

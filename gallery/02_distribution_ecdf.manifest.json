@@ -6,10 +6,10 @@
     "purpose": "Synthetic gallery data"
   },
   "size": {
-    "width_mm": 119.89,
+    "width_mm": 86.16,
     "height_mm": 61.98,
-    "mode": "gallery",
-    "width_in": 4.72007874015748,
+    "mode": "balanced",
+    "width_in": 3.3921259842519684,
     "height_in": 2.440157480314961
   },
   "png_dpi": 600,
@@ -22,7 +22,7 @@
   "pdf_audit": {
     "pdf": "gallery/02_distribution_ecdf.pdf",
     "pages": 1,
-    "text_characters": 119,
+    "text_characters": 111,
     "minimum_glyph_pt": 6.0,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],

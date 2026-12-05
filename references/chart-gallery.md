@@ -13,7 +13,7 @@ python scripts/generate_charts_extra.py
 python scripts/build_gallery_index.py
 ```
 
-Use `ONLY=function_name` for legacy generators or `START=046 END=090` for the registry generator. Never use gallery values as scientific results. For your own tables, `plot_chart.py --chart 046-216` handles column mapping and full delivery directly; 001-045 remain DEMO generators and require a task-specific adapter.
+Use `ONLY=function_name` for legacy generators or `START=046 END=090` for the registry generator. Never use gallery values as scientific results.
 
 | # | Group | Chart | Data contract | Use |
 |---|---|---|---|---|

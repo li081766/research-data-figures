@@ -457,8 +457,13 @@ def _demo(spec, rng):
                   "Pathway activation score", "Mitochondrial respiration",
                   "Inflammatory cytokine release", "Colony formation efficiency",
                   "Wound closure migration"]
-        values = rng.normal(4.5, 1.1, len(labels))
-        return pd.DataFrame({"group": labels, "value": values})
+        frames = []
+        for label, center in zip(labels, rng.normal(4.5, 1.1, len(labels))):
+            # A box needs replicate observations; one summary value per row
+            # would collapse to a median stroke and hide the distribution.
+            values = rng.normal(center, .42, 28)
+            frames.append(pd.DataFrame({"group": label, "value": values}))
+        return pd.concat(frames, ignore_index=True)
 
     if n == 83:
         return pd.DataFrame({"value": rng.lognormal(1.2, .65, 210)})
@@ -1350,10 +1355,10 @@ def _prediction_band(spec, df):
                edgecolor="white", linewidth=.2)
     ax.fill_between(grid, fitted - pred_half, fitted + pred_half,
                     color=PALETTE["light_grey"], alpha=.30, lw=0,
-                    label="95% prediction interval")
+                    label="95% prediction")
     ax.fill_between(grid, fitted - mean_half, fitted + mean_half,
                     color=PALETTE["light_blue"], alpha=.32, lw=0,
-                    label="95% confidence interval for mean")
+                    label="95% CI for mean")
     ax.plot(grid, fitted, color=PALETTE["blue"], lw=1.15, label="Linear fit")
     ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(.5, 1.18))
     ax.set(xlabel="Predictor x (unit)", ylabel="Outcome y (unit)")

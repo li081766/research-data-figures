@@ -3,42 +3,42 @@
   "caption": "Horizontal box + points. Long category labels and horizontal value scale.",
   "statistics": {
     "demo": true,
-    "rows": 7,
+    "rows": 196,
     "groups": 7,
     "excluded_missing": 0,
     "group_n": {
-      "Intrinsic growth rate": 1,
-      "Cell viability under stress": 1,
-      "Pathway activation score": 1,
-      "Mitochondrial respiration": 1,
-      "Inflammatory cytokine release": 1,
-      "Colony formation efficiency": 1,
-      "Wound closure migration": 1
+      "Intrinsic growth rate": 28,
+      "Cell viability under stress": 28,
+      "Pathway activation score": 28,
+      "Mitochondrial respiration": 28,
+      "Inflammatory cytokine release": 28,
+      "Colony formation efficiency": 28,
+      "Wound closure migration": 28
     },
     "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
   },
   "size": {
-    "width_mm": 120.0,
+    "width_mm": 105.0,
     "height_mm": 105.0,
     "mode": "single",
-    "width_in": 4.724409448818898,
+    "width_in": 4.133858267716536,
     "height_in": 4.133858267716536
   },
   "png_dpi": 600,
-  "source_rows": 7,
-  "input_rows": 7,
+  "source_rows": 196,
+  "input_rows": 196,
   "inputs": [],
   "filters": {},
   "pdf_audit": {
     "pdf": "gallery/082_comparison_horizontal_box.pdf",
     "pages": 1,
-    "text_characters": 243,
+    "text_characters": 239,
     "minimum_glyph_pt": 6.5,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],
     "fonts": [
       {
-        "xref": 15,
+        "xref": 22,
         "ext": "ttf",
         "type": "Type0",
         "basefont": "GOFYPY+ArialMT",

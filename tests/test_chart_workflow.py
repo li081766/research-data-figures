@@ -24,7 +24,8 @@ def test_catalog_is_complete_and_unique():
 
 
 def test_adaptive_sizes():
-    assert resolve_size("single").width_mm == 120
+    assert resolve_size("single").width_mm >= 89
+    assert resolve_size("single").width_mm <= 105
     assert resolve_size("single", venue="nature").width_mm == 89
     many = resolve_size("auto", n_items=24, long_labels=True)
     assert many.height_mm > resolve_size("auto", n_items=4).height_mm
@@ -32,6 +33,23 @@ def test_adaptive_sizes():
     assert facet.width_mm == 183 and facet.height_mm >= 100
     with pytest.raises(ValueError):
         resolve_size("square")
+
+
+def test_semantic_aspect_and_balanced_single_panel(tmp_path):
+    from nature_style import _main_axes
+
+    lag = render_chart("060", None, output_dir=tmp_path / "lag")
+    manifest = lag["manifest"]
+    assert 76 <= manifest["size"]["width_mm"] <= 105
+    assert manifest["size"]["width_mm"] / manifest["size"]["height_mm"] < 1.5
+    # The delivered PNG is portrait-ish/square, not a letterboxed 120x62 strip.
+    from PIL import Image
+    with Image.open(Path(lag["prefix"]).with_suffix(".png")) as image:
+        assert abs(image.width / image.height -
+                   manifest["size"]["width_mm"] / manifest["size"]["height_mm"]) < .02
+
+    multi = render_chart("210", None, output_dir=tmp_path / "multi")
+    assert multi["manifest"]["size"]["width_mm"] == 183
 
 
 @pytest.mark.parametrize("chart_id,frame,mapping", [

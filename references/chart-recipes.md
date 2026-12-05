@@ -22,7 +22,7 @@ save_figure(
 )
 ```
 
-For a non-Nature journal or slide, use `resolve_size(venue="standard")` (120/183 mm) or construct `SizeSpec(width_mm, height_mm, "custom")` explicitly. Use `venue="nature"` for 89/183 mm columns. `save_figure(..., source_data=df, code=Path(__file__), data_dictionary=...)` now writes XLSX in addition to PDF/SVG/PNG/TSV/manifest; pass `excel=False` only for legacy automation that deliberately does not need a workbook.
+For a non-Nature journal or slide, use `resolve_size(venue="standard")` (balanced 82–105 mm single panels, 183 mm double) or construct `SizeSpec(width_mm, height_mm, "custom")` explicitly. Use `venue="nature"` for 89/183 mm columns. `save_figure()` applies `refine_figure_aspect()` before export: same-unit coordinates and square matrices use equal aspect, while ordination axes remain independently scaled. `save_figure(..., source_data=df, code=Path(__file__), data_dictionary=...)` now writes XLSX in addition to PDF/SVG/PNG/TSV/manifest; pass `excel=False` only for legacy automation that deliberately does not need a workbook.
 
 ## Registry CLI and complete delivery
 

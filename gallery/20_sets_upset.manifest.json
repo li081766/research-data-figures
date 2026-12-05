@@ -15,11 +15,11 @@
     "sort_sets": "size"
   },
   "size": {
-    "width_mm": 183,
-    "height_mm": 105,
-    "mode": "double",
-    "width_in": 7.204724409448819,
-    "height_in": 4.133858267716536
+    "width_mm": 182.88,
+    "height_mm": 104.9,
+    "mode": "custom",
+    "width_in": 7.2,
+    "height_in": 4.12992125984252
   },
   "png_dpi": 600,
   "source_rows": 12,

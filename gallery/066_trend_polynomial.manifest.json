@@ -15,11 +15,11 @@
     "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
   },
   "size": {
-    "width_mm": 120.0,
-    "height_mm": 74.0,
-    "mode": "single",
-    "width_in": 4.724409448818898,
-    "height_in": 2.9133858267716537
+    "width_mm": 82.0,
+    "height_mm": 71.88,
+    "mode": "balanced",
+    "width_in": 3.2283464566929134,
+    "height_in": 2.8299212598425196
   },
   "png_dpi": 600,
   "source_rows": 100,

@@ -9,11 +9,11 @@
     "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
   },
   "size": {
-    "width_mm": 120.0,
-    "height_mm": 84,
-    "mode": "single",
-    "width_in": 4.724409448818898,
-    "height_in": 3.3070866141732287
+    "width_mm": 88.32,
+    "height_mm": 83.82,
+    "mode": "balanced",
+    "width_in": 3.4771653543307086,
+    "height_in": 3.3
   },
   "png_dpi": 600,
   "source_rows": 285,
@@ -23,7 +23,7 @@
   "pdf_audit": {
     "pdf": "gallery/193_spatial_grid.pdf",
     "pages": 1,
-    "text_characters": 168,
+    "text_characters": 153,
     "minimum_glyph_pt": 6.5,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],

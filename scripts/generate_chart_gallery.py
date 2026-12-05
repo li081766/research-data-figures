@@ -82,6 +82,8 @@ def finish(name, fig, source, *, inputs=(), filters=None, required=(), height=No
     w = fig.get_figwidth() * 25.4
     h = fig.get_figheight() * 25.4
     spec = SizeSpec(round(w, 2), round(h, 2), 'gallery')
+    from nature_style import refine_figure_aspect
+    spec = refine_figure_aspect(fig, chart_spec)
     prefix = OUT / name
     manifest = save_figure(fig, prefix, spec, source_data=source, inputs=inputs,
                            filters={'purpose': 'SYNTHETIC DEMO ONLY; not a scientific result',
@@ -98,7 +100,7 @@ def finish(name, fig, source, *, inputs=(), filters=None, required=(), height=No
 
 def single(height=62, ncols=1):
     venue = os.environ.get('FIGURE_VENUE', 'standard')
-    width = 89 if venue == 'nature' else 120
+    width = 89 if venue == 'nature' else 105
     return new_axes(SizeSpec(width, height, 'single'), ncols=ncols)
 
 

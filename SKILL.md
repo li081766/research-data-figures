@@ -71,8 +71,9 @@ Use `style_axis(ax, kind="scatter")` or `apply_frame(ax, "full")`. The default w
 
 Choose the venue before selecting width:
 
-- **standard/gallery default**: single panel **120 mm**, double or multi-panel **183 mm**;
+- **standard/gallery default**: single panel **82–105 mm**, selected from axes height and chart semantics; double or multi-panel **183 mm**;
 - **Nature submission mode** (`venue="nature"` or `FIGURE_VENUE=nature`): single column **89 mm**, double column **183 mm**, full page **183 × 247 mm**;
+- **panel ratio follows meaning**: a single coordinate panel generally keeps axes width/height around 1.2–1.45 rather than stretching to a letterbox. Same-quantity axes (lag plots, spatial coordinates, effect A/B, ROC/PR and other 0–1 rate curves) use equal data aspect; correlation/distance/confusion matrices keep square cells. PC1/PC2 and UMAP1/UMAP2 are different latent axes and are **not** forced to equal units;
 - height is content-driven: `resolve_size()` counts categories/rows, facet rows/columns, long labels, colorbars and legends; tall categorical figures may use up to 247 mm, and dense matrices/supplementary figures may use a full page;
 - explicit user height is an override, not a request to compress labels. Do not silently crop or shrink below the typography contract;
 - for PowerPoint, use the requested slide size; the optional personal dark style is in `references/personal-ppt.md`;

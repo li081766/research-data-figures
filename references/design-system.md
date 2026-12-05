@@ -23,7 +23,13 @@ These are physical PDF points at final figure size. Do not shrink tick/axis text
 
 ### Canvas sizing v2
 
-Use `resolve_size(venue="standard")` for reports, slides and the gallery: **120 mm** for one panel and **183 mm** for two or more columns. Use `venue="nature"` (or `FIGURE_VENUE=nature`) for journal columns: **89 mm** and **183 mm**. The full-page ceiling is **183 × 247 mm**, not a default target. Estimate height from row count, facet rows/columns, wrapped labels, colorbars and legends. A 20-row horizontal chart may need roughly 130–160 mm; a 3 × 2 facet grid usually needs at least 100–120 mm. Never use `bbox_inches="tight"` to conceal overflow because it changes physical output dimensions.
+Use `resolve_size(venue="standard")` for reports, slides and the gallery: **82–105 mm** for one panel and **183 mm** for two or more columns. Use `venue="nature"` (or `FIGURE_VENUE=nature`) for journal columns: **89 mm** and **183 mm**. The full-page ceiling is **183 × 247 mm**, not a default target. Estimate height from row count, facet rows/columns, wrapped labels, colorbars and legends. A 20-row horizontal chart may need roughly 130–160 mm; a 3 × 2 facet grid usually needs at least 100–120 mm. Never use `bbox_inches="tight"` to conceal overflow because it changes physical output dimensions.
+
+### Panel aspect and equal-scale rule
+
+Do not stretch every chart to the column width. `refine_figure_aspect()` measures the drawn axes and, for a single coordinate panel, trims excess width toward a content-appropriate axes ratio (roughly 1.2–1.45, matrix ratio, or 1 for same-unit coordinates). Multi-panel figures and genuinely horizontal layouts (forests with numeric tables, workflows, timelines, oncoprints, genomic tracks, calendars, networks) retain their required width.
+
+Use equal data aspect only when x and y share meaning/units: lag plots, spatial coordinates, method/method or effect A/B comparisons, ROC/PR/calibration and other 0–1 rate spaces, and square correlation/distance/confusion cells. **Do not** equalize PC1 vs PC2, PCoA axes, NMDS axes, UMAP1 vs UMAP2, volcano/logFC vs −log10P, time vs value, or genomic position vs value; those are different quantities and should use data-driven limits with a balanced panel rather than a forced square.
 
 ### Automatic frame rule
 

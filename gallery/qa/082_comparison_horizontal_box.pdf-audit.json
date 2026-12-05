@@ -1,13 +1,13 @@
 {
   "pdf": "gallery/082_comparison_horizontal_box.pdf",
   "pages": 1,
-  "text_characters": 243,
+  "text_characters": 239,
   "minimum_glyph_pt": 6.5,
   "small_glyph_sizes_pt": [],
   "required_text_missing": [],
   "fonts": [
     {
-      "xref": 15,
+      "xref": 22,
       "ext": "ttf",
       "type": "Type0",
       "basefont": "GOFYPY+ArialMT",

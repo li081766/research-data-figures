@@ -8,11 +8,11 @@
     "purpose": "Synthetic DEMO for chart grammar only; not a scientific result"
   },
   "size": {
-    "width_mm": 120.0,
-    "height_mm": 88,
-    "mode": "single",
-    "width_in": 4.724409448818898,
-    "height_in": 3.4645669291338583
+    "width_mm": 89.53,
+    "height_mm": 87.88,
+    "mode": "balanced",
+    "width_in": 3.5248031496062993,
+    "height_in": 3.4598425196850395
   },
   "png_dpi": 600,
   "source_rows": 96,
@@ -22,8 +22,8 @@
   "pdf_audit": {
     "pdf": "gallery/192_spatial_point_map.pdf",
     "pages": 1,
-    "text_characters": 163,
-    "minimum_glyph_pt": 6.5,
+    "text_characters": 164,
+    "minimum_glyph_pt": 6.0,
     "small_glyph_sizes_pt": [],
     "required_text_missing": [],
     "fonts": [

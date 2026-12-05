@@ -3,22 +3,18 @@
   "complete_delivery_packages": 216,
   "pdf_audit_pass": 216,
   "source_rows_total": 64302,
-  "standard_widths_mm": [
-    88.9,
-    119.89,
-    120.0
-  ],
+  "standard_widths_mm": "82-105 standard single; 89 nature single; 183 double/multi",
   "double_width_count": 75,
   "max_height_mm": 180,
-  "tests": "21 passed",
+  "tests": "22 passed",
   "release_audit": "pass; 0 findings across 1316 text files",
   "geometry_scan": "all identified overlaps fixed and re-exported; final 212 three-panel rendering visually confirmed clean.",
   "visual_review": {
     "score": 4,
     "scale": "1-5",
     "threshold": 4,
-    "evidence": "Reviewed all 11 group contact sheets and >30 full-size high-risk figures, including 020,035,040,091,092,096,102,111,113,123,136,138,140,143,146,147,154,156,160,167,171,173,177,180,187,194,201,203,204,205,210,211,212,213,216.",
-    "rationale": "Shared palette/typography/frame and DEMO labeling are consistent; major collisions and a tree-height bug were fixed. Some conceptual and packed-layout graphics remain schematic and may require task-specific refinement for publication."
+    "evidence": "Reviewed all 11 group contact sheets and >30 full-size high-risk figures, including 020,035,040,091,092,096,102,111,113,123,136,138,140,143,146,147,154,156,160,167,171,173,177,180,187,194,201,203,204,205,210,211,212,213,216.; R5 rechecked all 11 contact sheets and full-size 057,060,078,082,096,108,124,158,192 after aspect changes.",
+    "rationale": "Shared palette/typography/frame and DEMO labeling are consistent. Single-panel widths now follow axes semantics; shared-unit coordinates are square and ordination axes are not artificially equalized. Remaining caveat: conceptual and packed-layout graphics are schematic and may require task-specific refinement for publication."
   },
   "known_boundaries": [
     "Gallery data are synthetic DEMO only.",
@@ -37,7 +33,11 @@
   },
   "review_r2": {
     "result": "fail",
-    "fixed": ["096/167 mapping", "212 occlusion", "per-value Excel/TSV validation"]
+    "fixed": [
+      "096/167 mapping",
+      "212 occlusion",
+      "per-value Excel/TSV validation"
+    ]
   },
   "review_r3": {
     "result": "fail (212 only)",
@@ -67,11 +67,39 @@
     "scope": "001-216 fresh subprocess",
     "first_pass": "174/175 registry; 186 failed due no numeric/date support",
     "fix": "date and qualitative-order replay support; 186 passed",
-    "final": "216/216 passed, 0 failed (45 legacy + 171 registry)"
+    "final": "216/216 passed, 0 failed (R5 aspect rerun: 45 legacy + 171 registry)"
   },
   "real_data_cli": {
     "directly_data_driven": "046-216",
     "legacy_001_045": "DEMO generators; task-specific adapter or newer equivalent required",
     "smoke_test": "049 with mapped TSV produced xlsx/py/pdf/svg/png/source/input/manifest and passed PDF audit"
+  },
+  "aspect_ratio_v3": {
+    "median_width_height_ratio": 1.26,
+    "distribution": {
+      "0.9-1.15": 67,
+      "1.15-1.4": 84,
+      "1.4-1.8": 44,
+      ">=1.8": 13,
+      "<0.9": 8
+    },
+    "very_wide_single_panels_ge_1.7": 0,
+    "remaining_ge_1.8": "183mm forest-table, workflow, timeline, oncoprint, map, network and multipanel layouts that require horizontal room",
+    "equal_aspect": "shared-unit coordinates, ROC/PR/calibration, spatial coordinates, effect A/B and square matrices; ordination axes excluded",
+    "safety": "wide legends retain original width; coordinate axes below 20x18mm trigger width restoration",
+    "fixes": [
+      "060 square lag axes",
+      "192 spatial axes and DEMO placement",
+      "057/078 legend-driven axis collapse prevented",
+      "082 horizontal box DEMO now has 28 replicates per group"
+    ],
+    "visual_recheck": "11 group contact sheets plus full-size 057,060,078,082,096,108,124,158,192 inspected"
+  },
+  "review_r5_aspect": {
+    "result": "pass",
+    "replay": "216/216 fresh-subprocess passed after aspect changes",
+    "validator": "216/216",
+    "tests": "22 passed",
+    "audit": "0 findings"
   }
 }

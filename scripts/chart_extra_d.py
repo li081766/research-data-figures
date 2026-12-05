@@ -757,7 +757,11 @@ def _chart_192(spec, df, rng):
     _data_scale_bar(ax, unit=_spatial_unit(demo))
     _legend(ax, title="Group", ncol=min(4, len(order)), bbox=(.5, 1.12))
     if demo:
-        demo_tag(ax, DEMO_TEXT + " · synthetic coordinates")
+        # Short provenance string in the empty lower-right corner; the scale
+        # bar occupies the lower-left and the legend sits above the panel.
+        ax.text(.98, .025, "DEMO · synthetic coordinates",
+                transform=ax.transAxes, fontsize=6, color=GREY,
+                ha="right", va="bottom")
     _style(fig, "spatial_scatter")
     return fig, df, ("X coordinate", "Y coordinate", "Group"), {
         "points": len(df), "groups": len(order)}

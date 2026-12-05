@@ -4,13 +4,13 @@
   "failed": 0,
   "records": [
     {
-      "id": "212",
-      "name": "212_multipanel_hero_inset",
+      "id": "085",
+      "name": "085_quantile_comparison",
       "size_mm": [
-        183.0,
-        112
+        100.45,
+        71.88
       ],
-      "rows": 150,
+      "rows": 110,
       "pass": true
     }
   ],

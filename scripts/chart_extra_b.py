@@ -591,7 +591,7 @@ def _pca_biplot(spec, df, rng):
             scores["group"] = "Samples"
         scores["group"] = scores["group"].astype(str)
         loads = _loading_table(scores, rng)
-    fig, ax = _single(spec, width="double", n_items=len(scores), height=125,
+    fig, ax = _single(spec, n_items=len(scores), height=105,
                       legend_items=scores["group"].nunique())
     groups_list = list(dict.fromkeys(scores["group"]))
     _scatter_groups(ax, scores["PC1"].to_numpy(), scores["PC2"].to_numpy(),

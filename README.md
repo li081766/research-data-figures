@@ -12,7 +12,7 @@ A portable, agent-ready skill and Python toolkit for auditing tabular scientific
 - **`prep_data.py`**: read-only audit plus conservative optional cleaning; row-level issue index and SHA-256 provenance.
 - **216 reproducible chart examples**: distributions, comparisons, regression, multivariate matrices, ordination, composition, ranking, prediction, clinical survival, sets, flow, time series, spectra, spatial data, networks, images, genomics, enrichment, circular layouts and complex multipanel figures. Variants represent distinct layouts, facets, directions or statistical views—not recolours.
 - **Personal visual system**: 8 pt ticks, 10 pt axis/legend titles, 12 pt figure titles; semantic palettes; automatic full/open/none frame selection.
-- **Adaptive physical sizes**: 120/183 mm standard single/double widths, 89/183 mm in Nature mode, and heights based on rows, facets, labels, colorbars and legends.
+- **Adaptive physical sizes**: balanced 82–105 mm standard single panels and 183 mm double/multi-panel widths, 89/183 mm in Nature mode, heights based on rows/facets/labels/legends, and semantic aspect rules (equal scales for shared-unit axes and square matrix cells, not for distinct ordination axes).
 - **Complete delivery**: processed Excel workbook (`plotted_data`, `input_data` when distinct, `data_dictionary`, `figure_metadata`), runnable Python, embedded-font PDF/SVG, 600 dpi PNG, plotted TSV and machine-readable manifest.
 - **Standard UpSet**: intersection bars, set-size bars and connected membership matrix, with reusable Python API and CLI.
 - **Optional RNA-seq recipes**: PCA, DEG, counts, enrichment, GSEA and Venn commands without hard-coded project paths.

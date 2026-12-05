@@ -241,7 +241,7 @@ _new(92, "multivariate_annotated_heatmap", "Annotated sample heatmap", "multivar
 _new(93, "multivariate_distance", "Sample distance matrix", "multivariate", "Pairwise distances and seriation.", "matrix", "heatmap", variant="distance", contract="wide numeric table")
 _new(94, "multivariate_covariance", "Covariance matrix", "multivariate", "Covariance with meaningful zero center.", "matrix", "heatmap", variant="covariance", contract="wide numeric table")
 _new(95, "pca_loadings", "PCA loadings", "multivariate", "Variable contributions to principal components.", "loading", "lollipop", "variable,PC1,PC2")
-_new(96, "pca_biplot", "PCA biplot", "multivariate", "Samples and variable loading vectors together.", "biplot", "pca", "PC1,PC2,group and loadings", width="double", height=125)
+_new(96, "pca_biplot", "PCA biplot", "multivariate", "Samples and variable loading vectors together.", "biplot", "pca", "PC1,PC2,group and loadings", height=105)
 _new(97, "pca_scree", "Scree plot", "multivariate", "Variance explained by component number.", "scree", "bar", "component,variance")
 _new(98, "ordination_pcoa", "PCoA ordination", "multivariate", "Principal coordinates from a distance matrix.", "ordination", "pca", variant="pcoa", contract="axis1,axis2,group")
 _new(99, "ordination_nmds", "NMDS ordination", "multivariate", "Rank-based ordination with stress note.", "ordination", "pca", variant="nmds", contract="axis1,axis2,group,stress")

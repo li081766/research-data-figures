@@ -8,6 +8,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import os
 import re
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -20,7 +21,7 @@ import pandas as pd
 
 MM = 1 / 25.4
 SINGLE_MM = 89.0  # Nature column; use STANDARD_SINGLE_MM outside that venue.
-STANDARD_SINGLE_MM = 120.0
+STANDARD_SINGLE_MM = 105.0  # Balanced report width; 120 mm rarely improves a panel.
 DOUBLE_MM = 183.0
 FULL_HEIGHT_MM = 247.0
 MAX_TEXT_HEIGHT_MM = 170.0  # usual main-figure depth reserved for legend
@@ -95,13 +96,22 @@ def resolve_size(mode: str = "auto", *, n_items: int = 6, n_sources: int = 1,
                  long_labels: bool = False, height_mm: float | None = None,
                  row_mm: float = 5.0, n_rows: int = 1, n_cols: int = 1,
                  has_colorbar: bool = False, legend_items: int = 0,
-                 venue: str = "standard", min_height_mm: float = 58.0) -> SizeSpec:
-    """Choose physical canvas from content density.
+                 venue: str = "standard", min_height_mm: float = 58.0,
+                 panel_aspect: float | None = None,
+                 max_aspect: float | None = None) -> SizeSpec:
+    """Choose physical canvas from content density and panel geometry.
 
-    ``standard`` uses 120 mm for one panel; ``nature`` retains the 89 mm column.
-    Explicit ``height_mm`` is a user override and is never silently cropped.
+    ``standard`` uses 105 mm for one panel; ``nature`` retains the 89 mm column.
+    A coordinate panel is normally no wider than ~1.35× its plotting height;
+    categorical/time-series panels may be modestly wider.  Explicit
+    ``height_mm`` remains a floor, not a value that forces a 183 mm canvas.
     ``full`` means a 183 x 247 mm page, not automatic full height for every tall
     chart; tall categorical figures may instead keep a narrower canvas.
+
+    ``panel_aspect`` is the desired *axes* width/height ratio (1 for same-unit
+    coordinates).  ``max_aspect`` caps the overall canvas ratio for ordinary
+    single panels.  Both are advisory: labels, legends and multiple panels can
+    require extra space.
     """
     mode = mode.lower()
     venue = venue.lower()
@@ -115,7 +125,7 @@ def resolve_size(mode: str = "auto", *, n_items: int = 6, n_sources: int = 1,
     legend_mm = min(24.0, 5.0 * (1 + legend_items // 4)) if legend_items else 0.0
     panel_rows = max(1, n_rows)
     panel_cols = max(1, n_cols)
-    row_height = 50.0 if panel_rows > 1 else 34.0
+    row_height = 48.0 if panel_rows > 1 else 32.0
     estimated_h = (height_mm or max(min_height_mm,
                    row_height * panel_rows + n_items * row_mm / max(1, panel_cols)
                    + label_mm + colorbar_mm + legend_mm))
@@ -131,11 +141,243 @@ def resolve_size(mode: str = "auto", *, n_items: int = 6, n_sources: int = 1,
             mode = "single"
     if mode == "single":
         h = height_mm or min(FULL_HEIGHT_MM, max(min_height_mm, estimated_h))
-        return SizeSpec(single_w, h, "single")
+        width = single_w
+        # A short single panel should not become a 105 x 58 mm letterbox.
+        # Keep enough room for y tick labels and the axis title; the resulting
+        # width is generally 82-105 mm in standard venue.
+        if height_mm is None:
+            ratio_cap = max_aspect or 1.65
+            width = min(width, max(76.0, h * ratio_cap))
+        if panel_aspect and panel_rows == panel_cols == 1:
+            # Estimate axes chrome (~22 mm left, ~15 mm vertical) so a square
+            # data region can be obtained without guessing after layout.
+            target_h = max(h, min(150.0, (width - 24.0) / panel_aspect + 17.0))
+            if height_mm is None:
+                h = target_h
+            else:
+                width = min(width, max(72.0, panel_aspect * (h - 17.0) + 24.0))
+        return SizeSpec(round(width, 2), h, "single")
     if mode == "double":
         h = height_mm or min(FULL_HEIGHT_MM, max(60.0, estimated_h))
         return SizeSpec(DOUBLE_MM, h, "double")
     return SizeSpec(DOUBLE_MM, height_mm or FULL_HEIGHT_MM, "full")
+
+
+# Charts whose x/y coordinates are the same quantity, the same embedding
+# space, or both on a 0-1 probability scale.  IDs are part of the stable
+# registry, so this is more reliable than guessing from generic family names.
+SQUARE_COORDINATE_IDS = {
+    # Probability/rate scales and genuinely shared measurement coordinates.
+    15, 16, 17, 29, 37, 44, 59, 60, 85, 124, 125, 126, 127, 157, 180, 192, 193, 194,
+    # Distance matrices and confusion matrices have square cells (also enforced
+    # by imshow); listed here for adapters that draw them as scatter/tiles.
+    93, 94,
+}
+MATRIX_FAMILIES = {"matrix", "cluster_matrix", "confusion", "distance",
+                   "correlation", "dotmatrix"}
+WIDE_EXCEPTION_FAMILIES = {
+    "workflow", "timeline", "sankey", "parallel_sets", "chord", "circular_links",
+    "oncoprint", "segments", "ideogram", "arcs", "tracks", "genomic_track",
+    "calendar", "gantt", "composite", "multipanel", "image", "image_roi",
+    "missingness", "dendrogram", "tree", "circular_tree", "map", "network",
+    "bipartite", "membership", "upset", "survival_risk", "survival_facet",
+    "volcano_facet", "embedding_facet", "radar_facet", "facet_xy", "facet_value",
+}
+
+
+def _label_text(ax, axis: str) -> str:
+    try:
+        return str(getattr(ax, f"get_{axis}label")() or "").strip().lower()
+    except Exception:
+        return ""
+
+
+def _same_axis_semantics(xlabel: str, ylabel: str) -> bool:
+    """Heuristic for real-data adapters: shared coordinate/embedding meaning."""
+    if not xlabel or not ylabel:
+        return False
+    import re
+    strip = lambda s: re.sub(r"\([^)]*\)|\[[^]]*\]", "", s).strip()
+    x, y = strip(xlabel), strip(ylabel)
+    # Ordination axes (PC1/PC2, UMAP1/2, ...) are different latent variables,
+    # not repeated measurements on a shared scale; do not equalize them.
+    if "coordinate" in x and "coordinate" in y:
+        return True
+    if x.startswith("effect") and y.startswith("effect"):
+        return True
+    if "observed at t" in x and "observed at t" in y:
+        return True
+    if "quantile" in x and "quantile" in y:
+        return True
+    if ("channel 1" in x and "channel 2" in y) or ("method 1" in x and "method 2" in y):
+        return True
+    return False
+
+
+def _main_axes(fig):
+    axes = []
+    for ax in fig.axes:
+        if ax.get_label() == "<colorbar>":
+            continue
+        if getattr(ax, "name", "") == "polar":
+            continue
+        if not hasattr(ax, "get_position"):
+            continue
+        axes.append(ax)
+    return axes
+
+
+def _square_image_axes(ax) -> bool:
+    images = getattr(ax, "images", None) or []
+    for image in images:
+        try:
+            arr = image.get_array()
+            if arr is not None and arr.ndim >= 2 and arr.shape[0] == arr.shape[1]:
+                return True
+        except Exception:
+            continue
+    return False
+
+
+def apply_coordinate_aspect(fig, spec) -> None:
+    """Equalize same-quantity coordinates and square matrix cells.
+
+    Different-unit regression, time, dose, MA/volcano and genomic plots keep
+    automatic aspect.  In multi-panel composites only eligible axes change.
+    """
+    chart_id = int(getattr(spec, "number", 0) or 0)
+    family = getattr(spec, "family", "")
+    for ax in _main_axes(fig):
+        equal = chart_id in SQUARE_COORDINATE_IDS
+        if not equal and family in MATRIX_FAMILIES:
+            equal = _square_image_axes(ax)
+        if not equal:
+            equal = _same_axis_semantics(_label_text(ax, "x"), _label_text(ax, "y"))
+        if not equal:
+            continue
+        try:
+            ax.set_aspect("equal", adjustable="box")
+        except (ValueError, TypeError):
+            continue
+
+
+def desired_panel_aspect(spec, fig=None) -> float | None:
+    """Desired axes-box width/height for a single-main-axis figure."""
+    chart_id = int(getattr(spec, "number", 0) or 0)
+    family = getattr(spec, "family", "")
+    if chart_id in SQUARE_COORDINATE_IDS:
+        return 1.0
+    if family in {"ordination", "biplot", "embedding"}:
+        # Ordination axes are different latent dimensions: preserve a balanced
+        # panel, but do not force equal units or a square page.
+        return 1.18
+    if family in MATRIX_FAMILIES and fig is not None:
+        for ax in _main_axes(fig):
+            for image in getattr(ax, "images", []) or []:
+                try:
+                    rows, cols = image.get_array().shape[:2]
+                    if rows and cols:
+                        return float(np.clip(cols / rows, .65, 1.8))
+                except Exception:
+                    pass
+    if family in WIDE_EXCEPTION_FAMILIES:
+        return None
+    if family in {"time", "timeseries", "dose", "spectra", "parallel",
+                  "acf", "threshold", "gains", "lift", "decision"}:
+        return 1.65
+    if family in {"forest", "rank", "waterfall", "shap", "enrichment",
+                  "likert", "bullets", "bullet"}:
+        return 1.45
+    if family in {"value_group", "grouped", "ridge", "paired", "slope",
+                  "bump", "dumbbell", "stacked", "pareto", "funnel"}:
+        return 1.35
+    if family in {"xy", "regression", "calibration", "roc", "pr",
+                  "prediction_band", "surface"}:
+        return 1.2
+    # Conceptual and network layouts often need their own geometry.
+    if family in {"concept", "diagram", "workflow", "tree", "map", "network"}:
+        return None
+    return 1.38
+
+
+def refine_figure_aspect(fig, spec) -> SizeSpec:
+    """Apply semantic equal aspect and one conservative width correction.
+
+    Height is set by the chart generator from row count, facets and labels;
+    this function never repeatedly resizes or crops vertically.  For a single
+    coordinate axis, excess width is trimmed once using the measured axes
+    height and label chrome.  Multi-panel figures and wide exceptions keep
+    their intended canvas.  ``bbox_inches='tight'`` is never used.
+    """
+    size = getattr(fig, "_chart_size", None)
+    if size is None:
+        size = SizeSpec(round(fig.get_figwidth() * 25.4, 2),
+                        round(fig.get_figheight() * 25.4, 2), "custom")
+    axes = _main_axes(fig)
+    if len(axes) != 1:
+        apply_coordinate_aspect(fig, spec)
+        return size
+    ax = axes[0]
+    ratio = desired_panel_aspect(spec, fig)
+    if ratio is None:
+        apply_coordinate_aspect(fig, spec)
+        return size
+    # Measure ordinary axes chrome BEFORE equal-aspect centering adds symmetric
+    # blank bands; otherwise the correction tries to preserve that blank space.
+    fig.canvas.draw()
+    pos = ax.get_position()
+    # A wide outside legend participates in constrained layout.  Shrinking
+    # the page can collapse the axes to a slit; keep the generator's width.
+    wide_legend = False
+    try:
+        renderer = fig.canvas.get_renderer()
+        legend_artists = list(fig.legends)
+        legend_artists += [a.get_legend() for a in fig.axes if a.get_legend() is not None]
+        fig_px_w = fig.bbox.width
+        for legend in legend_artists:
+            if legend is None:
+                continue
+            if legend.get_window_extent(renderer).width > 0.82 * fig_px_w:
+                wide_legend = True
+                break
+    except Exception:
+        pass
+    apply_coordinate_aspect(fig, spec)
+    if wide_legend:
+        return size
+    fig_w_mm = fig.get_figwidth() * 25.4
+    fig_h_mm = fig.get_figheight() * 25.4
+    ax_h_mm = pos.height * fig_h_mm
+    if ax_h_mm <= 0:
+        return size
+    chrome = float(np.clip(fig_w_mm * (1 - pos.width), 20.0, 52.0))
+    target_w = ratio * ax_h_mm + chrome
+    min_w = 89.0 if os.environ.get("FIGURE_VENUE", "standard").lower() == "nature" else 82.0
+    # Dense categorical x axes need horizontal room for rotated sample labels;
+    # do not overcorrect these into a narrow column.
+    try:
+        dense_x = len([t for t in ax.get_xticklabels() if str(t.get_text()).strip()]) > 10
+    except Exception:
+        dense_x = False
+    if dense_x:
+        target_w = max(target_w, min(fig_w_mm, 98.0))
+    target_w = float(np.clip(target_w, min_w, fig_w_mm))
+    original_w_mm = fig_w_mm
+    if target_w < fig_w_mm - 2:
+        fig.set_size_inches(target_w / 25.4, fig_h_mm / 25.4, forward=False)
+        fig.canvas.draw()
+        # Safety net: long legends or annotation rows may need the original
+        # width.  Never ship a coordinate panel collapsed to a slit.
+        check = ax.get_position()
+        ax_w_mm = check.width * target_w
+        ax_h_actual = check.height * fig_h_mm
+        if ax_w_mm < 20 or ax_h_actual < 18:
+            target_w = original_w_mm
+            fig.set_size_inches(target_w / 25.4, fig_h_mm / 25.4, forward=False)
+            fig.canvas.draw()
+        size = SizeSpec(round(target_w, 2), round(fig_h_mm, 2), "balanced")
+        fig._chart_size = size
+    return size
 
 
 def new_axes(size: SizeSpec, *, nrows=1, ncols=1, **gridspec_kw):
@@ -387,6 +629,18 @@ def save_figure(fig, out_prefix: str | Path, size: SizeSpec, *,
         # Colorbar axes share the 8 pt tick / 10 pt title contract.
         if getattr(axes, "get_ylabel", None) and axes.get_ylabel():
             axes.yaxis.label.set_size(10)
+    if chart_id:
+        try:
+            from chart_catalog import get_chart
+            size = refine_figure_aspect(fig, get_chart(chart_id))
+        except (ImportError, KeyError, ValueError):
+            # External/ad-hoc chart IDs still export with their explicit size;
+            # label-based equal aspect is applied when possible.
+            class _AspectSpec:
+                number = 0
+                family = ""
+                slug = ""
+            apply_coordinate_aspect(fig, _AspectSpec())
     fig.canvas.draw()
     candidates = [out_prefix.parent.parent / "qa", out_prefix.parent / "qa"]
     qa_dir = next((q for q in candidates if q.parent.name == "nature_optimized"), out_prefix.parent / "qa")
